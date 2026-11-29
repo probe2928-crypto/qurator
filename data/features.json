@@ -1,5 +1,497 @@
 [
  {
+  "id": "orsay-40-twelve",
+  "asof": "2026.11.30",
+  "kicker": {
+   "ko": "미술관 가이드",
+   "en": "Museum Guide"
+  },
+  "title": {
+   "ko": "오르세 40년, 기차역 미술관에서 꼭 봐야 할 12점",
+   "en": "Orsay at Forty: Twelve Paintings Not to Miss"
+  },
+  "dek": {
+   "ko": "1900년 만국박람회 때 지은 기차역이 미술관으로 문을 연 지 12월 9일로 40년이 됩니다. 살롱과 맞선 그림들에서 인상주의, 그리고 그 너머까지, 오르세에서 놓치지 말아야 할 열두 점을 골랐습니다.",
+   "en": "On 9 December it will be forty years since a railway station built for the 1900 World's Fair opened as a museum. From the paintings that defied the Salon to Impressionism and beyond, here are twelve works not to miss at Orsay."
+  },
+  "intro": {
+   "ko": "파리 센강 변의 오르세 미술관은 1900년 만국박람회에 맞춰 건축가 빅토르 랄루가 지은 기차역이었습니다. 철거 위기를 넘겨 19세기 후반 미술을 위한 미술관으로 다시 태어났고, 1986년 12월 9일 문을 열었습니다. 개관 40주년을 맞아 12월 4일 장식미술 새 전시실이 열리고, 12월 5~6일 주말에는 누구나 무료로 들어갈 수 있으며, 12월 12일 밤에는 파리 올림픽 개·폐막식을 연출한 토마 졸리가 본관 홀을 무도회장으로 바꿉니다. 지난 8월에는 쿠르베의 '오르낭의 매장'이 15개월에 걸친 공개 복원을 마쳤습니다.\n이 기회에 오르세를 세 갈래로 걷습니다. 1850~60년대 살롱과 맞선 그림들, 1870년대 현대 생활을 그린 화가들, 그리고 1890년대 이후 인상주의 너머로 나아간 그림들입니다. 작품 정보는 오르세가 제공한 해설과 다른 자료를 두 곳 이상 대조했습니다. 일부 작품은 다른 미술관 대여나 전시 교체로 자리를 비울 수 있으니, 방문 전 공식 사이트에서 확인하시기 바랍니다.",
+   "en": "The Musée d'Orsay on the Seine was once a railway station, built by the architect Victor Laloux for the 1900 World's Fair. Saved from demolition and reborn as a museum of art from the second half of the nineteenth century, it opened on 9 December 1986. For its fortieth anniversary, new decorative arts galleries open on 4 December, the museum is free for everyone on the weekend of 5 and 6 December, and on the night of 12 December Thomas Jolly, director of the Paris 2024 Olympic ceremonies, turns the great hall into a dance floor. In August, Courbet's A Burial at Ornans completed fifteen months of restoration in public view.\nWe take the occasion to walk through Orsay in three parts: the paintings that defied the Salon in the 1850s and 1860s, the painters of modern life in the 1870s, and the pictures that moved beyond Impressionism from the 1890s on. Details were checked against texts supplied by the museum and at least one other source. Some works may be on loan or off view, so please check the official website before visiting."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Gustave%20Courbet%20-%20A%20Burial%20at%20Ornans%20-%20Google%20Art%20Project%202.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar%20Degas%20-%20La%20Classe%20de%20danse.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent%20van%20Gogh%20-%20The%20Church%20in%20Auvers-sur-Oise%2C%20View%20from%20the%20Chevet%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rousseau%20011.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "살롱과 맞선 그림들",
+     "en": "Defying the Salon"
+    },
+    "dek": {
+     "ko": "1850~60년대, 거대한 화면과 벗은 몸을 두고 벌어진 싸움.",
+     "en": "The 1850s and 1860s: a battle over vast canvases and the nude."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "오르낭의 매장",
+       "en": "A Burial at Ornans"
+      },
+      "artist": {
+       "ko": "귀스타브 쿠르베",
+       "en": "Gustave Courbet"
+      },
+      "year": "1849–50 · 1849–50",
+      "medium": {
+       "ko": "캔버스에 유채, 315×660cm",
+       "en": "Oil on canvas, 315 × 660 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1849–50",
+       "en": "Musée d'Orsay · 1849–50"
+      },
+      "why": {
+       "ko": "고향 마을 오르낭의 평범한 장례를, 역사화에나 쓰던 거대한 화면에 실물 크기로 그렸다. 마을 사람들과 화가의 누이들이 직접 모델을 섰고, 1850년 살롱에서 '추하다'는 비난과 함께 쿠르베를 단숨에 유명하게 만들었다. 2025년 5월부터 15개월 동안 관람객이 유리창 너머로 지켜보는 가운데 1881년 국가 소장 이후 가장 큰 복원을 마치고 2026년 8월 전시실로 돌아왔다.",
+       "en": "Courbet painted an ordinary funeral in his home town at life size, on a scale once reserved for history painting. Villagers and the painter's own sisters posed, and at the Salon of 1850 the picture was attacked as ugly and made him famous overnight. After fifteen months of restoration carried out in full view of visitors, the most extensive since it entered the national collections in 1881, it returned to the galleries in August 2026."
+      },
+      "pd": true,
+      "commons": "Gustave Courbet - A Burial at Ornans - Google Art Project 2.jpg",
+      "sources": [
+       {
+        "label": "France 3 / AFP · 복원 뒤 귀환 (2026.9)",
+        "url": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/besancon/le-retour-d-un-enterrement-a-ornans-apres-quinze-mois-de-restauration-le-chef-d-uvre-de-courbet-retrouve-les-galeries-du-musee-d-orsay-3413114.html"
+       },
+       {
+        "label": "Finestre sull'Arte · Orsay 40주년 프로그램",
+        "url": "https://www.finestresullarte.info/en/museums/the-musee-d-orsay-celebrates-its-40th-anniversary-a-restored-courbet-a-major-exhibition-on-mary-cassatt-and-the-traveling-mum-orsay"
+       },
+       {
+        "label": "Wikipedia · A Burial at Ornans",
+        "url": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "비너스의 탄생",
+       "en": "The Birth of Venus"
+      },
+      "artist": {
+       "ko": "알렉상드르 카바넬",
+       "en": "Alexandre Cabanel"
+      },
+      "year": "1863 · 1863",
+      "medium": {
+       "ko": "캔버스에 유채, 150×250cm",
+       "en": "Oil on canvas, 150 × 250 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1863",
+       "en": "Musée d'Orsay · 1863"
+      },
+      "why": {
+       "ko": "1863년 살롱에서 큰 성공을 거두자 나폴레옹 3세가 곧바로 사들인 그림이다. 신화의 옷을 입은 매끈한 누드는 당시 아카데미가 높이 친 아름다움의 기준이었다. 같은 해 낙선전에 걸린 마네의 그림과 나란히 놓고 보면, 오르세가 보여 주는 '충돌'이 무엇인지 분명해진다.",
+       "en": "A triumph at the Salon of 1863, it was bought at once by Napoleon III for his own collection. Its smooth, mythological nude embodied the beauty prized by the Academy. Set it beside the Manet shown that same year at the Salon des Refusés, and the clash at the heart of Orsay becomes clear."
+      },
+      "pd": true,
+      "commons": "Alexandre Cabanel - The Birth of Venus - Google Art Project 2.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Birth of Venus (Cabanel)",
+        "url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Cabanel)"
+       },
+       {
+        "label": "Fondation Napoléon · La Naissance de Vénus",
+        "url": "https://www.napoleon.org/fr/essentiels/tableaux/files/cabanel_venus.asp"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "풀밭 위의 점심",
+       "en": "Le Déjeuner sur l'herbe"
+      },
+      "artist": {
+       "ko": "에두아르 마네",
+       "en": "Édouard Manet"
+      },
+      "year": "1863 · 1863",
+      "medium": {
+       "ko": "캔버스에 유채, 208×264.5cm",
+       "en": "Oil on canvas, 208 × 264.5 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1863",
+       "en": "Musée d'Orsay · 1863"
+      },
+      "why": {
+       "ko": "1863년 살롱 심사에서 떨어진 뒤, 나폴레옹 3세가 그해 만든 낙선전에 '목욕'이라는 제목으로 걸려 웃음과 추문을 한 몸에 받았다. 옷을 갖춰 입은 두 남자 곁의 벗은 여인은 신화가 아니라 지금 여기의 사람이었다. 주제는 티치아노의 '전원의 합주'에서 빌려 왔지만, 역사화 크기의 캔버스에 붓 자국을 숨기지 않은 이 그림이 현대 미술의 출발점으로 꼽힌다.",
+       "en": "Rejected by the Salon jury of 1863, it was shown as The Bath at the Salon des Refusés, created that year by Napoleon III, where it drew both laughter and scandal. The nude beside two clothed men was no goddess but a woman of the present. The subject was borrowed from the Concert champêtre, yet with its history-painting size and visible brushwork it is counted a starting point of modern art."
+      },
+      "pd": true,
+      "commons": "Edouard Manet - Luncheon on the Grass - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · Luncheon on the Grass",
+        "url": "https://artsandculture.google.com/asset/twELHYoc3ID_VA"
+       },
+       {
+        "label": "Wikipedia · Le Déjeuner sur l'herbe",
+        "url": "https://en.wikipedia.org/wiki/Le_D%C3%A9jeuner_sur_l%27herbe"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "올랭피아",
+       "en": "Olympia"
+      },
+      "artist": {
+       "ko": "에두아르 마네",
+       "en": "Édouard Manet"
+      },
+      "year": "1863 · 1863",
+      "medium": {
+       "ko": "캔버스에 유채, 130.5×190cm",
+       "en": "Oil on canvas, 130.5 × 190 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1863",
+       "en": "Musée d'Orsay · 1863"
+      },
+      "why": {
+       "ko": "1863년에 그려 1865년 살롱에 내놓자, 관람객을 똑바로 바라보는 여인의 시선 때문에 큰 소동이 일었다. 티치아노의 '우르비노의 비너스' 같은 전통을 빌려 오면서도 신화의 핑계를 걷어 낸 그림이다. 1890년 모네가 앞장선 모금으로 국가가 사들였다.",
+       "en": "Painted in 1863 and shown at the Salon of 1865, it caused an uproar, above all for the woman's direct gaze at the viewer. Manet drew on tradition, from Titian's Venus of Urbino onwards, but stripped away the excuse of myth. In 1890 the French state acquired it through a public subscription organised by Claude Monet."
+      },
+      "pd": true,
+      "commons": "Edouard Manet - Olympia - Google Art ProjectFXD.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · Olympia",
+        "url": "https://artsandculture.google.com/asset/olympia/ywFEI4rxgCSO1Q?hl=en"
+       },
+       {
+        "label": "Wikipedia · Olympia (Manet)",
+        "url": "https://en.wikipedia.org/wiki/Olympia_(Manet)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "현대 생활의 화가들",
+     "en": "Painters of Modern Life"
+    },
+    "dek": {
+     "ko": "1870년대, 친구들과 작업실, 연습실과 노동, 그리고 집 안의 시간.",
+     "en": "The 1870s: friends and studios, rehearsal rooms and labour, and time at home."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "바티뇰의 아틀리에",
+       "en": "A Studio at Les Batignolles"
+      },
+      "artist": {
+       "ko": "앙리 팡탱라투르",
+       "en": "Henri Fantin-Latour"
+      },
+      "year": "1870 · 1870",
+      "medium": {
+       "ko": "캔버스에 유채, 204×273.5cm",
+       "en": "Oil on canvas, 204 × 273.5 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1870",
+       "en": "Musée d'Orsay · 1870"
+      },
+      "why": {
+       "ko": "이젤 앞에 앉은 마네를 르누아르, 졸라, 바지유, 모네 같은 젊은 예술가들이 둘러싼 단체 초상이다. 당시 조롱받던 이들을 점잖고 진지한 인물로 보이게 하려 했고, 한쪽의 미네르바 조각상과 일본풍 도자기가 이들의 취향을 슬쩍 알려 준다. 1870년 살롱에 걸렸고, 바지유는 몇 달 뒤 전쟁에서 목숨을 잃었다.",
+       "en": "Manet sits at his easel, surrounded by young artists including Renoir, Zola, Bazille and Monet. Fantin-Latour wanted these much-mocked men to look serious and respectable, and only a statuette of Minerva and a Japanese-style jar hint at their tastes. It hung at the Salon of 1870; within months Bazille had been killed in the war."
+      },
+      "pd": true,
+      "commons": "Henri Fantin-Latour - A Studio at Les Batignolles - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · A Studio at Les Batignolles",
+        "url": "https://artsandculture.google.com/asset/PwGDbjLwp5UCWw"
+       },
+       {
+        "label": "Wikipedia · A Studio at Les Batignolles",
+        "url": "https://en.wikipedia.org/wiki/A_Studio_at_Les_Batignolles"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "발레 수업",
+       "en": "The Ballet Class"
+      },
+      "artist": {
+       "ko": "에드가 드가",
+       "en": "Edgar Degas"
+      },
+      "year": "1870년대 중반 · mid-1870s",
+      "medium": {
+       "ko": "캔버스에 유채, 85×75cm",
+       "en": "Oil on canvas, 85 × 75 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1870년대 중반",
+       "en": "Musée d'Orsay · mid-1870s"
+      },
+      "why": {
+       "ko": "실제 발레 교사 쥘 페로가 수업을 이끄는 장면이다. 지친 무용수들은 몸을 늘이고, 등을 긁고, 귀걸이와 리본을 고치며 선생에게는 별 신경을 쓰지 않는다. 드가는 무대 뒤와 연습실을 드나들며 이런 꾸밈없는 순간을 지켜봤고, 그림은 바리톤 가수 장바티스트 포르의 주문으로 그렸다.",
+       "en": "The real ballet master Jules Perrot leads the class. Tired dancers stretch, scratch their backs and fix earrings and ribbons, paying him little heed. Degas went backstage and into the rehearsal rooms to watch such unguarded moments; the picture was commissioned by the baritone Jean-Baptiste Faure."
+      },
+      "pd": true,
+      "commons": "Edgar Degas - La Classe de danse.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · The Ballet Class",
+        "url": "https://artsandculture.google.com/asset/the-ballet-class/fwE5p5FTjV9Ezg?hl=en"
+       },
+       {
+        "label": "Wikipedia · The Ballet Class (Degas, Musée d'Orsay)",
+        "url": "https://en.wikipedia.org/wiki/The_Ballet_Class_(Degas,_Mus%C3%A9e_d%27Orsay)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "마루 깎는 사람들",
+       "en": "The Floor Scrapers"
+      },
+      "artist": {
+       "ko": "귀스타브 카유보트",
+       "en": "Gustave Caillebotte"
+      },
+      "year": "1875 · 1875",
+      "medium": {
+       "ko": "캔버스에 유채, 102×146.5cm",
+       "en": "Oil on canvas, 102 × 146.5 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1875",
+       "en": "Musée d'Orsay · 1875"
+      },
+      "why": {
+       "ko": "웃통을 벗은 세 사람이 무릎을 꿇고 화가의 작업실 마루를 깎는다. 1875년 살롱은 일하는 노동자를 그린 이 그림을 '천박한 주제'라며 떨어뜨렸고, 카유보트는 이듬해 제2회 인상주의 전시에 내걸었다. 도시 노동자를 화면의 주인공으로 삼은 첫 그림들 가운데 하나로 꼽힌다.",
+       "en": "Three men, stripped to the waist, kneel to plane the floor of the artist's studio. The Salon of 1875 rejected it for its 'vulgar' subject, and the following year Caillebotte showed it at the second Impressionist exhibition. It is counted among the first paintings to make urban workers its heroes."
+      },
+      "pd": true,
+      "commons": "Gustave Caillebotte - The Floor Planers - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Les raboteurs de parquet",
+        "url": "https://en.wikipedia.org/wiki/Les_raboteurs_de_parquet"
+       },
+       {
+        "label": "Eclectic Light · Reject: Caillebotte's Parquet Planers",
+        "url": "https://eclecticlight.co/2021/07/22/reject-gustave-caillebottes-parquet-planers/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "요람",
+       "en": "The Cradle"
+      },
+      "artist": {
+       "ko": "베르트 모리조",
+       "en": "Berthe Morisot"
+      },
+      "year": "1872 · 1872",
+      "medium": {
+       "ko": "캔버스에 유채, 56×46cm",
+       "en": "Oil on canvas, 56 × 46 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1872",
+       "en": "Musée d'Orsay · 1872"
+      },
+      "why": {
+       "ko": "화가의 언니 에드마가 잠든 딸 블랑슈를 지켜본다. 1874년 첫 인상주의 전시에 걸렸고, 모리조는 이 모임에 작품을 낸 첫 여성 화가였다. 그때는 팔리지 않아 가족이 간직했고, 1930년에야 루브르가 사들였다.",
+       "en": "The painter's sister Edma watches over her sleeping daughter, Blanche. It hung at the first Impressionist exhibition in 1874, where Morisot was the first woman to show with the group. It failed to sell and stayed in the family until the Louvre acquired it in 1930."
+      },
+      "pd": true,
+      "commons": "Berthe Morisot 008.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · The Cradle",
+        "url": "https://artsandculture.google.com/asset/WAE_4Ek4Dn6EnA"
+       },
+       {
+        "label": "Wikipedia · The Cradle (Morisot)",
+        "url": "https://en.wikipedia.org/wiki/The_Cradle_(Morisot)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "인상주의 너머",
+     "en": "Beyond Impressionism"
+    },
+    "dek": {
+     "ko": "1890년 이후, 색과 덩어리와 꿈으로 나아간 그림들.",
+     "en": "After 1890: painting moves towards colour, mass and dream."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "오베르쉬르우아즈의 교회",
+       "en": "The Church at Auvers"
+      },
+      "artist": {
+       "ko": "빈센트 반 고흐",
+       "en": "Vincent van Gogh"
+      },
+      "year": "1890 · 1890",
+      "medium": {
+       "ko": "캔버스에 유채, 74×94cm",
+       "en": "Oil on canvas, 74 × 94 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1890",
+       "en": "Musée d'Orsay · 1890"
+      },
+      "why": {
+       "ko": "생을 마치기 두 달쯤 전인 1890년 6월, 오베르의 마을 교회를 그렸다. 그는 6월 5일 여동생 빌레민에게 보낸 편지에서 순수한 코발트색 하늘 앞의 보랏빛 건물이라고 이 그림을 설명하며, 뉘넌 시절 그린 옛 탑과 묘지 습작과 거의 같지만 색은 더 풍부해졌다고 적었다. 앞마당은 햇빛에 환한데 교회는 제 그림자 속에 서 있다.",
+       "en": "In June 1890, about two months before his death, he painted the village church at Auvers. In a letter to his sister Willemien on 5 June he described a violet building against a sky of pure cobalt, almost the same as his old studies of the tower and churchyard at Nuenen, but with richer colour. The foreground is bright with sun while the church stands in its own shadow."
+      },
+      "pd": true,
+      "commons": "Vincent van Gogh - The Church in Auvers-sur-Oise, View from the Chevet - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Van Gogh Letters · 879, to Willemien (1890.6.5)",
+        "url": "https://vangoghletters.org/en/let879"
+       },
+       {
+        "label": "Wikipedia · The Church at Auvers",
+        "url": "https://en.wikipedia.org/wiki/The_Church_at_Auvers"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "카드놀이 하는 사람들",
+       "en": "The Card Players"
+      },
+      "artist": {
+       "ko": "폴 세잔",
+       "en": "Paul Cézanne"
+      },
+      "year": "1890년대 · 1890s",
+      "medium": {
+       "ko": "캔버스에 유채, 47.5×57cm",
+       "en": "Oil on canvas, 47.5 × 57 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1890년대",
+       "en": "Musée d'Orsay · 1890s"
+      },
+      "why": {
+       "ko": "세잔은 1890년대 초 카드놀이 하는 사람들을 다섯 점 그렸고, 오르세의 그림은 두 사람만 남긴 작은 판본이다. 가족 농장 일꾼 같은 동네 사람들을 모델로, 술집 노름판의 소란 대신 고개 숙인 침묵만 남겼다. 인물과 사물을 단단한 덩어리로 쌓아 올린 이 연작은 세잔 말년 작업의 주춧돌로 여겨진다.",
+       "en": "In the early 1890s Cézanne painted five pictures of card players; Orsay's is one of the smaller versions, pared down to two men. His models were local farmhands, and instead of the rowdy tavern gamblers of older genre painting he kept only bowed, silent concentration. Built from solid masses, the series is seen as a cornerstone of his late work."
+      },
+      "pd": true,
+      "commons": "Les Joueurs de cartes, par Paul Cézanne.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · The Cardplayer (study)",
+        "url": "https://artsandculture.google.com/asset/8AEfnGUA8A-oNQ"
+       },
+       {
+        "label": "Wikipedia · The Card Players",
+        "url": "https://en.wikipedia.org/wiki/The_Card_Players"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "타히티의 여인들",
+       "en": "Tahitian Women (On the Beach)"
+      },
+      "artist": {
+       "ko": "폴 고갱",
+       "en": "Paul Gauguin"
+      },
+      "year": "1891 · 1891",
+      "medium": {
+       "ko": "캔버스에 유채, 69×91.5cm",
+       "en": "Oil on canvas, 69 × 91.5 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1891",
+       "en": "Musée d'Orsay · 1891"
+      },
+      "why": {
+       "ko": "야생과 자유를 찾아 떠난 첫 타히티 체류(1891~93) 때 그렸다. 모래톱에 앉은 두 여인 가운데 왼쪽은 전통 옷을, 오른쪽은 선교사들이 들여온 긴 옷을 입었다. 깊이를 덜어 내고 순수한 색면을 평평하게 펼친 화면은 고갱의 상징주의가 어디로 향하는지 보여 준다.",
+       "en": "Gauguin painted it during his first stay in Tahiti, from 1891 to 1893, where he hoped to find a wild landscape synonymous with freedom. Of the two women on the sand, the one on the left wears traditional dress and the one on the right a long missionary robe. Flattened areas of pure colour show where his symbolism was heading."
+      },
+      "pd": true,
+      "commons": "Paul Gauguin 056.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · Tahitian Women on the Beach",
+        "url": "https://artsandculture.google.com/asset/3AHK-HR-WQ04AA"
+       },
+       {
+        "label": "Wikipedia · Tahitian Women on the Beach",
+        "url": "https://en.wikipedia.org/wiki/Tahitian_Women_on_the_Beach"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "뱀을 부리는 여인",
+       "en": "The Snake Charmer"
+      },
+      "artist": {
+       "ko": "앙리 루소",
+       "en": "Henri Rousseau"
+      },
+      "year": "1907 · 1907",
+      "medium": {
+       "ko": "캔버스에 유채, 169×189.5cm",
+       "en": "Oil on canvas, 169 × 189.5 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관 · 1907",
+       "en": "Musée d'Orsay · 1907"
+      },
+      "why": {
+       "ko": "화가 로베르 들로네의 어머니가 주문한, 루소의 첫 대형 주문작이다. 독학으로 늦게 그림을 시작한 루소는 프랑스 밖으로 나간 적이 없어, 이 밀림을 파리 식물원 온실과 잡지 속 식물로 그렸다. 달빛을 등진 여인이 피리로 뱀을 부르는 이 낯선 고요는 훗날 초현실주의를 예고했다는 평을 받는다.",
+       "en": "It was commissioned by the mother of the painter Robert Delaunay, Rousseau's first large commission. Self-taught and late to painting, he never left France, so his jungle came from the greenhouses of the Paris botanical garden and from magazines. The strange stillness of a moonlit woman charming snakes with her flute is often said to herald Surrealism."
+      },
+      "pd": true,
+      "commons": "Henri Rousseau 011.jpg",
+      "sources": [
+       {
+        "label": "Musée d'Orsay via Google Arts & Culture · The Snake Charmer",
+        "url": "https://artsandculture.google.com/asset/the-snake-charmer/_AFZ5ooCQgdUvA"
+       },
+       {
+        "label": "Wikipedia · The Snake Charmer (Rousseau)",
+        "url": "https://en.wikipedia.org/wiki/The_Snake_Charmer_(Rousseau)"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "열두 점 모두 작가 사후 70년이 지나 퍼블릭 도메인이며, 이미지는 위키백과 문서에 쓰인 위키미디어 커먼즈 파일(공공 영역 표기)을 썼습니다. 오르세 공식 소장품 페이지는 이번에 직접 열지 못해, 오르세가 구글 아츠 앤 컬처에 제공한 해설과 위키백과·언론 보도를 대조했습니다. 자료마다 연도가 다른 드가 '발레 수업'과 세잔 '카드놀이 하는 사람들'은 연대를 넓게 적었습니다. 40주년 일정은 파리 관광청·현지 매체 기준이며, 공식 사이트에서 다시 확인하시기 바랍니다. 2026년 11월 30일 기준.",
+   "en": "All twelve works are in the public domain, their artists having died more than seventy years ago; images are the Wikimedia Commons files used on the Wikipedia articles, marked public domain. We could not open Orsay's own collection pages this time, so details were checked against texts the museum supplied to Google Arts & Culture, Wikipedia and press reports. Where sources disagree on dates (Degas's Ballet Class, Cézanne's Card Players), we give a broader range. Anniversary dates follow the Paris tourist office and local media; please confirm on the official website. As of 30 November 2026."
+  }
+ },
+ {
   "id": "canaletto-venice-london-13",
   "asof": "2026.11.27",
   "kicker": {

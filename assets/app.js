@@ -244,6 +244,8 @@ const T = {
 const L = () => S.lang === 'ko' ? 0 : 1;
 const t = k => (T[k] ? T[k][L()] : k);
 const pick = o => (o && typeof o === 'object' && !Array.isArray(o)) ? (o[S.lang] || o.en || o.ko || '') : (o || '');
+// 특집 연도 'ko · en' 형식(예: '1863 · 1863', '1870년대 중반 · mid-1870s')은 언어에 맞는 쪽만 보여 준다
+const pickYr = y => { const p = String(y || '').split(' · '); return (p.length === 2 && (p[0] === p[1] || /[가-힣]/.test(p[0]))) ? (S.lang === 'ko' ? p[0] : p[1]) : (y || ''); };
 
 /* ---------------- museum sources ---------------- */
 const AIC_F = 'id,title,artist_title,artist_display,date_display,medium_display,image_id,description,short_description,place_of_origin,credit_line,dimensions';
@@ -1487,7 +1489,7 @@ async function viewFeature(id) {
   const item = it => {
     k++;
     const src = it.img || (it.pd && it.commons ? `https://commons.wikimedia.org/wiki/Special:FilePath/${enc(it.commons)}?width=1200` : '');
-    const type = `<span class="ft-type-a">${esc(pick(it.artist))}</span><span class="ft-type-t">${esc(pick(it.title))}</span><span class="ft-type-y">${esc(it.year || '')}</span>${it.pd ? '' : '<small>©</small>'}`;
+    const type = `<span class="ft-type-a">${esc(pick(it.artist))}</span><span class="ft-type-t">${esc(pick(it.title))}</span><span class="ft-type-y">${esc(pickYr(it.year))}</span>${it.pd ? '' : '<small>©</small>'}`;
     // typographic card always underneath; a verified image fades in on top, and if it fails to load the card stays
     const img = `<div class="ft-art ft-type">${type}${src ? `<div class="art ft-img" data-src="${esc(src)}"></div>` : ''}</div>`;
     return `<article class="ft-item rv" id="w${k}">
@@ -1496,7 +1498,7 @@ async function viewFeature(id) {
       <div class="ft-body">
         ${it.record ? `<p class="ft-record">${esc(pick(it.record))}</p>` : ''}
         <h3>${esc(pick(it.title))}</h3>
-        <p class="ft-by">${esc(pick(it.artist))}${it.year ? ', ' + esc(it.year) : ''}${it.medium ? ` · <span>${esc(pick(it.medium))}</span>` : ''}</p>
+        <p class="ft-by">${esc(pick(it.artist))}${it.year ? ', ' + esc(pickYr(it.year)) : ''}${it.medium ? ` · <span>${esc(pick(it.medium))}</span>` : ''}</p>
         <p class="ft-head">${esc(pick(it.headline))}</p>
         <p class="ft-why">${esc(pick(it.why))}</p>
         ${it.sources && it.sources.length ? `<p class="ft-src">${t('ft_src')} · ${it.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</p>` : ''}

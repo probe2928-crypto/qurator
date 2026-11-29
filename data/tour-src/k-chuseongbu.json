@@ -1,0 +1,82 @@
+{
+ "id": "k-chuseongbu",
+ "segs": [
+  {
+   "ko": "가을밤, 나무 사이로 바람이 지나갑니다. 단원 김홍도가 그린 '추성부도', 곧 가을 소리를 노래한 글을 그림으로 옮긴 작품입니다.",
+   "en": "On an autumn night, a wind moves through the trees. This is Autumn Sounds, by Kim Hong-do, the great painter of late Joseon Korea, a picture made from a poem, the Rhapsody on the Sound of Autumn.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "중국 송나라의 문인 구양수가 지은 '추성부'의 뜻을 그린 시의도입니다. 화면 왼쪽 끝에 김홍도가 그 글 전체를 직접 옮겨 썼고, 끝에 을축년 동지 뒤 사흘에 그렸다고 적었습니다. 1805년 겨울, 그의 나이 예순하나였습니다.",
+   "en": "The poem was written by Ouyang Xiu, a scholar of Song dynasty China. At the far left, Kim copied out the whole text in his own hand, and noted that he painted it three days after the winter solstice of 1805. He was sixty-one.",
+   "x": 0.12,
+   "y": 0.5,
+   "z": 1.35
+  },
+  {
+   "ko": "글의 내용은 이렇습니다. 밤에 책을 읽던 구양수가 이상한 소리를 듣고 동자에게 나가 보라고 합니다. 동자는 별과 달이 환하고 사방에 사람 소리는 없는데, 소리는 나무 사이에서 난다고 대답합니다.",
+   "en": "The story is simple. Reading late at night, Ouyang Xiu hears a strange sound and sends his boy to look. The boy answers that the stars and moon are shining, there is no human voice anywhere, and the sound is coming from the trees.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이제 화면 가운데를 보십시오. 중국식 초가의 둥근 창 안에 책을 읽는 구양수가 어렴풋이 보입니다. 김홍도는 바로 그 대답의 순간을 골라 그렸습니다.",
+   "en": "Now look at the centre of the painting. Inside a thatched house, behind a round window, you can just make out the scholar at his reading. Kim painted exactly the moment of the boy's answer.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.6
+  },
+  {
+   "ko": "마당의 동자를 찾아보십시오. 손을 들어 바람 소리가 나는 쪽을 가리키고 있습니다. 그 곁에서 학 두 마리가 목을 빼고 입을 벌려, 마치 바람 소리에 대답하는 듯합니다.",
+   "en": "Find the boy in the courtyard. He raises his hand towards the sound. Beside him, two cranes stretch out their necks and open their beaks, as if answering the rustling wind.",
+   "x": 0.5,
+   "y": 0.65,
+   "z": 1.6
+  },
+  {
+   "ko": "오른쪽에는 메마른 가을 산이 있습니다. 마당의 나무들은 왼쪽에서 불어오는 바람에 흔들리고, 떨어진 잎이 드문드문 흩날립니다. 마른 붓으로 비비듯 그은 선이 차가운 달빛 속의 거친 바람 소리를 전합니다.",
+   "en": "On the right rise bare autumn hills. The trees bend in a wind from the left, and a few fallen leaves scatter. Strokes of dry brush, rubbed across the paper, carry the harsh sound of the wind through cold moonlight.",
+   "x": 0.78,
+   "y": 0.45,
+   "z": 1.3
+  },
+  {
+   "ko": "왼쪽 언덕을 보십시오. 대숲에 둘러싸인 초가 위로 둥근 달이 떠 있습니다. 좌우의 산과 언덕이 가운데 집과 마당을 감싸는 구도, 가늘게 꺾여 오르다 끝이 갈라지는 나무는 김홍도 산수화의 특징입니다.",
+   "en": "Look to the hill on the left. A thatched house sits in a grove of bamboo, and above it hangs a round moon. Hills on both sides wrap around the house at the centre, and slender trees climb in irregular bends, splitting at their tips. Both are hallmarks of Kim's landscapes.",
+   "x": 0.28,
+   "y": 0.28,
+   "z": 1.4
+  },
+  {
+   "ko": "글은 결국 늙음과 덧없음을 탄식합니다. 그 가운데 온갖 근심이 마음을 흔든다는 구절을, 김홍도는 같은 해 한 지인에게 보낸 편지에도 썼습니다. 병든 몸과 아직 어린 외아들의 앞날을 걱정하던 때였습니다.",
+   "en": "In the end, the poem laments old age and the passing of all things. Kim quoted one of its lines, about a hundred cares that stir the heart, in a letter that same year. He was ill, and worried for his young only son. The melancholy of the poem was his own.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "1800년 그를 아끼던 정조가 세상을 떠난 뒤 살림은 어려워졌습니다. 이 그림은 그가 날짜를 남긴 마지막 그림으로 여겨지고, 그가 언제 어디서 세상을 떠났는지는 기록이 남아 있지 않습니다.",
+   "en": "Since the death of King Jeongjo, his great patron, in 1800, Kim's life had grown hard. This is believed to be his last dated painting. No record tells us when he died, or where he was buried.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "보물로 지정된 이 그림은 리움에 있다가 2021년 이건희 회장 유족의 기증으로 국가의 것이 되었고, 지금은 국립중앙박물관이 관리합니다.",
+   "en": "Designated a Treasure of Korea in 2003, it came to the nation in 2021 through the Lee Kun-hee family donation, and is now cared for by the National Museum of Korea.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 씨름판과 서당의 웃음을 그리던 화가가 마지막에는 바람 소리를 그렸습니다. 오늘 밤 창밖의 바람 소리에 잠시 귀를 기울여 보시기 바랍니다.",
+   "en": "Step back and look once more. The painter of laughing wrestling crowds ended by painting something you cannot see: the sound of the wind. Tonight, if the wind rises, listen for a moment.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

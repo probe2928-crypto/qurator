@@ -1,0 +1,82 @@
+{
+ "id": "w-homer-foxhunt",
+ "segs": [
+  {
+   "ko": "눈 덮인 들판을 여우 한 마리가 달립니다. 그 위로 까마귀 떼가 내려앉습니다. 미국 화가 윈슬로 호머가 1893년에 그린 '여우 사냥'입니다.",
+   "en": "A fox runs across a snow-covered field, and above it a flock of crows comes down. This is Fox Hunt, painted in 1893 by the American artist Winslow Homer.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 세로 약 97센티미터, 가로 약 174센티미터입니다. 미술관은 이 그림을 그때까지 호머가 그린 가장 큰 그림이라고 말합니다. 생존과 그 희생을 그리기에 알맞은 크기라는 설명입니다.",
+   "en": "It is painted in oil on canvas, about 97 centimetres high and 174 centimetres wide. The Pennsylvania Academy of the Fine Arts, which owns it, calls it Homer's largest painting to date, a size suited to a story of survival and its casualties.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "호머는 메인주 바닷가 프라우츠넥의 작업실에서 1893년 겨울에 이 그림을 그렸습니다. 1890년 이후 그는 사냥과 낚시, 바다처럼 자연 속의 생존을 즐겨 그렸습니다. 비평가들은 이런 그림을 다윈이 말한 생존 경쟁으로 읽었습니다.",
+   "en": "Homer painted it in his studio at Prouts Neck, on the coast of Maine, during the winter of 1893. After 1890 he often turned to hunting, fishing and the sea, and critics have read these pictures as images of Darwin's struggle for survival.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 여우를 보십시오. 깊은 눈에 발이 빠지며 필사적으로 뛰고 있습니다. 하얀 눈 위의 붉은 윤곽이 화면에서 가장 뜨겁습니다.",
+   "en": "Look first at the fox. It bounds desperately through deep snow, its legs sinking with every leap. Its red silhouette is splashed across the white field, the warmest thing in the whole picture.",
+   "x": 0.45,
+   "y": 0.7,
+   "z": 1.5
+  },
+  {
+   "ko": "이제 위를 보십시오. 굶주린 까마귀들이 날개를 활짝 펴고 불길하게 내려옵니다. 혹독한 겨울에 사냥꾼과 사냥감이 뒤바뀌었습니다. 미술관은 새가 포식자가 되고 여우가 먹잇감이 된 자연 질서의 역전이라고 설명합니다.",
+   "en": "Now look up. Half-starved crows descend ominously with their wings spread wide. In a hard winter, the hunter has become the hunted. The museum calls it a striking reversal of the natural order, in which the bird becomes the predator and the fox the prey.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 1.4
+  },
+  {
+   "ko": "우리는 여우의 눈높이에서 이 장면을 봅니다. 그래서 긴장과 연민이 함께 커집니다. 납작하게 펼쳐진 눈밭은 여우가 빠져나갈 곳이 없는 것처럼 느끼게 합니다.",
+   "en": "We see the scene from the fox's own level, close to the snow, and so our tension and our sympathy grow together. The flattened white plane makes us feel the fox is cornered, while the birds break in at its edges.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.2
+  },
+  {
+   "ko": "이 대담한 구도에는 일본 목판화를 공부한 흔적이 있습니다. 화면을 세로로 세 칸 나누면 한 벌의 일본 병풍처럼 보인다는 평도 있습니다.",
+   "en": "The museum notes that this bold design owes much to Homer's study of Japanese woodblock prints. One writer even observed that if you divide the canvas into three vertical panels, it becomes a perfect Japanese screen.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "왼쪽 아래를 보십시오. 붉은 열매가 달린 가지 몇 개가 눈 위로 고개를 내밀고 있습니다. 1893년 한 평론가는 이것을 어두운 장면을 달래 주는 장식음이라고 불렀습니다.",
+   "en": "Look to the lower left. A few sprigs with red berries push up through the snow. When the picture was first shown in 1893, one critic called a twig of last summer's wild rose the grace note of the picture, softening its sombre mood.",
+   "x": 0.15,
+   "y": 0.72,
+   "z": 1.5
+  },
+  {
+   "ko": "멀리 깊고 푸른 하늘 아래로 바닷가와 바다가 보입니다. 사람은 한 명도 없고, 겨울 해안에는 동물들의 싸움만 남아 있습니다.",
+   "en": "In the distance, beneath a deep blue sky, you can see the coastline and the ocean. There is not a single human being here. On this winter coast, there is only the struggle of animals.",
+   "x": 0.5,
+   "y": 0.2,
+   "z": 1.3
+  },
+  {
+   "ko": "펜실베이니아 미술아카데미는 이 그림을 전시한 뒤 사들였고, 이것이 미술관 소장품이 된 호머의 첫 그림이 되었습니다. 그 뒤로 줄곧 필라델피아에 있습니다.",
+   "en": "The Pennsylvania Academy bought the painting after showing it in its annual exhibition, and it became the first of Homer's works to enter a public collection. It has hung in Philadelphia ever since.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 아름다운 설경이 동시에 생존의 무대입니다. 올겨울 눈밭을 걷게 되면 그 위에 찍힌 작은 발자국을 한번 찾아보시기 바랍니다.",
+   "en": "Step back and look once more. A beautiful winter landscape is also a stage for survival. If you walk through snow this winter, look for the small tracks left by the animals who live there.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "w-terborch-letter",
+ "segs": [
+  {
+   "ko": "한 여인이 탁자에 앉아 편지를 쓰고 있습니다. 네덜란드 황금시대의 화가 헤라르트 테르 보르흐가 1655년 무렵에 그린 '편지 쓰는 여인'입니다.",
+   "en": "A young woman sits at a table, writing a letter. This is Woman Writing a Letter, painted around 1655 by Gerard ter Borch, one of the finest painters of the Dutch Golden Age.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "나무판에 유채로 그렸고, 세로 38.3센티미터, 가로 27.9센티미터의 작은 그림입니다. 헤이그의 마우리츠하위스가 소장하고 있습니다. 페르메이르의 '진주 귀걸이를 한 소녀'가 있는 그 미술관입니다.",
+   "en": "It is painted in oil on a wooden panel, and it is small, only 38.3 centimetres high and 27.9 centimetres wide. It belongs to the Mauritshuis in The Hague, the same museum as Vermeer's Girl with a Pearl Earring.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 여인을 보십시오. 고개를 숙이고 펜 끝에 온 신경을 모으고 있습니다. 테르 보르흐는 자기 일에 몰두한 사람들의 조용한 순간을 즐겨 그렸습니다. 그의 그림 대부분이 이런 장면입니다.",
+   "en": "Look first at the woman. Her head is bowed, and all her attention is gathered at the tip of her pen. Ter Borch loved to paint people absorbed in what they are doing, in quiet, private moments, and most of his work is made of such scenes.",
+   "x": 0.5,
+   "y": 0.42,
+   "z": 1.5
+  },
+  {
+   "ko": "탁자를 보십시오. 값비싼 동양 식탁보가 한쪽으로 밀려나 있습니다. 편지를 쓰려고 자리를 만든 것입니다. 당시 네덜란드 집에서는 이런 귀한 양탄자를 바닥 대신 탁자에 덮었습니다.",
+   "en": "Now look at the table. A costly oriental tablecloth has been pushed aside to make room for writing. In Dutch homes such carpets were luxuries, laid over tables rather than floors, and here the painter makes it part of the story.",
+   "x": 0.5,
+   "y": 0.7,
+   "z": 1.4
+  },
+  {
+   "ko": "여인 곁을 보십시오. 백랍 잉크병이 은은하게 빛납니다. 금속의 부드러운 광택까지 섬세하게 그렸습니다. 그는 무엇보다 공단 같은 옷감의 질감을 손에 잡힐 듯 그리는 솜씨로 이름났습니다.",
+   "en": "Beside her stands a pewter inkstand, softly gleaming. Ter Borch was celebrated for the way he painted surfaces: the sheen of metal, and above all the texture of satin and fabric, which seems almost real enough to touch.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.5
+  },
+  {
+   "ko": "장면에는 움직임이 거의 없습니다. 미술관의 말처럼, 여인이 무엇을 생각하며 무엇을 쓰는지는 우리가 상상할 몫입니다. 연애편지일까요, 집안 소식일까요.",
+   "en": "Almost nothing happens in this scene. As the museum puts it, the action is minimal, and it is up to us to imagine what she is thinking and what she is writing. A love letter? Family news? The painter will not say.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "미술관은 이 그림을 편지 쓰는 여인 연작의 첫 작품으로 꼽습니다. 그리고 페르메이르 같은 다른 화가들에게 본보기가 되었다고 설명합니다.",
+   "en": "The museum describes this painting as the first of a whole series of letter writers, and as an example for other artists, like Vermeer. Ter Borch influenced several of his Dutch contemporaries, including Gabriel Metsu, Gerrit Dou and Vermeer himself.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "탁자 가장자리, 식탁보 옆을 찾아보십시오. 이름의 머리글자를 하나로 엮은 서명이 있습니다.",
+   "en": "Look for the edge of the table, next to the carpet. There the painter left his signature, the initials of his name woven together into a single monogram.",
+   "x": 0.5,
+   "y": 0.8,
+   "z": 1.6
+  },
+  {
+   "ko": "그는 1617년 츠볼러에서 화가인 아버지에게 그림을 배웠습니다. 젊어서 런던과 로마, 스페인을 여행했고, 1648년에는 뮌스터 평화 조약 장면을 그렸습니다. 말년에는 데벤터에 자리 잡아 시의원을 지냈고 1681년 세상을 떠났습니다.",
+   "en": "He was born in Zwolle in 1617 and was taught first by his father, who was also an artist. As a young man he travelled to London, Rome and Spain, and in 1648 he painted the signing of the peace treaty at Münster. He finally settled in Deventer, became a member of its town council, and died there in 1681.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 그림은 오랫동안 암스테르담의 식스 가문이 지니고 있었습니다. 1928년 경매에서 사업가 데테르딩이 사들여 그해 미술관에 기증했습니다.",
+   "en": "For generations the painting belonged to the Six family of Amsterdam. At their sale in 1928 it was bought by the businessman Henri Deterding, who gave it to the Mauritshuis that same year.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 손바닥만 한 나무판에 한 사람의 생각이 고요하게 담겨 있습니다. 오늘은 짧은 편지 한 통을 손으로 써 보시기 바랍니다.",
+   "en": "Step back and look once more. On a panel hardly larger than a page, a whole private world is held in silence. Today, perhaps, write someone a short letter by hand.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

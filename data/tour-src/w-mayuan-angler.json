@@ -1,0 +1,82 @@
+{
+ "id": "w-mayuan-angler",
+ "segs": [
+  {
+   "ko": "작은 배 한 척이 넓은 강 위에 떠 있습니다. 중국 남송의 궁정 화가 마원이 그렸다고 전해지는 '한강독조도', 차가운 강에서 홀로 낚시하는 그림입니다.",
+   "en": "A small boat floats on a wide river. This is Solitary Angler on a Wintry River, a painting from Southern Song China that has long been attributed to the court painter Ma Yuan.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "비단에 먹과 엷은 색으로 그렸고, 세로 26.7센티미터, 가로 50.6센티미터의 작은 그림입니다. 도쿄국립박물관이 소장하며, 1931년 일본 중요문화재로 지정되었습니다.",
+   "en": "It is painted in ink and light colour on silk, and it is small: 26.7 centimetres high and 50.6 centimetres wide. It belongs to the Tokyo National Museum, which dates it to the thirteenth century, and it was designated an Important Cultural Property of Japan in 1931.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 배를 보십시오. 한 사람이 몸을 숙이고 낚싯줄 끝을 가만히 지켜봅니다. 숨을 죽이고 물속의 움직임을 기다리는 자세입니다. 그림 속 인물은 이 낚시꾼 한 사람뿐입니다.",
+   "en": "Look first at the boat. A man leans forward over the side and watches the end of his line. He is perfectly still, as if holding his breath, waiting for the smallest movement under the water. This angler is the only figure in the picture.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.7
+  },
+  {
+   "ko": "배 둘레를 보십시오. 옅은 먹으로 그은 물결 몇 줄이 전부입니다. 배가 살짝 기울면서 생긴 잔물결입니다. 이 몇 획만으로 사방이 물이라는 것을 알려 줍니다.",
+   "en": "Now look around the boat. A few lines of pale ink are all there is, the small ripples that spread as the boat tilts slightly under his weight. With these few strokes, the painter tells us that there is water everywhere.",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.5
+  },
+  {
+   "ko": "이제 그림 전체를 보십시오. 배와 사람과 물결 말고는 모두 비어 있습니다. 하늘도, 강가도, 산도 없습니다. 그런데 이 빈 비단이 끝없는 강물과 차가운 공기로 읽힙니다. 비어 있는 것이 곧 그림입니다.",
+   "en": "Now take in the whole picture. Apart from the boat, the man and the ripples, everything is empty. There is no sky, no riverbank, no mountain. Yet this void of bare silk reads as endless water and cold air. The emptiness is not missing; it is the painting.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "제목은 당나라 시인 유종원의 시 '강설'에서 왔습니다. 외로운 배에 도롱이를 걸친 노인이 눈 내리는 차가운 강에서 홀로 낚시한다는 구절입니다. 뒤의 화가들도 이 장면을 거듭 그렸습니다.",
+   "en": "The title comes from River Snow, a famous poem by the Tang dynasty poet Liu Zongyuan. Its last lines picture an old man in a straw rain cape, alone in his boat, fishing in the cold river snow. Later painters returned to this image again and again.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "마원은 1160년 무렵 대대로 궁정 화가를 낸 집안에서 태어났습니다. 증조부와 할아버지, 아버지가 모두 궁정에서 그림을 그렸고, 그 자신도 영종 황제의 총애를 받았습니다. 황제는 그의 그림을 보고 시를 짓기도 했습니다.",
+   "en": "Ma Yuan was born around 1160 into a family of court painters. His great-grandfather, his grandfather and his father all served as painters to the Song emperors, and Ma Yuan himself became a favourite of Emperor Ningzong, who wrote poems inspired by his pictures.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "그는 주제를 한쪽 구석에 몰고 나머지를 비워 두는 구도로 이름났습니다. 그래서 마일각, 곧 한 귀퉁이의 마원이라는 별명이 붙었습니다. 아들 마린이 이 집안의 마지막 화가였습니다.",
+   "en": "He was famous for pushing the subject of a picture into one corner or one side and leaving the rest almost empty. For this he earned the nickname Ma One-Corner. His son, Ma Lin, was the last painter of the family.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "다만 그의 화풍이 크게 유행해 따라 그린 그림이 많았습니다. 그래서 박물관은 이 그림을 마원이 그렸다고 전해지는 작품으로 조심스럽게 적습니다.",
+   "en": "His style was so popular in his own day that many painters imitated it, and the authorship of most pictures in his manner is still debated. That is why the museum records this painting carefully, as attributed to Ma Yuan.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 그림은 일찍 일본으로 건너가 아낌을 받았습니다. 중국 미술사 연구자 진저웨이에 따르면, 일본 가노파 화가들이 대를 이어 자기 솜씨를 시험하듯 이 그림을 베껴 그렸습니다.",
+   "en": "The painting crossed to Japan centuries ago and was treasured there. According to the scholar Jin Zhewei, painters of the Japanese Kano school copied it over several generations, as a test of their own skill.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 가장 적게 그려서 가장 넓은 강을 만든 그림입니다. 오늘 하루, 한 가지에만 조용히 몰두하는 시간을 가져 보시기 바랍니다.",
+   "en": "Step back and look once more. With almost nothing on the silk, the painter has made the widest river imaginable. Today, try to give one quiet thing your whole attention, the way this angler watches his line.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
