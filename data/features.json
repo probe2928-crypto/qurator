@@ -1,5 +1,496 @@
 [
  {
+  "id": "baroque-twelve",
+  "asof": "2026.12.02",
+  "kicker": {
+   "ko": "미술사 입문",
+   "en": "Art History Primer"
+  },
+  "title": {
+   "ko": "바로크 입문, 빛과 어둠의 12점",
+   "en": "The Baroque in Twelve Works of Light and Shadow"
+  },
+  "dek": {
+   "ko": "1600년 무렵 로마에서 시작해 유럽 전체로 번진 바로크. 어둠을 가르는 한 줄기 빛, 관객을 무대 안으로 끌어들이는 그림들을 열두 점으로 읽습니다.",
+   "en": "Born in Rome around 1600, the Baroque spread across Europe. Twelve works, from a single beam cutting through darkness to scenes that pull the viewer onto the stage."
+  },
+  "intro": {
+   "ko": "바로크라는 이름은 일그러진 진주를 가리키던 포르투갈어 바로쿠에서 왔다고 흔히 설명합니다. 17세기 유럽 미술은 종교개혁에 맞선 가톨릭 교회와 왕실, 그리고 바다 무역으로 부유해진 네덜란드 시민들이 함께 키웠습니다. 마침 서울 예술의전당 한가람디자인미술관에서는 뉴욕 히스패닉 소사이어티 소장품으로 꾸린 '스페인 미술 500년: 빛과 어둠의 연대기'가 2027년 1월 20일까지 열리고, 마드리드 프라도 미술관은 '시녀들'의 거울 속 왕비를 다룬 '마리아나 데 아우스트리아'전을 2027년 3월 28일까지 엽니다.\n세 갈래로 걷습니다. 카라바조와 카라치, 베르니니가 새 언어를 만든 로마, 그 언어가 신앙과 왕권의 무대가 된 플랑드르·스페인·프랑스, 그리고 같은 빛을 집 안과 화가 자신에게 돌린 네덜란드 공화국입니다. 작품 정보는 소장처 자료와 백과사전·교재를 두 곳 이상 대조했고, 베르니니의 조각은 사진 저작권 때문에 이미지 없이 글로만 소개합니다.",
+   "en": "The word Baroque is often traced to the Portuguese barroco, an irregular pearl. Seventeenth-century European art was shaped by a Catholic Church answering the Reformation, by royal courts, and by Dutch citizens grown rich on sea trade. In Seoul, Spanish Art: 500 Years of Light and Shadow, drawn from the Hispanic Society of America in New York, runs at the Seoul Arts Center's Hangaram Design Museum until 20 January 2027, and in Madrid the Prado's exhibition on Mariana of Austria, the queen glimpsed in the mirror of Las Meninas, runs until 28 March 2027.\nWe walk in three parts: Rome, where Caravaggio, Carracci and Bernini forged a new language; Flanders, Spain and France, where that language became a stage for faith and monarchy; and the Dutch Republic, which turned the same light onto homes and onto painters themselves. Details were checked against museum texts, encyclopedias and teaching resources, at least two per work. Bernini's sculpture is introduced in text only, because photographs of it may carry their own rights."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Caravaggio%2C%20Michelangelo%20Merisi%20da%20-%20The%20Calling%20of%20Saint%20Matthew%20-%201599-1600%20%28hi%20res%29.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2001.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Vermeer%20-%20The%20Art%20of%20Painting%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Zurbar%C3%A1n%20-%20Still%20Life%20with%20Lemons%2C%20Oranges%20and%20a%20Rose.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "로마, 빛이 시작된 곳",
+     "en": "Rome, Where the Light Began"
+    },
+    "dek": {
+     "ko": "1600년 전후, 천장과 예배당과 캔버스에서 새 언어가 태어났다.",
+     "en": "Around 1600, a new language was born on ceilings, in chapels and on canvas."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "바쿠스와 아리아드네의 승리 (파르네세 갤러리 천장화)",
+       "en": "The Triumph of Bacchus and Ariadne (Farnese Gallery ceiling)"
+      },
+      "artist": {
+       "ko": "안니발레 카라치",
+       "en": "Annibale Carracci"
+      },
+      "year": "1597–1608 · 1597–1608",
+      "medium": {
+       "ko": "프레스코",
+       "en": "Fresco"
+      },
+      "headline": {
+       "ko": "로마 팔라초 파르네세 (현 주이탈리아 프랑스 대사관) · 1597–1608",
+       "en": "Palazzo Farnese, Rome (now the French Embassy) · 1597–1608"
+      },
+      "why": {
+       "ko": "추기경 오도아르도 파르네세의 주문으로, 가문 궁전 회랑의 둥근 천장을 오비디우스 '변신 이야기'에 나오는 신들의 사랑 이야기로 덮었다. 액자 그림을 천장에 옮겨 건 듯한 장면들과 그림으로 그린 가짜 건축 틀을 섞은 이 천장은, 16세기 매너리즘에서 벗어나 로마 바로크와 고전주의로 가는 길을 연 작업으로 평가된다. 볼로냐에서 사촌·형과 함께 미술 아카데미를 세운 카라치는 고전과 르네상스, 실물 드로잉을 함께 가르쳤다.",
+       "en": "Commissioned by Cardinal Odoardo Farnese, the vaulted gallery of the family palace was covered with the loves of the gods from Ovid's Metamorphoses. Mixing scenes painted like framed pictures hung on the ceiling with illusionistic painted architecture, the cycle is seen as the turn away from sixteenth-century Mannerism towards Roman Baroque and classicism. In Bologna, Carracci and his relatives had founded an academy that taught the classical and Renaissance traditions alongside life drawing."
+      },
+      "pd": true,
+      "commons": "The Triumph of Bacchus and Ariadne - Annibale Carracci - 1597 - Farnese Gallery, Rome.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Loves of the Gods",
+        "url": "https://en.wikipedia.org/wiki/The_Loves_of_the_Gods"
+       },
+       {
+        "label": "Utah Education Network · Art History · Farnese Gallery",
+        "url": "https://uen.pressbooks.pub/arth2720/chapter/annibale-farnese/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "성 마태오의 소명",
+       "en": "The Calling of Saint Matthew"
+      },
+      "artist": {
+       "ko": "카라바조",
+       "en": "Caravaggio"
+      },
+      "year": "1599–1600 · 1599–1600",
+      "medium": {
+       "ko": "캔버스에 유채, 322×340cm",
+       "en": "Oil on canvas, 322 × 340 cm"
+      },
+      "headline": {
+       "ko": "로마 산루이지데이프란체시 성당 콘타렐리 예배당 · 1599–1600",
+       "en": "Contarelli Chapel, San Luigi dei Francesi, Rome · 1599–1600"
+      },
+      "why": {
+       "ko": "카라바조가 처음 맡은 큰 성당 주문으로, 지금도 처음 걸린 예배당에 그대로 있다. 세리 마태오가 돈을 세던 어두운 방에 그리스도가 들어와 손짓으로 부르고, 한 줄기 빛이 탁자에 둘러앉은 사람들의 얼굴을 훑는다. 성스러운 장면을 당대 거리의 사람들로 그린 사실주의와 극적인 명암이 바로크 회화의 출발점이 되었다.",
+       "en": "Caravaggio's first major church commission still hangs in the chapel it was painted for. Christ enters the dim room where the tax collector Matthew sits counting money and calls him with a gesture, while a single beam of light sweeps across the faces at the table. Its radical naturalism, telling a sacred story through ordinary people of the streets, and its dramatic light became a starting point of Baroque painting."
+      },
+      "pd": true,
+      "commons": "Caravaggio, Michelangelo Merisi da - The Calling of Saint Matthew - 1599-1600 (hi res).jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Calling of Saint Matthew",
+        "url": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew"
+       },
+       {
+        "label": "Utah Education Network · Art History · Caravaggio",
+        "url": "https://uen.pressbooks.pub/arth2720/chapter/caravaggio-calling-of-st-matthew/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "홀로페르네스의 목을 베는 유디트",
+       "en": "Judith Beheading Holofernes"
+      },
+      "artist": {
+       "ko": "아르테미시아 젠틸레스키",
+       "en": "Artemisia Gentileschi"
+      },
+      "year": "1620년 무렵 · c. 1620",
+      "medium": {
+       "ko": "캔버스에 유채, 146.5×108cm",
+       "en": "Oil on canvas, 146.5 × 108 cm"
+      },
+      "headline": {
+       "ko": "피렌체 우피치 미술관 · 1620년 무렵",
+       "en": "Uffizi Galleries, Florence · c. 1620"
+      },
+      "why": {
+       "ko": "소매를 걷은 두 여인이 적장을 누르는 장면을, 피가 튀는 데까지 피하지 않고 그렸다. 우피치에 따르면 메디치 대공 코시모 2세를 위한 이 그림은 너무 거칠다는 반응 속에 갤러리 전시에서 밀려났고, 화가는 친구 갈릴레오의 도움으로 늦게야 대금을 받았다. 젠틸레스키는 로마·피렌체·나폴리 궁정에서 일하고 피렌체 미술 아카데미에 처음 들어간 여성 화가였다.",
+       "en": "Two women with their sleeves rolled up pin down the enemy general, and the painter does not look away even from the spurting blood. According to the Uffizi, the picture, made for Grand Duke Cosimo II de' Medici, provoked such strong reactions that it was refused a place in the gallery, and only with the help of her friend Galileo did she finally receive payment. Gentileschi worked at the courts of Rome, Florence and Naples and was the first woman admitted to Florence's Academy of Art and Design."
+      },
+      "pd": true,
+      "commons": "Artemisia Gentileschi - Giuditta decapita Oloferne - Google Art Project-Adjust.jpg",
+      "sources": [
+       {
+        "label": "Uffizi Galleries · Judith Beheading Holofernes",
+        "url": "https://www.uffizi.it/en/artworks/judith-beheading-holofernes"
+       },
+       {
+        "label": "Wikipedia · Judith Slaying Holofernes (Florence)",
+        "url": "https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Florence)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "성녀 테레사의 법열",
+       "en": "Ecstasy of Saint Teresa"
+      },
+      "artist": {
+       "ko": "잔 로렌초 베르니니",
+       "en": "Gian Lorenzo Bernini"
+      },
+      "year": "1647–52 · 1647–52",
+      "medium": {
+       "ko": "대리석, 실물 크기",
+       "en": "Marble, life-size"
+      },
+      "headline": {
+       "ko": "로마 산타마리아델라비토리아 성당 코르나로 예배당 · 1647–52",
+       "en": "Cornaro Chapel, Santa Maria della Vittoria, Rome · 1647–52"
+      },
+      "why": {
+       "ko": "베네치아 출신 추기경 페데리코 코르나로가 자신의 묘소가 될 예배당을 위해 주문했다. 천사가 금빛 창으로 심장을 찌르는 테레사의 환시를 대리석과 치장벽토, 그림으로 하나의 무대처럼 연출했고, 양쪽 벽 '관람석'에서는 코르나로 가문 사람들이 이 장면을 지켜본다. 관객까지 작품 안으로 끌어들이는 바로크의 특징을 잘 보여 준다.",
+       "en": "Cardinal Federico Cornaro of Venice commissioned it for the chapel that would hold his tomb. Bernini staged Teresa's vision of an angel piercing her heart with a golden spear as a single theatre of marble, stucco and paint, while members of the Cornaro family watch from boxes on either side wall. It shows the Baroque urge to draw the viewer inside the work of art."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Wikipedia · Ecstasy of Saint Teresa",
+        "url": "https://en.wikipedia.org/wiki/Ecstasy_of_Saint_Teresa"
+       },
+       {
+        "label": "Lumen Learning (Smarthistory) · Bernini's Ecstasy of St. Teresa",
+        "url": "https://courses.lumenlearning.com/suny-arthistory2/chapter/berninis-ecstasy-of-st-teresa/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "신앙과 왕권의 무대",
+     "en": "A Stage for Faith and Crown"
+    },
+    "dek": {
+     "ko": "플랑드르와 스페인, 프랑스 로렌에서 바로크는 제단과 궁정의 언어가 되었다.",
+     "en": "In Flanders, Spain and Lorraine, the Baroque became the language of altar and court."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "십자가를 세움",
+       "en": "The Elevation of the Cross"
+      },
+      "artist": {
+       "ko": "페테르 파울 루벤스",
+       "en": "Peter Paul Rubens"
+      },
+      "year": "1610–11 · 1610–11",
+      "medium": {
+       "ko": "나무판에 유채, 세 폭 제단화",
+       "en": "Oil on panel, triptych"
+      },
+      "headline": {
+       "ko": "안트베르펜 성모 대성당 · 1610–11",
+       "en": "Cathedral of Our Lady, Antwerp · 1610–11"
+      },
+      "why": {
+       "ko": "오랜 이탈리아 체류를 마치고 1608년 말 안트베르펜으로 돌아온 루벤스의 첫 대형 종교 주문으로, 원래 성 발부르가 성당 주제단을 위한 것이었다. 근육이 불거진 아홉 남자가 그리스도가 못 박힌 십자가를 사선으로 들어 올리는 순간에 미켈란젤로의 육체, 카라바조의 명암, 플랑드르의 세밀한 묘사를 한데 모았다. 이 세 폭 제단화로 플랑드르에 대형 바로크 회화가 시작되었다.",
+       "en": "Rubens's first great religious commission after he returned to Antwerp from a long stay in Italy in late 1608, it was painted for the high altar of the church of St Walburga. Nine straining, muscular men haul up the cross on a steep diagonal, combining Michelangelo's bodies, Caravaggio's light and the detailed realism of Flanders. With this triptych, large-scale Baroque painting arrived in Flemish art."
+      },
+      "pd": true,
+      "commons": "Peter Paul Rubens - Raising of the Cross - WGA20204.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Elevation of the Cross (Rubens)",
+        "url": "https://en.wikipedia.org/wiki/The_Elevation_of_the_Cross_(Rubens)"
+       },
+       {
+        "label": "Lumen Learning (Smarthistory) · Rubens in Catholic Flanders",
+        "url": "https://courses.lumenlearning.com/suny-arthistory2/chapter/rubens-elevation-of-the-cross/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "레몬과 오렌지, 장미가 있는 정물",
+       "en": "Still Life with Lemons, Oranges and a Rose"
+      },
+      "artist": {
+       "ko": "프란시스코 데 수르바란",
+       "en": "Francisco de Zurbarán"
+      },
+      "year": "1633 · 1633",
+      "medium": {
+       "ko": "캔버스에 유채, 62.2×109.5cm",
+       "en": "Oil on canvas, 62.2 × 109.5 cm"
+      },
+      "headline": {
+       "ko": "패서디나 노턴 사이먼 미술관 · 1633",
+       "en": "Norton Simon Museum, Pasadena · 1633"
+      },
+      "why": {
+       "ko": "세비야의 거장 수르바란이 서명과 날짜를 남긴 유일한 정물화다. 어두운 배경 앞 탁자에 레몬 접시, 오렌지 바구니, 물잔과 장미를 같은 간격으로 놓아 시간이 멈춘 듯한 고요를 만들었다. 미술관은 세 무리를 삼위일체로, 오렌지꽃과 물잔, 가시 없는 장미를 성모의 순결로 읽는 해석을 소개한다.",
+       "en": "This is the only still life signed and dated by Zurbarán, the great master of Seville. A dish of citrons, a basket of oranges, and a cup of water with a rose are set at equal intervals against the dark, creating a stillness outside time. The museum notes that devout viewers could read the three groups as the Trinity, and the blossoms, water and thornless rose as signs of the Virgin's purity."
+      },
+      "pd": true,
+      "commons": "Francisco de Zurbarán - Still Life with Lemons, Oranges and a Rose.jpg",
+      "sources": [
+       {
+        "label": "Norton Simon Museum · Still Life with Lemons, Oranges and a Rose",
+        "url": "https://www.nortonsimon.org/art/detail/F.1972.06.P"
+       },
+       {
+        "label": "Wikipedia · Still Life with Lemons, Oranges and a Rose",
+        "url": "https://en.wikipedia.org/wiki/Still_Life_with_Lemons,_Oranges_and_a_Rose"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "연기 나는 등불 앞의 막달라 마리아",
+       "en": "The Magdalen with the Smoking Flame"
+      },
+      "artist": {
+       "ko": "조르주 드 라 투르",
+       "en": "Georges de La Tour"
+      },
+      "year": "1635–37년 무렵 · c. 1635–37",
+      "medium": {
+       "ko": "캔버스에 유채",
+       "en": "Oil on canvas"
+      },
+      "headline": {
+       "ko": "로스앤젤레스 카운티 미술관 · 1635–37년 무렵",
+       "en": "Los Angeles County Museum of Art · c. 1635–37"
+      },
+      "why": {
+       "ko": "이야기를 덜어 내고 촛불 하나와 해골, 묵상하는 막달라 마리아만 남겼다. 미술관은 이 그림의 진짜 주인공을 촛불로 본다. 카라바조의 명암을 받아들이되 극적인 몸짓 대신 깊은 정적으로 바꾼 로렌의 화가 라 투르는 세상을 떠난 뒤 잊혔다가 1915년 이후 다시 발견되었다. 12월 24일 데일리 아트에서 3분 해설로 만날 수 있다.",
+       "en": "La Tour strips away the story, leaving only a candle, a skull and the Magdalen lost in thought; the museum calls the candle the true subject. A painter from Lorraine, he absorbed Caravaggio's contrasts of light and dark but turned drama into deep stillness. Forgotten after his death, he was rediscovered only after 1915. You can hear a three-minute commentary on this painting in Daily Art on 24 December."
+      },
+      "pd": true,
+      "commons": "Georges de La Tour - The Magdalen with the Smoking Flame - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "LACMA · The Magdalen with the Smoking Flame",
+        "url": "https://collections.lacma.org/node/238963"
+       },
+       {
+        "label": "Britannica · Georges de La Tour",
+        "url": "https://www.britannica.com/biography/Georges-de-La-Tour"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "시녀들",
+       "en": "Las Meninas"
+      },
+      "artist": {
+       "ko": "디에고 벨라스케스",
+       "en": "Diego Velázquez"
+      },
+      "year": "1656 · 1656",
+      "medium": {
+       "ko": "캔버스에 유채, 318×276cm",
+       "en": "Oil on canvas, 318 × 276 cm"
+      },
+      "headline": {
+       "ko": "마드리드 프라도 미술관 · 1656",
+       "en": "Museo del Prado, Madrid · 1656"
+      },
+      "why": {
+       "ko": "펠리페 4세의 궁정화가 벨라스케스가 다섯 살 마르가리타 공주와 시녀들, 난쟁이와 개, 그리고 큰 캔버스 앞에 선 자기 자신을 그렸다. 뒷벽 거울에 비친 왕과 왕비는 마치 관객이 선 자리에 있는 듯해, 보는 사람과 그림 속 인물의 관계를 뒤흔든다. 거울 속 왕비가 지금 프라도 특별전의 주인공 마리아나 데 아우스트리아다.",
+       "en": "Velázquez, court painter to Philip IV, shows the five-year-old Infanta Margaret Theresa with her maids of honour, two dwarfs, a dog, and himself at a huge canvas. The king and queen appear only in the mirror on the back wall, as if standing where we stand, unsettling the line between viewer and picture. The queen in that mirror is Mariana of Austria, subject of the Prado's current exhibition."
+      },
+      "pd": true,
+      "commons": "Las Meninas 01.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Las Meninas",
+        "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+       },
+       {
+        "label": "The Eclectic Light Company · Velázquez, Las Meninas",
+        "url": "https://eclecticlight.co/2019/03/12/more-than-portraits-the-paintings-of-diego-velazquez-8-las-meninas/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "네덜란드 공화국, 집 안의 빛",
+     "en": "The Dutch Republic: Light Indoors"
+    },
+    "dek": {
+     "ko": "교회 대신 시민이 그림을 샀다. 빛은 화실과 꽃병과 화가 자신에게로 향했다.",
+     "en": "Citizens, not the Church, bought the pictures; the light turned to studios, vases and painters themselves."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "자화상",
+       "en": "Self-Portrait"
+      },
+      "artist": {
+       "ko": "유딧 레이스테르",
+       "en": "Judith Leyster"
+      },
+      "year": "1630년 무렵 · c. 1630",
+      "medium": {
+       "ko": "캔버스에 유채, 74.6×65.1cm",
+       "en": "Oil on canvas, 74.6 × 65.1 cm"
+      },
+      "headline": {
+       "ko": "워싱턴 내셔널 갤러리 오브 아트 · 1630년 무렵",
+       "en": "National Gallery of Art, Washington · c. 1630"
+      },
+      "why": {
+       "ko": "붓을 든 채 몸을 돌려 관객에게 웃어 보이는 하를럼의 화가. 1633년 하를럼 성 루카 화가 길드에 들어가며 낸 작품으로 여겨진다. 수백 년 동안 프란스 할스의 그림으로 알려졌다가 1949년 미술관 소장과 함께 레이스테르의 작품으로 바로잡혔다.",
+       "en": "Brush in hand, the Haarlem painter turns to smile at us, so close she almost leans out of the frame. It is thought to be the work she submitted on joining Haarlem's Guild of St Luke in 1633. For centuries it passed as a Frans Hals, and only when the museum acquired it in 1949 was it properly given back to Leyster."
+      },
+      "pd": true,
+      "commons": "Judith Leyster - Self-Portrait - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Self-portrait by Judith Leyster",
+        "url": "https://en.wikipedia.org/wiki/Self-portrait_by_Judith_Leyster"
+       },
+       {
+        "label": "National Gallery of Art · Self-Portrait (provenance)",
+        "url": "https://www.nga.gov/collection/highlights/leyster-self-portrait.html"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "두 개의 원이 있는 자화상",
+       "en": "Self-Portrait with Two Circles"
+      },
+      "artist": {
+       "ko": "렘브란트 판 레인",
+       "en": "Rembrandt van Rijn"
+      },
+      "year": "1665–69년 무렵 · c. 1665–69",
+      "medium": {
+       "ko": "캔버스에 유채, 114.3×94cm",
+       "en": "Oil on canvas, 114.3 × 94 cm"
+      },
+      "headline": {
+       "ko": "런던 켄우드 하우스 (잉글리시 헤리티지, 아이비 유증) · 1665–69년 무렵",
+       "en": "Kenwood House, London (English Heritage, Iveagh Bequest) · c. 1665–69"
+      },
+      "why": {
+       "ko": "마흔 점이 넘는 렘브란트의 유화 자화상 가운데 하나로, 팔레트와 붓을 쥐고 허리에 손을 얹은 채 정면을 본다. 배경의 커다란 두 원은 지금도 뜻이 풀리지 않은 수수께끼다. 젖은 물감 위를 긁어 그은 선과 빠른 붓질이, 말년의 렘브란트가 여전히 당당한 거장이었음을 보여 준다.",
+       "en": "One of more than forty painted self-portraits, it shows Rembrandt with palette and brushes, a hand on his hip, facing us squarely. The two great circles behind him remain an unsolved puzzle. Lines scratched into wet paint and rapid brushwork show a late Rembrandt still asserting himself as a master."
+      },
+      "pd": true,
+      "commons": "Rembrandt Self-portrait (Kenwood).jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Self-Portrait with Two Circles",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_with_Two_Circles"
+       },
+       {
+        "label": "English Heritage · Kenwood's Rembrandt",
+        "url": "https://www.english-heritage.org.uk/about-us/search-news/kenwood-rembrandt-on-display-at-gagosian"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "회화의 기술",
+       "en": "The Art of Painting"
+      },
+      "artist": {
+       "ko": "요하네스 페르메이르",
+       "en": "Johannes Vermeer"
+      },
+      "year": "1666–68년 무렵 · c. 1666–68",
+      "medium": {
+       "ko": "캔버스에 유채, 120×100cm",
+       "en": "Oil on canvas, 120 × 100 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1666–68년 무렵",
+       "en": "Kunsthistorisches Museum, Vienna · c. 1666–68"
+      },
+      "why": {
+       "ko": "화가가 역사의 뮤즈 클리오로 분한 모델을 그리는 장면으로, 미술관은 이 그림을 회화 예술의 알레고리로 설명한다. 뒷벽의 큰 지도는 남북으로 나뉘기 전 네덜란드 17개 주를 보여 준다. 페르메이르가 죽은 뒤 아내가 지녔던 이 그림은 1940년 히틀러의 손에 들어갔다가 1946년 미술관으로 넘어왔다.",
+       "en": "A painter works on a model posing as Clio, the Muse of history; the museum describes the picture as an allegory of the art of painting. The great map on the wall shows the seventeen provinces of the Netherlands before they were divided into north and south. Kept by Vermeer's widow after his death, it was acquired by Hitler in 1940 and handed over to the museum in 1946."
+      },
+      "pd": true,
+      "commons": "Jan Vermeer - The Art of Painting - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Kunsthistorisches Museum · The Art of Painting",
+        "url": "https://khm.at/en/object/2574"
+       },
+       {
+        "label": "Wikipedia · The Art of Painting",
+        "url": "https://en.wikipedia.org/wiki/The_Art_of_Painting"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "대리석 탁자 위의 꽃 정물",
+       "en": "Still Life with Flowers on a Marble Tabletop"
+      },
+      "artist": {
+       "ko": "라헬 라위스",
+       "en": "Rachel Ruysch"
+      },
+      "year": "1716 · 1716",
+      "medium": {
+       "ko": "캔버스에 유채, 48.5×39.5cm",
+       "en": "Oil on canvas, 48.5 × 39.5 cm"
+      },
+      "headline": {
+       "ko": "암스테르담 레이크스미술관 · 1716",
+       "en": "Rijksmuseum, Amsterdam · 1716"
+      },
+      "why": {
+       "ko": "해부학·식물학 교수인 아버지의 표본 속에서 자란 라위스는 피는 철이 다른 꽃과 곤충을 한 화면에 엮었다. 1708년부터 1716년까지 팔츠 선제후 요한 빌헬름의 궁정화가로 일했고, 이 그림은 그 마지막 해에 그렸다. 17세기 유산 목록 연구에 따르면 그의 그림 한 점이 렘브란트보다 비싸게 평가되기도 했다.",
+       "en": "Raised among the specimens of her father, a professor of anatomy and botany, Ruysch combined flowers that bloom in different seasons, with insects, in a single bouquet. From 1708 to 1716 she was court painter to Johann Wilhelm, Elector Palatine, and she painted this in the last of those years. Studies of old estate inventories show that a painting by her hand could be valued above a Rembrandt."
+      },
+      "pd": true,
+      "commons": "Still Life with Flowers on a Marble Tabletop 1716 Rachel Ruysch.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Still Life with Flowers on a Marble Slab",
+        "url": "https://en.wikipedia.org/wiki/Still_Life_with_Flowers_on_a_Marble_Slab"
+       },
+       {
+        "label": "Mauritshuis · Rachel Ruysch (1664–1750)",
+        "url": "https://www.mauritshuis.nl/en/our-collection/our-masters/rachel-ruysch"
+       },
+       {
+        "label": "Rijksmuseum · Rachel Ruysch",
+        "url": "https://www.rijksmuseum.nl/en/stories/dutch-masters/story/rachel-ruysch-10"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "열두 점 모두 작가 사후 70년이 지나 퍼블릭 도메인이며, 이미지는 위키미디어 커먼즈의 공공 영역 파일(평면 작품의 사진 복제)을 썼습니다. 베르니니 '성녀 테레사의 법열'은 조각이라 사진 촬영자의 권리가 남을 수 있어 이미지를 싣지 않았습니다. 프라도·브리태니커 일부 페이지는 이번에 직접 열지 못해 백과사전과 대학 교재, 다른 미술관 자료로 대조했고, 자료마다 연도가 다른 작품은 연대를 넓게 적었습니다. 전시 일정은 예술의전당·문화체육관광부 문화포털과 이전 특집에서 확인한 프라도 정보 기준이니 방문 전 공식 사이트에서 다시 확인하시기 바랍니다. 2026년 12월 2일 기준.",
+   "en": "All twelve works are in the public domain, their makers having died more than seventy years ago; images are public-domain Wikimedia Commons files reproducing two-dimensional works. Bernini's Ecstasy of Saint Teresa is a sculpture, and photographs of it may carry the photographer's rights, so no image is shown. Some Prado and Britannica pages could not be opened this time, so details were checked against encyclopedias, university teaching texts and other museums' records; where sources differ on dates, we give a broader range. Exhibition dates follow the Seoul Arts Center, Korea's culture portal and our earlier check of the Prado; please confirm on the official websites before visiting. As of 2 December 2026."
+  }
+ },
+ {
   "id": "orsay-40-twelve",
   "asof": "2026.11.30",
   "kicker": {

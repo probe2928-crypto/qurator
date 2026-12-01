@@ -1,0 +1,82 @@
+{
+ "id": "w-tohaku-pines",
+ "segs": [
+  {
+   "ko": "안개 속에 소나무들이 서 있습니다. 일본 모모야마 시대의 화가 하세가와 도하쿠가 16세기 말에 그린 '송림도 병풍'입니다.",
+   "en": "Pine trees stand in the mist. This is Pine Trees, a pair of folding screens painted in the late sixteenth century by Hasegawa Tōhaku, one of the great masters of Japan's Momoyama period.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "여섯 폭짜리 병풍 한 쌍으로, 한 틀이 높이 156.8센티미터, 너비 356센티미터에 이릅니다. 도쿄국립박물관이 소장하고 있으며 1952년 일본 국보로 지정되었습니다. 지금 보시는 것은 왼쪽 병풍입니다.",
+   "en": "Each of the two screens has six panels and measures 156.8 centimetres high and 356 centimetres wide. They belong to the Tokyo National Museum and were designated a National Treasure of Japan in 1952. What you see here is the left-hand screen.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 소나무를 보십시오. 짙은 먹으로 그은 나무가 앞에 있고, 옅은 먹의 나무는 뒤로 물러나 안개에 녹아듭니다. 오직 먹의 농담만으로 거리와 축축한 공기를 그렸습니다.",
+   "en": "Look first at the pines. Trees drawn in dark ink stand close to us, while pale grey trees step back and dissolve into the mist. With nothing but shades of ink, Tōhaku paints distance and damp air. This is ink wash painting at its purest.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.4
+  },
+  {
+   "ko": "붓질을 가까이 보십시오. 솔잎이 빠르고 거친 획으로 그어져 있습니다. 거친 종이에 짚으로 만든 붓을 썼다는 설명도 있습니다. 그래서 이 큰 화면에서도 획에 힘이 살아 있습니다.",
+   "en": "Come closer to the brushwork. The needles are flung down in quick, rough strokes. According to one account, Tōhaku used a brush made of straw on fairly coarse paper, which let him keep his strokes bold across such a large surface.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.6
+  },
+  {
+   "ko": "이제 나무 사이를 보십시오. 아무것도 그리지 않은 빈 종이가 넓게 남아 있습니다. 이 빈자리가 안개가 되고 빛이 됩니다. 사물 사이의 여백을 뜻하는 일본의 미감, 곧 마의 감각으로 자주 설명됩니다.",
+   "en": "Now look between the trees. Wide areas of paper are left completely empty. That emptiness becomes mist, and light, and silence. Writers often connect it with ma, the Japanese sense of meaningful space between things.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "오른쪽 위, 나무들 너머를 찾아보십시오. 흰 산봉우리가 희미하게 보입니다. 늦가을일까요, 눈이 녹는 이른 봄일까요. 박물관은 정답이 없으니 저마다 떠오르는 풍경을 보라고 권합니다.",
+   "en": "Search the upper right, beyond the trees. A white mountain peak appears faintly in the distance. Is this late autumn, with winter on its way, or early spring as the snow begins to melt? The museum's own text says there is no right or wrong answer, and invites each of us to find our own landscape.",
+   "x": 0.8,
+   "y": 0.25,
+   "z": 1.5
+  },
+  {
+   "ko": "어디를 그린 것인지도 정해져 있지 않습니다. 도하쿠의 고향 노토 반도 바닷가의 솔숲이라는 말도 있고, 옛 그림에 자주 나오는 미호노마쓰바라라는 설도 있습니다.",
+   "en": "Nor do we know exactly where this is. Some say it shows a pine grove on the coast of the Noto Peninsula, Tōhaku's home province. Others suggest famous places of older Japanese painting, such as the pine beach of Miho no Matsubara.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 병풍에는 수수께끼가 많습니다. 종이 이음매가 고르지 않고, 화가의 도장도 흔히 쓰던 모양이 아닙니다. 그래서 본 작품을 위한 밑그림이었을 수 있다는 의견도 있습니다.",
+   "en": "The screens hold other mysteries. The joined sheets of paper are slightly irregular, and the artist's seals are not in their usual form. For these reasons some scholars think the work may have begun as a preparatory study rather than a finished commission.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.2
+  },
+  {
+   "ko": "도하쿠는 1539년 노토에서 태어났습니다. 교토로 올라가 다도의 대가 센노 리큐와 권력자 도요토미 히데요시의 후원을 받았고, 1610년 세상을 떠났습니다. 중국 화승 목계의 수묵과 셋슈의 화풍을 배웠지만, 이렇게 큰 수묵 병풍은 중국에도 없던 일본의 새로운 시도였습니다.",
+   "en": "Tōhaku was born in 1539 in Noto. He moved to Kyoto, where he won the support of the tea master Sen no Rikyū and the ruler Toyotomi Hideyoshi, and he died in 1610. He learned from the ink painting of the Chinese monk Muqi and from the style of Sesshū, yet monochrome ink on this huge scale was a Japanese innovation never seen in China.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "병풍 앞에서 앞뒤로 천천히 움직여 보라는 안내가 있습니다. 그림 속 땅과 내가 선 바닥이 이어지는 자리가 있다고 합니다. 그 순간 솔숲 안으로 걸어 들어가는 느낌이 듭니다.",
+   "en": "The museum suggests one more way of looking. Stand in front of the screens and move slowly forward and back, until the ground in the painting seems to join the floor beneath your feet. At that point, it feels as if you could walk straight into the pine grove.",
+   "x": 0.5,
+   "y": 0.7,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 그린 것보다 그리지 않은 것이 더 많은 그림입니다. 오늘은 창밖 풍경에서 빈자리를 한번 찾아보시기 바랍니다.",
+   "en": "Step back and look once more. There is more here that is left unpainted than painted, and yet the whole grove seems to breathe. Today, look out of a window and notice the empty spaces in the view.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

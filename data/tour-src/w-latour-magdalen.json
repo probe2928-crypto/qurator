@@ -1,0 +1,75 @@
+{
+ "id": "w-latour-magdalen",
+ "segs": [
+  {
+   "ko": "어두운 방에서 한 여인이 촛불을 바라보고 있습니다. 프랑스 화가 조르주 드 라 투르가 1635년에서 1637년 무렵 그린 '연기 나는 등불 앞의 막달라 마리아'입니다.",
+   "en": "In a dark room, a young woman gazes at a candle. This is The Magdalen with the Smoking Flame, painted around 1635 to 1637 by the French artist Georges de La Tour.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 로스앤젤레스 카운티 미술관이 소장하고 있습니다. 1977년 아먼슨 재단이 사들여 미술관에 기증했습니다. 거의 같은 구도의 다른 판본은 파리 루브르에 있습니다.",
+   "en": "It is painted in oil on canvas and belongs to the Los Angeles County Museum of Art. The Ahmanson Foundation bought it and gave it to the museum in 1977. A second, almost identical version hangs in the Louvre in Paris, with small differences in the books and the shape of the flame.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 마리아의 얼굴을 보십시오. 한 손으로 턱을 괴고 불꽃을 바라봅니다. 예전 그림 속 막달라 마리아는 흔히 동굴 속이나 늙은 모습이었습니다. 미술관은 이 그림이 시간과 장소보다 마리아의 마음을 보여 준다고 설명합니다.",
+   "en": "Look first at Mary's face. She rests her chin on one hand and stares into the flame. In older pictures the penitent Magdalen was usually shown in her cave, or as an old woman. Here, the museum notes, there is no story at all: the subject is her state of mind and heart, rather than any time or place.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.5
+  },
+  {
+   "ko": "무릎 위를 보십시오. 해골이 놓여 있고, 다른 손이 그 위에 가만히 얹혀 있습니다. 해골은 죽음을 생각하게 하는 오랜 상징입니다. 그러나 그 손길은 두려움보다 차분함에 가깝습니다.",
+   "en": "Now look at her lap. A skull rests there, and her other hand lies gently on top of it. The skull is the old reminder of death, yet it is held here not with fear but with calm.",
+   "x": 0.5,
+   "y": 0.65,
+   "z": 1.5
+  },
+  {
+   "ko": "탁자 위에는 책과 십자가, 밧줄 채찍이 있습니다. 성경과 고행의 도구가 분위기를 만들지만, 미술관은 이 그림의 진짜 주인공이 마리아가 바라보는 촛불이라고 말합니다.",
+   "en": "On the table lie books, a cross and a rope scourge. The scriptures and the instrument of penance set the mood, but according to the museum the true subject of the painting is the candle at which she gazes in her meditation.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.3
+  },
+  {
+   "ko": "불꽃을 보십시오. 위로 가늘게 연기가 피어오릅니다. 미술관은 이 빛을 십자가의 성 요한을 따르던 이들이 말한 사랑의 살아 있는 불꽃에 견줍니다. 영혼의 어두운 밤을 지나 다가가는 빛이라는 뜻입니다.",
+   "en": "Look closely at the flame, and at the thin thread of smoke rising from it. The museum compares this light to what followers of Saint John of the Cross called the living flame of love, the light toward which spiritual pilgrims are drawn out of the dark night of the soul.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.6
+  },
+  {
+   "ko": "질감도 살펴보십시오. 매끈한 해골과 가죽 책은 빛을 저마다 다르게 되비춥니다. 무거운 치마와 얇게 구겨진 블라우스, 매끄러운 살결과 머리카락이 하나하나 구별됩니다.",
+   "en": "Notice the textures. The polished skull and the leather books catch the light in different ways. Mary's heavy skirt, her thin wrinkled blouse, her smooth skin and her hair are each painted with distinct care, and every spare detail is balanced against the light.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.2
+  },
+  {
+   "ko": "라 투르는 1593년 로렌 지방의 빅쉬르세유에서 태어났습니다. 평생 지방에서 활동했지만 그의 그림은 왕 루이 13세 같은 수집가들이 소장했습니다. 카라바조를 따르던 화가들에게서 극적인 명암 대비를 배운 것으로 보입니다.",
+   "en": "La Tour was born in 1593 in Vic-sur-Seille, in the duchy of Lorraine, and spent his whole career far from the great artistic capitals. Even so, his paintings were collected by King Louis XIII and by the Duke of Lorraine. He probably learned his dramatic contrasts of light and dark from followers of Caravaggio, but he made them strangely still.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "그는 1652년 뤼네빌에서 세상을 떠났고, 그 뒤 오랫동안 잊혔습니다. 1915년 이후 독일 미술사학자 헤르만 포스 등이 그의 작품을 하나하나 가려내면서, 프랑스 회화의 거장으로 다시 자리 잡았습니다.",
+   "en": "He died in Lunéville in 1652 and was then almost entirely forgotten. Only after 1915, when the German art historian Hermann Voss and other scholars began to identify his works, did he regain his place as one of the giants of French painting. His simplified forms can look surprisingly modern.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 방 안에서 빛나는 것은 촛불 하나뿐이고, 나머지는 모두 어둠 속에서 기다립니다. 오늘 밤에는 불을 조금 낮추고 작은 빛 하나를 오래 바라보시기 바랍니다.",
+   "en": "Step back and look again. In the whole room there is only one source of light, a small flame, and everything else waits in shadow. Tonight, perhaps, lower the lights and spend a few quiet minutes in contemplation of a single candle.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

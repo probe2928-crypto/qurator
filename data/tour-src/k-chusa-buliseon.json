@@ -1,0 +1,75 @@
+{
+ "id": "k-chusa-buliseon",
+ "segs": [
+  {
+   "ko": "가운데에 난초 한 포기가 있습니다. 조선 후기의 학자이자 서예가인 추사 김정희가 그린 '불이선란도'입니다.",
+   "en": "In the middle of the paper stands a single orchid. This is Buliseonrando, the Orchid of Non-Duality, painted by Kim Jeong-hui, the great late Joseon scholar and calligrapher better known by his pen name, Chusa.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "종이에 먹으로만 그렸습니다. 국립중앙박물관이 소장하고 있고, 2023년 보물로 지정되었습니다. 2018년 소장가 손창근 선생이 박물관에 기증한 작품입니다.",
+   "en": "It is painted in ink alone, on paper. It belongs to the National Museum of Korea, and in 2023 it was designated a national Treasure. The collector Son Chang-geun gave it to the museum in 2018, together with many other works he had kept for decades.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 난초를 보십시오. 옅고 메마른 먹으로 몇 번 그은 잎이 바람에 꺾이듯 휘어 있습니다. 붓이 지나간 자리에 하얀 종이가 비쳐 보입니다. 붓에 먹을 적게 묻혀 빠르게 그은 흔적입니다.",
+   "en": "Look first at the orchid. A few strokes of pale, dry ink bend like leaves caught in the wind. Where the brush passed, white paper shows through the strokes. This is the trace of a brush carrying very little ink and moving fast, a technique that leaves the lines broken and alive.",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.5
+  },
+  {
+   "ko": "김정희는 난을 그릴 때 글씨를 쓰듯 붓을 써야 한다고 생각했습니다. 그는 이 난초를 초서와 예서의 기이한 필법으로 그렸다고 그림 위에 직접 적었습니다. 반은 그림이고 반은 글씨인 셈입니다.",
+   "en": "Kim believed that an orchid should be painted with the brush of a calligrapher. On the painting itself he wrote that he had drawn it using the strange methods of cursive and clerical script. In other words, this orchid is half a picture and half a piece of writing.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.3
+  },
+  {
+   "ko": "이제 난초를 둘러싼 글씨를 보십시오. 짙은 먹으로 쓴 글이 네 군데 있습니다. 김정희가 네 번에 걸쳐 쓴 것으로, 글씨의 모양과 크기가 저마다 다릅니다. 빈 종이를 글씨가 또 하나의 잎처럼 채웁니다.",
+   "en": "Now look at the writing that surrounds the orchid. There are four inscriptions in dark ink, added by Kim on four separate occasions, each in a different style and size. They fill the empty paper almost like further leaves of the plant.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "맨 위의 글에는 이런 뜻이 담겨 있습니다. 난초를 치지 않은 지 스무 해 만에 우연히 마음속 하늘의 이치를 그려 냈다는 것입니다. 그는 이것을 둘이 아닌 경지, 곧 불이선이라 불렀습니다. 그림의 이름이 여기서 나왔습니다.",
+   "en": "The inscription at the top says, in effect, that he had not painted an orchid for twenty years, and then, by chance, brought out the nature of heaven within himself. He called this the Zen of non-duality, the state in which things that seem opposed are no longer two. That phrase gave the painting its name.",
+   "x": 0.5,
+   "y": 0.2,
+   "z": 1.5
+  },
+  {
+   "ko": "다른 글에는 웃음이 묻어납니다. 원래 달준이라는 아이에게 주려고 그렸는데, 제자 오규일이 보고는 억지로 빼앗아 가니 우습다고 적었습니다. 보물이 된 그림에 이런 사연이 남아 있습니다.",
+   "en": "Another inscription is full of humour. Kim writes that he had painted the orchid for Daljun, the boy who served him, but his pupil O Gyu-il saw it and carried it off by force, which he found laughable. A national Treasure keeps this small and very human story.",
+   "x": 0.5,
+   "y": 0.65,
+   "z": 1.4
+  },
+  {
+   "ko": "붉은 인장도 찾아보십시오. 최근 조사에서 모두 열다섯 개가 확인되었습니다. 다섯 개는 김정희가 찍었고, 나머지는 서예가 손재형 등 이 그림을 거쳐 간 소장가들의 것입니다.",
+   "en": "Look also for the red seals. A recent study counted fifteen of them. Five were stamped by Kim himself. The rest belong to later owners, among them the calligrapher Son Jae-hyeong, who left their marks as the sheet passed from hand to hand. Together they are a record of everyone who has loved this painting.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "김정희는 제주도와 함경도 북청에서 두 차례 유배를 겪었습니다. 1852년 유배에서 풀려나 아버지의 묘소가 있는 과천에서 노년을 보냈고, 이 그림은 그 시기에 완성되었습니다. 그리고 1856년 세상을 떠났습니다.",
+   "en": "Kim's later life was marked by exile. From 1840 to 1848 he was banished to Jeju Island, and in 1851 he was sent away again, this time to Bukcheong in the far north. Released in 1852, he spent his last years in Gwacheon, near his father's grave, and it was there that this orchid was completed. He died in 1856.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 난초와 글씨와 인장이 한 화면에서 어울립니다. 그림과 글씨가 하나라는 그의 생각이 이 한 장에 담겨 있습니다. 오늘은 좋아하는 글자 하나를 천천히 써 보시기 바랍니다.",
+   "en": "Step back and see the whole sheet. Orchid, writing and seals sit together in one quiet balance. Kim's belief that painting and calligraphy are one is made visible on a single page. Today, perhaps, write one word you love, slowly, as if you were painting it.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
