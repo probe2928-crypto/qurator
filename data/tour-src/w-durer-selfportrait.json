@@ -1,0 +1,82 @@
+{
+ "id": "w-durer-selfportrait",
+ "segs": [
+  {
+   "ko": "한 남자가 어두운 배경 앞에서 정면으로 우리를 바라봅니다. 독일 화가 알브레히트 뒤러가 1500년에 그린 '모피 코트를 입은 자화상'입니다.",
+   "en": "A man looks straight out at us from a dark background. This is the Self-Portrait with Fur-Trimmed Robe, painted in 1500 by the German artist Albrecht Dürer.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "피나무 판에 유채로 그렸고, 세로 67.1센티미터, 가로 48.9센티미터입니다. 독일 뮌헨의 알테 피나코테크가 소장하고 있습니다.",
+   "en": "It is painted in oil on a limewood panel, 67.1 by 48.9 centimetres, a little over two feet tall. It hangs today in the Alte Pinakothek in Munich.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "먼저 자세를 보십시오. 당시 초상화는 얼굴을 비스듬히 돌린 모습이 일반적이었고, 뒤러 자신도 앞선 두 점의 자화상에서는 그렇게 앉았습니다. 그런데 여기서는 몸과 얼굴이 완전한 정면입니다.",
+   "en": "Look first at the pose. Around 1500 the usual portrait showed the sitter turned at an angle, in a three-quarter view, and Dürer had used that pose himself in his two earlier painted self-portraits. Here, body and face are fully frontal, almost perfectly symmetrical.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.25
+  },
+  {
+   "ko": "그 무렵 이런 정면 모습은 세상을 구원하는 그리스도를 그린 성화에서 주로 볼 수 있었습니다. 가운데로 가른 긴 머리와 짧은 수염도 그런 성화를 닮았습니다. 그래서 이 그림은 대담한 자부심으로도, 재능은 신이 준 것이라는 고백으로도 읽혀 왔습니다.",
+   "en": "To viewers of the time, a frontal face belonged above all to religious images of Christ as Saviour of the World. The long hair parted in the middle and the short beard echo those images too. So the painting has been read both as a statement of astonishing pride and as an acknowledgement that the artist's gift comes from God.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 1.5
+  },
+  {
+   "ko": "두 눈을 보십시오. 눈길이 우리를 곧게 향합니다. 배경에는 방도 창도 풍경도 없어, 화가는 시간과 장소를 떠나 오직 보는 사람과 마주 섭니다.",
+   "en": "Now the eyes. They meet ours directly, steady and calm. The background is plain and dark, with no room, no window and no landscape, so the painter seems to stand outside any particular time or place, face to face only with the viewer.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 2.0
+  },
+  {
+   "ko": "가슴 앞의 오른손을 보십시오. 손가락이 모피 깃을 쓰다듬듯 굽어 있습니다. 축복하는 손짓을 떠올리게 하면서, 동시에 그림을 그리는 화가의 손입니다. 미술관은 보는 일과 만드는 일이 이 그림의 주제라고 설명합니다.",
+   "en": "Look down at his right hand, raised in front of his chest. The fingers curl into the fur of his collar. The gesture recalls a hand raised in blessing, yet it is also the hand of a working painter. The museum describes the picture as being about two things: the act of seeing and the act of creating.",
+   "x": 0.5,
+   "y": 0.78,
+   "z": 1.7
+  },
+  {
+   "ko": "이제 양쪽의 글을 보십시오. 왼쪽 위에는 1500이라는 숫자와 그 아래 뒤러의 머리글자가 있습니다. 큰 에이 안에 디를 넣은 이 표시는 그의 그림과 판화 곳곳에 서명처럼 들어갔습니다.",
+   "en": "Now read the writing that floats in the dark on either side. At upper left is the date, 1500, and beneath it Dürer's monogram, a large A with a D tucked inside it, the mark he used like a signature across his paintings and prints.",
+   "x": 0.25,
+   "y": 0.25,
+   "z": 1.6
+  },
+  {
+   "ko": "오른쪽에는 라틴어 글이 있습니다. 나, 뉘른베르크의 알브레히트 뒤러가 스물여덟 살에 알맞은 색으로 나를 그렸다는 뜻입니다. 미술관은 낱말 하나하나를 신중하게 골랐다고 설명합니다.",
+   "en": "At right is a Latin inscription: I, Albrecht Dürer of Nuremberg, portrayed myself in appropriate colours, aged twenty-eight years. The museum notes that every word was carefully chosen; the Latin can also be read as everlasting colours.",
+   "x": 0.75,
+   "y": 0.4,
+   "z": 1.6
+  },
+  {
+   "ko": "왜 하필 1500년이었을까요. 중세 사람들은 스물여덟 살을 젊음에서 성숙으로 넘어가는 나이로 여겼고, 1500년은 새 세기의 문턱이었습니다. 숫자 아래 놓인 머리글자는 서기를 뜻하는 줄임말로도 읽힙니다. 화가의 한 시절과 세상의 한 시절이 이 그림에서 겹칩니다.",
+   "en": "Why 1500? In the medieval idea of the ages of life, twenty-eight marked the passage from youth to maturity, and the year 1500 stood at the threshold of a new century. Placed under the date, the letters A and D can also be read as Anno Domini, the year of our Lord. A turning point in the painter's life and a turning point in time meet on this panel.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "뒤러는 이 그림을 고향 뉘른베르크 시의회에 넘긴 것으로 보입니다. 그림은 1805년 바이에른 왕실 컬렉션에 팔려 뮌헨으로 왔습니다.",
+   "en": "Dürer probably gave or sold the painting to the city council of Nuremberg, his home town, where it seems to have remained on public view until 1805. In that year it was sold to the Bavarian royal collection, and it has been in Munich ever since.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 오백 년도 더 전의 얼굴이 지금도 우리를 똑바로 봅니다. 한 해가 바뀌는 이때, 오늘의 나를 그린다면 어떤 얼굴로 세상을 마주하고 싶은지 떠올려 보시기 바랍니다.",
+   "en": "Step back and look once more. A face painted more than five hundred years ago still holds our gaze. As one year turns into the next, ask yourself: if you painted your own portrait today, how would you choose to face the world?",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

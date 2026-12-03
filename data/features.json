@@ -1,5 +1,502 @@
 [
  {
+  "id": "korean-ceramics-12",
+  "asof": "2026.12.04",
+  "kicker": {
+   "ko": "한국 미술",
+   "en": "Korean Art"
+  },
+  "title": {
+   "ko": "청자에서 달항아리까지, 한국 도자 명품 12점",
+   "en": "From Celadon to Moon Jar: Twelve Masterpieces of Korean Ceramics"
+  },
+  "dek": {
+   "ko": "송나라 사신이 감탄한 고려 비색부터 올해 보물이 된 분청 편병, 비워서 완성한 달항아리까지. 국보와 보물 열두 점으로 흙과 불의 천 년을 읽습니다.",
+   "en": "From the jade-green celadon that dazzled a Song envoy to a buncheong flask named a Treasure this year and the moon jar made beautiful by emptiness: a thousand years of clay and fire in twelve National Treasures and Treasures."
+  },
+  "intro": {
+   "ko": "1123년 고려에 온 송나라 사신 서긍은 사자 모양 청자 향로를 으뜸으로 꼽았고, 송나라 문헌은 고려의 비색을 천하제일이라 적었습니다. 그 흙과 불의 전통은 조선의 분청사기와 백자로 이어졌습니다. 올해 6월에는 일제강점기에 반출됐다가 2018년 돌아온 분청사기 편병이 보물로 새로 지정됐고, 전남 강진 고려청자박물관에서는 기증유물 특별전 '아름다운 이음-傳'이 2027년 2월 28일까지 열립니다.\n세 갈래로 걷습니다. 12세기 비색과 상형청자, 상감과 동화와 분청이 연 자유로운 장식, 그리고 궁중 화원이 그림을 올린 백자와 아무것도 그리지 않은 달항아리입니다. 국보 11점과 올해 보물이 된 1점을 골랐고, 지정 정보와 소장처는 한국민족문화대백과사전·국가유산포털과 언론 보도를 두 곳 이상 대조했습니다. 도자기 사진은 촬영자의 권리가 남을 수 있어, 자유 이용 허락이 확인된 4점만 출처와 함께 싣고 나머지는 글로 소개합니다.",
+   "en": "Xu Jing, a Song envoy who visited Goryeo in 1123, ranked the lion-shaped celadon incense burner above all others, and a Song writer called Goryeo's jade-green glaze the best under heaven. That tradition of clay and fire passed into the buncheong and white porcelain of Joseon. This June a buncheong flask taken to Japan in the colonial era and brought home in 2018 was newly designated a Treasure, and in Gangjin, the old heartland of celadon, the Goryeo Celadon Museum's exhibition of donated pieces, Beautiful Connections, runs until 28 February 2027.\nWe walk three paths: twelfth-century jade-green and sculptural celadon; the free decoration opened up by inlay, copper red and buncheong; and porcelain painted by court artists alongside the moon jar, painted with nothing at all. We chose eleven National Treasures and one piece named a Treasure this year, checking designations and collections against the Encyclopedia of Korean Culture, the Korea Heritage Service portal and press reports. Photographs of ceramics can carry the photographer's rights, so only four images with confirmed free licences appear, with credits; the rest are presented in words."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%B2%AD%EC%9E%90%20%EC%96%B4%EB%A3%A1%20%EB%AA%A8%EC%96%91%20%EC%A3%BC%EC%A0%84%EC%9E%90.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "고려 비색, 흙으로 빚은 조각",
+     "en": "Goryeo Jade-Green, Sculpture in Clay"
+    },
+    "dek": {
+     "ko": "12세기, 맑은 비색 유약과 동물·식물을 본뜬 상형청자가 절정에 이르렀다.",
+     "en": "In the twelfth century, clear jade-green glaze and celadon shaped like animals and plants reached their peak."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "청자 참외모양 병",
+       "en": "Celadon Melon-shaped Bottle"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "1146년 무렵 · c. 1146",
+      "medium": {
+       "ko": "청자",
+       "en": "Celadon"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 1146년 무렵",
+       "en": "National Museum of Korea · National Treasure · c. 1146"
+      },
+      "why": {
+       "ko": "고려 인종(재위 1122~1146)의 장릉에서 1146년이 적힌 시책과 함께 나왔다고 전해, 고려청자 전성기의 연대를 알려 주는 기준 작품이다. 참외 모양 몸통 위로 참외꽃 같은 입이 벌어지고 치마 주름 같은 높은 굽이 받친다. 무늬 없이 맑은 비색 유약과 단정한 형태만으로 12세기 비색청자의 정수를 보여 준다.",
+       "en": "Said to come from the tomb of King Injong (r. 1122–1146), found with a funerary tablet dated 1146, it anchors the chronology of Goryeo celadon at its height. A melon-shaped body opens into a mouth like a melon flower and rests on a tall foot pleated like a skirt. With no decoration at all, the clear jade-green glaze and poised form alone show twelfth-century celadon at its finest."
+      },
+      "pd": true,
+      "commons": "청자 참외모양 병 01.jpg",
+      "imgCredit": {
+       "text": "Photo: Eggmoon · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%B0%B8%EC%99%B8%EB%AA%A8%EC%96%91_%EB%B3%91_01.jpg"
+      },
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 청자 참외모양 병",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056660"
+       },
+       {
+        "label": "The Korea Herald · Melon-shaped Celadon Bottle (2026)",
+        "url": "https://www.koreaherald.com/article/10757075"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "청자 어룡형 주전자",
+       "en": "Celadon Ewer in the Shape of a Dragon-Fish"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "12세기 · 12th century",
+      "medium": {
+       "ko": "청자, 높이 24.4cm",
+       "en": "Celadon, H. 24.4 cm"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 12세기",
+       "en": "National Museum of Korea · National Treasure · 12th century"
+      },
+      "why": {
+       "ko": "용의 머리에 물고기의 몸을 한 상상의 동물 어룡을 통째로 본뜬 상형청자다. 벌린 입으로 물을 따르고, 지느러미와 비늘은 가는 음각과 양각으로, 눈동자는 철화 안료로 찍었다. 2025년 국립중앙박물관의 CT 조사에서 몸체를 물레로 항아리처럼 빚은 뒤 한쪽을 좁히고 머리·수염·손잡이를 따로 붙인 제작 과정이 확인됐다.",
+       "en": "A sculptural celadon in the form of a mythical dragon-fish, with a dragon's head and a fish's body. Water pours from the open mouth; fins and scales are finely incised and moulded, and the pupils are dotted with iron pigment. A 2025 CT study by the National Museum of Korea showed that the body was thrown on the wheel like a jar, then narrowed on one side, with the head, whiskers and handle made separately and attached."
+      },
+      "pd": true,
+      "commons": "청자 어룡 모양 주전자.jpg",
+      "imgCredit": {
+       "text": "국립중앙박물관 · 공공누리 제1유형",
+       "url": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%96%B4%EB%A3%A1_%EB%AA%A8%EC%96%91_%EC%A3%BC%EC%A0%84%EC%9E%90.jpg"
+      },
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 청자 어룡형 주전자",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056624"
+       },
+       {
+        "label": "뉴시스 · 청자 어룡모양 주전자 CT 조사 (2025)",
+        "url": "https://www.newsis.com/view/NISX20250210_0003059217"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "청자 사자형뚜껑 향로",
+       "en": "Celadon Incense Burner with Lion-shaped Lid"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "12세기 전반 · First half of the 12th century",
+      "medium": {
+       "ko": "청자",
+       "en": "Celadon"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 12세기 전반",
+       "en": "National Museum of Korea · National Treasure · first half of the 12th century"
+      },
+      "why": {
+       "ko": "세 발 달린 몸통에서 피운 향의 연기가 뚜껑 위 사자의 벌린 입으로 나오도록 만들었다. 1123년 송나라 사신으로 고려에 온 서긍은 『고려도경』에서 이런 사자 모양 향로를 가장 뛰어난 것으로 꼽았다. 사자의 눈동자는 철화 안료로 찍었고, 같은 종류의 파편이 강진 사당리 가마터에서 나왔다.",
+       "en": "Smoke from incense burning in the three-legged bowl was meant to drift out through the open mouth of the lion seated on the lid. Xu Jing, a Song envoy who came to Goryeo in 1123, singled out lion-shaped burners like this as the finest of all in his illustrated account of the kingdom. The lion's eyes are dotted with iron pigment, and matching shards have been found at the Sadang-ri kilns in Gangjin."
+      },
+      "pd": true,
+      "commons": "청자 사자형뚜껑 향로 01.JPG",
+      "imgCredit": {
+       "text": "Photo: Eggmoon · CC BY-SA 3.0",
+       "url": "https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%82%AC%EC%9E%90%ED%98%95%EB%9A%9C%EA%BB%91_%ED%96%A5%EB%A1%9C_01.JPG"
+      },
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 청자 사자형뚜껑 향로",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056625"
+       },
+       {
+        "label": "The Korea Times · Sculpted Celadon of the Goryeo Dynasty (2024)",
+        "url": "https://www.koreatimes.co.kr/photos/photonews/20241125/goryeos-jade-green-treasures-revealed-at-national-museum-of-korea"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "청자 투각 칠보문뚜껑 향로",
+       "en": "Celadon Incense Burner with Openwork Lid"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "12세기 · 12th century",
+      "medium": {
+       "ko": "청자, 높이 15.3cm",
+       "en": "Celadon, H. 15.3 cm"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 12세기",
+       "en": "National Museum of Korea · National Treasure · 12th century"
+      },
+      "why": {
+       "ko": "둥근 고리를 엮어 뚫은 뚜껑, 국화잎이 감싼 꽃봉오리 같은 몸체, 세 마리 토끼가 등으로 받친 받침까지 음각·양각·투각·상감·첩화를 한 점에 모았다. 송나라 문헌이 '고려비색 천하제일'이라 적은 바로 그 시기의 작품으로, 2022년 새로 꾸민 국립중앙박물관 청자실 '고려비색' 공간의 한가운데 자리를 받았다.",
+       "en": "A pierced lid of interlocking rings, a body like a bud wrapped in chrysanthemum leaves, and three small rabbits carrying the whole on their backs: incising, moulding, openwork, inlay and appliqué all meet in one piece. It dates from the very period when a Song writer called Goryeo's jade-green the best under heaven, and when the National Museum of Korea reopened its celadon gallery in 2022, it was given the centre of the Goryeo Bisaek room."
+      },
+      "pd": true,
+      "commons": "Korea-Goryeo celadon-Incense burner-01.jpg",
+      "imgCredit": {
+       "text": "Photo: xcoldricex (Flickr) · CC BY-SA 2.0",
+       "url": "https://commons.wikimedia.org/wiki/File:Korea-Goryeo_celadon-Incense_burner-01.jpg"
+      },
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 청자 투각 칠보문뚜껑 향로",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056695"
+       },
+       {
+        "label": "서울신문 · 국립중앙박물관 청자실 개편 (2022)",
+        "url": "https://www.seoul.co.kr/news/life/exhibition/2022/11/22/20221122500243"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "상감에서 분청으로, 장식의 자유",
+     "en": "From Inlay to Buncheong: Freedom of Decoration"
+    },
+    "dek": {
+     "ko": "고려가 연 상감과 붉은 동화, 조선 초 분청의 거침없는 긁개와 붓.",
+     "en": "Goryeo's inlay and copper red, then the bold scraping and brushwork of early Joseon buncheong."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "청자 상감운학문 매병",
+       "en": "Celadon Prunus Vase with Inlaid Cloud and Crane Design"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "고려 · Goryeo",
+      "medium": {
+       "ko": "상감청자",
+       "en": "Inlaid celadon"
+      },
+      "headline": {
+       "ko": "간송미술관 · 국보 · 고려",
+       "en": "Kansong Art Museum · National Treasure · Goryeo dynasty"
+      },
+      "why": {
+       "ko": "그릇 표면을 파고 흰 흙과 붉은 흙을 메워 무늬를 내는 상감은 고려가 독자적으로 꽃피운 기법이다. 흑백 이중 원 안의 학은 하늘로 오르고 원 밖의 학은 내려오도록 배치해, 병을 돌려 보면 학이 끝없이 날아오르고 내려앉는 듯하다. 입에서 굽까지 흐르는 선과 풍만한 어깨로 고려 상감청자를 대표하는 작품이다.",
+       "en": "Inlay, in which designs are carved into the clay and filled with white and red slip, was the technique Goryeo potters made their own. Cranes inside the black-and-white double circles fly upwards while those outside fly down, so that as the vase turns the birds seem endlessly to rise and settle among the clouds. With its flowing line from mouth to foot and full shoulders, it is the emblem of Goryeo inlaid celadon."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국학중앙연구원 DH 교육용 위키 · 청자 상감운학문 매병",
+        "url": "https://dh.aks.ac.kr/Edu/wiki/index.php/%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90%EC%9A%B4%ED%95%99%EB%AC%B8_%EB%A7%A4%EB%B3%91"
+       },
+       {
+        "label": "경향신문 · 간송문화전, 두 도자기 이야기 (2014)",
+        "url": "https://www.khan.co.kr/article/201407072113295/amp"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "청자 동화연화문 표주박모양 주전자",
+       "en": "Celadon Gourd-shaped Ewer with Lotus Design in Underglaze Copper"
+      },
+      "artist": {
+       "ko": "고려 도공",
+       "en": "Goryeo potter"
+      },
+      "year": "1257년 이전 · Before 1257",
+      "medium": {
+       "ko": "청자, 높이 33.2cm",
+       "en": "Celadon, H. 33.2 cm"
+      },
+      "headline": {
+       "ko": "리움미술관 · 국보 · 1257년 이전",
+       "en": "Leeum Museum of Art · National Treasure · before 1257"
+      },
+      "why": {
+       "ko": "무신정권 집권자 최항(1257년 사망)의 강화도 무덤에서 묘지와 함께 나왔다고 전해, 고려청자의 연대를 가늠하는 기준이 된다. 연잎 가장자리에 산화동 안료로 붉은 테를 둘렀고, 잘록한 목에는 연봉오리를 껴안은 동자를, 손잡이 위에는 작은 개구리를 앉혔다. 붉은 동화와 흰 점, 검은 점이 어울린 상형청자의 드문 걸작이다.",
+       "en": "Said to have been found with an epitaph in the Ganghwa Island tomb of Choe Hang, the military ruler who died in 1257, it is a key marker for dating Goryeo celadon. The edges of the lotus petals are touched with red copper pigment, a child hugging a lotus bud sits at the narrow neck, and a tiny frog perches on the handle. Copper red, white dots and black dots make it a rare masterpiece of sculptural celadon."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 청자 동화 연화문 표주박모양 주전자",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056690"
+       },
+       {
+        "label": "국가유산포털 · 청자 동화연화문 표주박모양 주전자",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1111101330000"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "분청사기 박지철채모란문 자라병",
+       "en": "Buncheong Turtle-shaped Bottle with Sgraffito Peony Design"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "조선 전기 · Early Joseon",
+      "medium": {
+       "ko": "분청사기, 높이 9.4cm, 몸지름 23cm",
+       "en": "Buncheong stoneware, H. 9.4 cm, D. 23 cm"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 조선 전기",
+       "en": "National Museum of Korea · National Treasure · early Joseon"
+      },
+      "why": {
+       "ko": "그릇에 흰 흙을 바른 뒤 모란 무늬만 남기고 배경을 긁어내는 박지 기법에, 긁어낸 자리에는 철분이 많은 안료를 덧칠해 흰 꽃과 흑갈색 바탕이 선명하게 맞선다. 목을 움츠린 자라를 닮아 자라병이라 부르며, 야외에서 물이나 술을 담던 그릇이다. 거침없는 필선이 오늘의 눈에도 새롭고, 호남 지방 가마에서 만든 것으로 본다.",
+       "en": "White slip was brushed on, then everything but the peony was scraped away, and the scraped ground was painted with iron-rich pigment, so white flowers stand out sharply against dark brown. Shaped like a turtle with its neck drawn in, the flask held water or wine on outings. Its free, rapid lines still look modern, and it is thought to come from a kiln in the Honam region of the southwest."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 분청사기 박지 철채 모란문 자라병",
+        "url": "https://encykorea.aks.ac.kr/Article/E0024870"
+       },
+       {
+        "label": "국가유산포털 · 분청사기 박지철채모란문 자라병",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1111102600000"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "분청사기 음각선어문 편병",
+       "en": "Buncheong Flattened Bottle with Incised Fish and Line Design"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "15~16세기 · 15th–16th century",
+      "medium": {
+       "ko": "분청사기",
+       "en": "Buncheong stoneware"
+      },
+      "headline": {
+       "ko": "개인 소장 · 보물(2026년 6월 지정) · 15~16세기",
+       "en": "Private collection · Treasure (designated June 2026) · 15th–16th century"
+      },
+      "why": {
+       "ko": "물레로 빚은 둥근 병을 두드려 납작하게 만든 뒤 흰 흙을 바르고, 날카로운 도구로 한 면에는 물살을 헤엄치는 물고기를, 다른 면에는 여러 선이 얽힌 기하학 무늬를 긁어 새겼다. 1930년대 일본으로 반출됐다가 2018년 국내 소장가가 사들여 돌아왔고, 2026년 6월 26일 보물로 지정됐다. 분청의 자유로움이 추상에 닿은 드문 예로 평가받았다.",
+       "en": "Thrown round on the wheel, beaten flat and coated with white slip, it was scratched with a sharp tool: a fish swimming through the current on one face, a geometric web of lines on the other. Taken to Japan in the 1930s, it came home in 2018 when a Korean collector bought it, and on 26 June 2026 it was designated a Treasure, praised as a rare case of buncheong's freedom reaching into abstraction."
+      },
+      "record": {
+       "ko": "2018년 크리스티 뉴욕 313만 2,500달러(수수료 포함) · 당시 분청사기 경매 최고가",
+       "en": "Christie's New York, 2018: $3,132,500 including fees, then an auction record for buncheong"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "연합뉴스 · 美 경매서 분청사기 역대 최고가 기록한 조선 편병, 보물 된다 (2026.4.30)",
+        "url": "https://www.yna.co.kr/view/AKR20260430061900005"
+       },
+       {
+        "label": "뉴시스 · 분청사기 음각선어문 편병 보물 지정 (2026.6.26)",
+        "url": "https://www.newsis.com/view/NISX20260625_0003684283"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "백자, 그림과 비움",
+     "en": "White Porcelain: Painting and Emptiness"
+    },
+    "dek": {
+     "ko": "궁중 화원이 붓을 든 철화·청화 백자, 그리고 아무것도 그리지 않은 달항아리.",
+     "en": "Porcelain painted in iron and cobalt by court artists, and the moon jar, painted with nothing at all."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "백자 철화포도원숭이문 항아리",
+       "en": "White Porcelain Jar with Grapevine and Monkey Design in Underglaze Iron"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "18세기 전반 · First half of the 18th century",
+      "medium": {
+       "ko": "백자, 높이 30.8cm",
+       "en": "White porcelain, H. 30.8 cm"
+      },
+      "headline": {
+       "ko": "국립중앙박물관 · 국보 · 18세기 전반",
+       "en": "National Museum of Korea · National Treasure · first half of the 18th century"
+      },
+      "why": {
+       "ko": "몸통에 산화철 안료로 포도 덩굴과 그 사이를 오가는 원숭이를 그리고 여백을 넉넉히 남겼다. 안료가 두꺼워 번진 곳도 있지만 짙은 갈색과 우윳빛 바탕, 균형 잡힌 비례가 어울려 조선 후기 철화백자의 대표작으로 꼽힌다. 이화여대박물관의 철화포도문 항아리와 짝을 이루는 명품이다.",
+       "en": "The jar is painted in iron oxide with grapevines and monkeys playing among them, with generous empty space left around them. The thick pigment blurs in places, yet the deep brown, the milky ground and the refined proportions make it one of the finest late Joseon porcelains painted in iron. It forms a celebrated pair with the grapevine jar at Ewha Womans University."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "The Korea Herald · White Porcelain Jar with Grapevine and Monkey Pattern (2026)",
+        "url": "https://www.koreaherald.com/article/10933301"
+       },
+       {
+        "label": "국가유산포털 · 백자 철화포도원숭이문 항아리",
+        "url": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1111100930000"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "백자 철화포도문 항아리",
+       "en": "White Porcelain Jar with Grapevine Design in Underglaze Iron"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "18세기 · 18th century",
+      "medium": {
+       "ko": "백자, 높이 53.3cm",
+       "en": "White porcelain, H. 53.3 cm"
+      },
+      "headline": {
+       "ko": "이화여자대학교박물관 · 국보 · 18세기",
+       "en": "Ewha Womans University Museum · National Treasure · 18th century"
+      },
+      "why": {
+       "ko": "높이 53cm가 넘는 큰 항아리의 어깨에만 철화 안료로 포도송이 달린 덩굴을 그리고 나머지는 비워 두었다. 농담과 강약을 살린 붓질이 한 폭의 포도 그림 같아, 당대 최고의 궁중 화원이 그렸을 것으로 본다. 조선에서는 사옹원 관리가 도화서 화원을 이끌고 광주 분원에 가서 왕실 그릇에 그림을 그리게 했다.",
+       "en": "On a jar more than 53 centimetres tall, a grapevine heavy with fruit is painted in iron only across the shoulder, and the rest is left bare. The modulated ink and confident strokes read like a fine grape painting on paper, and it is thought to be the work of one of the best court painters of the day. In Joseon, officials of the royal kitchens led painters from the court bureau to the Gwangju kilns to decorate porcelain for the palace."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 백자 철화 포도문 호",
+        "url": "https://encykorea.aks.ac.kr/Article/E0069101"
+       },
+       {
+        "label": "한국민족문화대백과사전 · 백자 철사 포도문 호",
+        "url": "https://encykorea.aks.ac.kr/Article/E0022325"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "백자 청화철채동채 초충문 병",
+       "en": "White Porcelain Bottle with Orchid, Chrysanthemum and Insects in Cobalt, Iron and Copper"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "18세기 전반 · First half of the 18th century",
+      "medium": {
+       "ko": "백자, 높이 42.3cm",
+       "en": "White porcelain, H. 42.3 cm"
+      },
+      "headline": {
+       "ko": "간송미술관 · 국보 · 18세기 전반",
+       "en": "Kansong Art Museum · National Treasure · first half of the 18th century"
+      },
+      "why": {
+       "ko": "도드라지게 새긴 무늬 위에 난초는 청화, 국화는 산화동의 붉은빛, 줄기와 잎은 철채로 칠하고 벌과 나비를 곁들였다. 세 안료는 색이 나는 불의 온도와 가마 환경이 서로 달라 한 그릇에 함께 쓰기 어려운데, 이 병은 셋이 모두 고르게 발색했다. 색을 아끼던 조선 백자에서 매우 이례적인 작품으로, 개성에서 전해 온 것이라고 한다.",
+       "en": "Over designs carved in low relief, the orchid is painted in cobalt blue, the chrysanthemum in copper red, the stems and leaves in iron brown, with bees and butterflies among them. Each pigment needs different firing conditions to develop its colour, so using all three on one vessel was hard; here all three came out evenly. In a tradition that usually held back on colour, it is a remarkable exception, said to have come down from Gaeseong."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 백자 청화 철채 동채 초충문 병",
+        "url": "https://encykorea.aks.ac.kr/Article/E0056883"
+       },
+       {
+        "label": "경향신문 · 간송문화전, 두 도자기 이야기 (2014)",
+        "url": "https://www.khan.co.kr/article/201407072113295/amp"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "백자 달항아리",
+       "en": "White Porcelain Moon Jar"
+      },
+      "artist": {
+       "ko": "조선 도공",
+       "en": "Joseon potter"
+      },
+      "year": "17세기 후반~18세기 전반 · Late 17th–early 18th century",
+      "medium": {
+       "ko": "백자, 높이 40cm 이상",
+       "en": "White porcelain, H. over 40 cm"
+      },
+      "headline": {
+       "ko": "국립고궁박물관 · 국보(2007) · 17세기 후반~18세기 전반",
+       "en": "National Palace Museum of Korea · National Treasure (2007) · late 17th–early 18th century"
+      },
+      "why": {
+       "ko": "높이 40cm를 넘는 둥근 항아리는 물레로 한 번에 빚기 어려워 위아래를 따로 만들어 붙였고, 그래서 이음매가 보이거나 조금 기운 것이 많다. 이 항아리도 몸통 가운데가 약간 어긋나 좌우가 기울었는데, 그 부정형이 오히려 달항아리의 아름다움이 되었다. 백자대호로 불리던 이름은 화가 김환기와 미술사학자 최순우가 부른 달항아리로 바뀌어 2011년 국보 명칭이 되었다.",
+       "en": "Round jars over 40 centimetres tall were too large to throw in one piece, so the upper and lower halves were made separately and joined; many show the seam or lean a little. This one, too, is slightly offset at the middle and tilts to one side, and that irregularity has become the very beauty of the moon jar. Once catalogued plainly as a large white jar, it took the name moon jar, coined by the painter Kim Whanki and the historian Choi Sunu, which became its official name in 2011."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 백자 달항아리",
+        "url": "https://encykorea.aks.ac.kr/Article/E0069103"
+       },
+       {
+        "label": "주간경향 · 흠결 가득한 달항아리, 국보 즐비한 곳에 왜? (2023)",
+        "url": "https://weekly.khan.co.kr/article/202303101113221"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "열두 점 모두 수백 년 전 이름 없는 도공의 작품이라 작품 자체는 퍼블릭 도메인입니다. 다만 입체 작품의 사진은 촬영자의 권리가 남을 수 있어, 위키미디어 커먼즈에서 이용 허락(공공누리 제1유형·CC BY-SA)을 확인한 4점만 촬영자와 라이선스를 밝혀 실었고 나머지 8점은 글 카드로 보여 드립니다. 높이는 자료마다 조금씩 달라 출처가 일치하거나 하나만 밝힌 경우에만 적었습니다(참외모양 병은 22.8cm와 22.6cm로 엇갈려 뺐습니다). 국보 번호는 2021년 지정번호 폐지에 따라 쓰지 않았습니다. 분청사기 음각선어문 편병의 낙찰가는 연합뉴스 보도 기준이며, 강진 전시 일정은 언론 보도 기준이니 방문 전 공식 안내를 확인하시기 바랍니다. 2026년 12월 4일 기준.",
+   "en": "All twelve pieces are the work of unnamed potters centuries ago, so the objects themselves are in the public domain. Photographs of three-dimensional works can carry the photographer's rights, however, so only four images whose licences we confirmed on Wikimedia Commons (Korea Open Government Licence Type 1 or CC BY-SA) are shown, with credits; the other eight appear as text cards. Heights vary slightly between sources, so we give them only where sources agree or only one is published (the melon-shaped bottle is listed as both 22.8 and 22.6 cm, so it is omitted). National Treasure numbers are not used, as Korea dropped them in 2021. The flask's auction price follows Yonhap News, and the Gangjin exhibition dates follow press reports; please check official information before visiting. As of 4 December 2026."
+  }
+ },
+ {
   "id": "baroque-twelve",
   "asof": "2026.12.02",
   "kicker": {

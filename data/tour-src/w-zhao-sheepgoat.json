@@ -1,0 +1,75 @@
+{
+ "id": "w-zhao-sheepgoat",
+ "segs": [
+  {
+   "ko": "양 한 마리와 염소 한 마리가 고개를 돌려 서로를 바라봅니다. 원나라 화가 조맹부가 1300년 무렵 그린 '이양도', 두 마리 양 그림입니다.",
+   "en": "A sheep and a goat turn their heads back towards each other. This is Sheep and Goat, painted around 1300 by the Chinese master Zhao Mengfu.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "종이에 먹으로만 그린 두루마리 그림이며, 그림 부분은 세로 25.2센티미터, 가로 48.7센티미터입니다. 미국 워싱턴의 프리어 미술관이 1931년에 사들여 소장하고 있습니다.",
+   "en": "It is a handscroll painted in ink alone on paper, and the picture itself is small: 25.2 by 48.7 centimetres, about ten inches high. It belongs to the Freer Gallery of Art in Washington, part of the Smithsonian's National Museum of Asian Art, which bought it in 1931.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "조맹부는 1254년에 태어난 송나라 황실의 후손입니다. 송이 몽골에 무너진 뒤 1286년 쿠빌라이 칸을 만났고, 원나라 조정에 나아갔습니다. 그는 글씨와 그림 모두에서 원나라 초기를 대표하는 대가가 되었습니다. 아내 관도승도 시와 그림, 글씨에 뛰어난 예술가였습니다.",
+   "en": "Zhao Mengfu, born in 1254, was a descendant of the imperial family of the Song dynasty. After the Mongols conquered the Song, he was presented to Kublai Khan in 1286 and went on to serve the new Yuan court. He became the leading painter and calligrapher of the early Yuan, one of the most versatile artists in the whole Chinese tradition. His wife, Guan Daosheng, was herself an accomplished poet, painter and calligrapher.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그림을 보십시오. 배경이 하나도 없습니다. 땅도 풀도 하늘도 없이, 두 동물만 종이 위에 서 있습니다. 텅 빈 바탕 덕분에 두 몸의 선이 더 또렷하게 보입니다.",
+   "en": "Look at the picture. There is no background at all: no ground, no grass, no sky. The two animals stand alone on the bare paper, and the emptiness around them makes every line of their bodies stand out.",
+   "x": 0.55,
+   "y": 0.5,
+   "z": 1.3
+  },
+  {
+   "ko": "털을 비교해 보십시오. 양은 둥글게 말린 털로, 염소는 길게 늘어진 털로 그렸습니다. 같은 먹이지만 붓이 움직이는 방식이 달라 두 질감이 전혀 다르게 느껴집니다.",
+   "en": "Compare their coats. The sheep is woolly, its fleece built up in soft, curling touches, while the goat's long hair falls in sweeping strokes. The ink is the same, but the way the brush moves makes two completely different textures.",
+   "x": 0.55,
+   "y": 0.5,
+   "z": 1.7
+  },
+  {
+   "ko": "자세도 보십시오. 두 마리 모두 고개를 뒤로 돌려 서로를 봅니다. 미술관은 분위기와 자세의 균형이 열려 있으면서도 하나로 묶인 구도를 만든다고 설명합니다.",
+   "en": "Now the poses. Both animals turn their heads back towards each other. As the museum puts it, they are balanced in mood and posture, creating a composition that is open and yet unified.",
+   "x": 0.55,
+   "y": 0.4,
+   "z": 1.5
+  },
+  {
+   "ko": "그림 왼쪽에는 화가가 직접 쓴 글이 있습니다. 말은 그려 보았지만 양은 그린 적이 없어서, 중신이라는 사람의 부탁을 받고 실물을 보며 장난삼아 그렸다고 합니다. 옛 대가들에는 못 미쳐도 그 기운은 조금 담았다고 덧붙였습니다.",
+   "en": "To the left of the animals is the artist's own inscription. He writes that he had painted horses before but never sheep, so when a man named Zhongxin asked for a painting, he playfully drew these from life. He could not come close to the ancient masters, he adds, but he had managed to capture something of their essential spirit.",
+   "x": 0.15,
+   "y": 0.45,
+   "z": 1.7
+  },
+  {
+   "ko": "말 그림으로 이름난 화가가 처음 그린 양이라는 점이 흥미롭습니다. 겸손한 글과 달리, 그림에는 살아 있는 동물을 오래 들여다본 눈이 보입니다.",
+   "en": "It is a charming admission from an artist famous for his horses. For all its modest words, the painting shows an eye that has looked long and carefully at living animals.",
+   "x": 0.55,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "종이 곳곳에는 명나라와 청나라 소장가들의 도장이 찍혀 있습니다. 특히 이 두루마리를 가졌던 청나라 건륭제의 도장이 많고, 황제는 두루마리 앞머리에 제목 글씨도 남겼습니다.",
+   "en": "Over much of the remaining paper are the seals of later collectors from the Ming and Qing dynasties, above all the Qianlong Emperor, who once owned the scroll. He also wrote a title for the front of it, borrowing words from an ancient poem about sheep.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "다가오는 2027년은 양의 해입니다. 한 걸음 물러나 다시 보십시오. 서로를 돌아보는 두 마리처럼, 새해에는 곁에 있는 사람을 한 번 더 돌아보시기 바랍니다.",
+   "en": "In the East Asian zodiac, 2027 will be the Year of the Sheep. Step back and look once more at these two animals turning to one another. In the new year, take a moment to turn towards the people beside you.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
