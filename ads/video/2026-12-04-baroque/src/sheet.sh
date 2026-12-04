@@ -1,0 +1,19 @@
+#!/bin/bash
+# 심사용 시트: 1초 간격(0..15 + 마지막 프레임) + 키 프레임. usage: src/sheet.sh out/r1.mp4 tag
+set -e
+V=$1; T=$2; D=/tmp/claude-0/sheets/$T; rm -rf $D; mkdir -p $D
+for s in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 14.766; do ffmpeg -loglevel error -y -ss $s -i $V -frames:v 1 -vf scale=270:-1 $D/s_$(printf "%06.3f" $s).png; done
+python3 - "$D" "$T" <<'EOF'
+import sys,glob
+from PIL import Image,ImageDraw
+d,t=sys.argv[1],sys.argv[2]
+fs=sorted(glob.glob(d+'/s_*.png'))
+ims=[Image.open(f) for f in fs]; w,h=ims[0].size; cols=9
+rows=(len(ims)+cols-1)//cols
+S=Image.new('RGB',(cols*(w+6),rows*(h+30)),'white'); dr=ImageDraw.Draw(S)
+for i,(f,im) in enumerate(zip(fs,ims)):
+    x=(i%cols)*(w+6); y=(i//cols)*(h+30); S.paste(im,(x,y+26)); dr.text((x+4,y+6),f.split('s_')[1][:-4]+'s',fill='black')
+S.save(f'/tmp/claude-0/sheets/sheet-1s-{t}.jpg',quality=88)
+EOF
+ffmpeg -loglevel error -y -i $V -vf fps=2,scale=180:-1,tile=8x4 -frames:v 1 /tmp/claude-0/sheets/sheet-2fps-$T.jpg
+echo /tmp/claude-0/sheets/sheet-1s-$T.jpg /tmp/claude-0/sheets/sheet-2fps-$T.jpg

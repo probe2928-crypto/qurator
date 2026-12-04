@@ -1,0 +1,244 @@
+<!doctype html>
+<!-- QURATOR 특집 「빛을 따라, 그림을 읽다」 9:16 · 연출아 2026-12-04 · 스토리보드 v5(CD 8.0) 기준 -->
+<html lang="ko" data-resolution="1080x1920">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"SerifKR";src:url("assets/fonts/serif-kr-semibold-subset.otf") format("opentype");font-weight:600}
+@font-face{font-family:"SerifKRB";src:url("assets/fonts/serif-kr-bold-subset.otf") format("opentype");font-weight:700}
+@font-face{font-family:"PlexMono";src:url("assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--ground:#0F0D0B;--paper:#F3EFE6;--ink:#16140F;--seal:#A8361F}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ground)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--ground);font-family:"SerifKR",serif;color:var(--paper)}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.mono{font-family:"PlexMono",monospace;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.ko{word-break:keep-all}
+.mask{display:block;overflow:hidden;padding:.06em .02em .16em}
+.mask > span{display:inline-block}
+
+/* paintings: real pixels, camera = renderAt(t) */
+.art{position:absolute;left:0;top:0;transform-origin:0 0}
+.art img{position:absolute;left:0;top:0;width:100%;height:100%}
+#artA{width:3840px;height:3627px}
+#artB{width:3840px;height:4420px}
+
+/* phone: a flat front view; the screen holds 390x844 css-px captures at 3x, scaled by 576/390 */
+#phonewrap{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#phone{position:absolute;left:238px;top:440px;width:604px;height:1274.5px;border-radius:76px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1.5px #3a352e,inset 0 0 0 1.5px rgba(255,230,190,.2),0 60px 120px rgba(0,0,0,.6)}
+#screen{position:absolute;left:252px;top:454px;width:576px;height:1246.5px;border-radius:62px;overflow:hidden;background:#F3EFE6}
+#ui{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0;transform:scale(1.476923)}
+#ui img{position:absolute;left:0;top:0;width:390px;height:844px}
+.ul{position:absolute;height:1.6px;background:#16140F;transform-origin:0 50%}
+.tl{position:absolute;height:1.6px;background:#A8361F;transform-origin:0 50%}
+
+/* top shade so captions read over a pushed-in phone */
+.shade{position:absolute;left:0;top:0;width:1080px;height:530px;background:linear-gradient(to bottom,#0F0D0B 0%,#0F0D0B 80%,rgba(15,13,11,0) 100%)}
+
+/* hook */
+#tag{position:absolute;left:0;top:186px;width:1080px;text-align:center}
+#tag img{display:block;margin:0 auto;width:217px;height:72px;filter:drop-shadow(0 2px 10px rgba(0,0,0,.6))}
+#tag i{display:block;font-style:normal;margin-top:14px;font-size:34px;font-weight:600;letter-spacing:-.01em;color:var(--paper);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+#hookScrim{position:absolute;left:0;top:1020px;width:1080px;height:520px;background:linear-gradient(to bottom,rgba(10,8,6,0),rgba(10,8,6,.55) 45%,rgba(10,8,6,.55) 70%,rgba(10,8,6,0))}
+#hookT{position:absolute;left:0;top:1142px;width:1080px;text-align:center;font-family:"SerifKRB",serif;font-weight:700;font-size:72px;line-height:1.22;letter-spacing:-.02em;color:var(--paper);text-shadow:0 2px 28px rgba(0,0,0,.6)}
+
+/* captions over the phone / painting */
+.cap{position:absolute;left:0;top:182px;width:1080px;text-align:center}
+.cap .k{display:block;margin-bottom:18px;font-size:28px;color:rgba(243,239,230,.7)}
+.cap .k b{font-family:"SerifKR",serif;font-weight:600;font-size:34px;letter-spacing:-.01em;text-transform:none;color:var(--paper)}
+.cap .t{font-weight:600;font-size:64px;line-height:1.24;letter-spacing:-.02em;color:var(--paper);text-shadow:0 2px 24px rgba(0,0,0,.55)}
+#capM .t{font-size:58px}
+
+/* paper + end */
+#paper{background:var(--paper)}
+#end{color:var(--ink)}
+#lock{position:absolute;left:200px;top:300px;width:680px;height:225.7px}
+#endH{position:absolute;left:0;top:606px;width:1080px;text-align:center;font-weight:600;font-size:88px;line-height:1.2;letter-spacing:-.025em}
+#cta{position:absolute;left:0;top:884px;width:1080px;display:flex;justify-content:center}
+#cta span{display:inline-block;padding:20px 40px 22px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-size:32px;letter-spacing:-.01em}
+#note{position:absolute;left:0;top:978px;width:1080px;text-align:center;font-size:28px;color:rgba(22,20,15,.55)}
+
+#endPhone{position:absolute;left:375px;top:1078px;width:330px;height:691px}
+#endPhone .fr{position:absolute;inset:0;border-radius:42px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1px #3a352e,0 36px 80px rgba(22,20,15,.32)}
+#endPhone .sc{position:absolute;left:9px;top:8px;width:312px;height:675px;border-radius:34px;overflow:hidden;background:#F3EFE6}
+#endPhone img{width:312px;height:675px;display:block}
+.bg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.phoneFr{position:absolute;left:238px;top:440px;width:604px;height:1274.5px;border-radius:76px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1.5px #3a352e,inset 0 0 0 1.5px rgba(255,230,190,.2),0 60px 120px rgba(0,0,0,.6)}
+.scr{position:absolute;left:252px;top:454px;width:576px;height:1246.5px;border-radius:62px;overflow:hidden;background:#ECE8DF}
+.ui{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0;transform:scale(1.476923)}
+.ui > img{position:absolute;left:0;top:0;width:390px}
+#grain{pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.8" data-width="1080" data-height="1920">
+
+  <!-- Caravaggio, The Calling of Saint Matthew (1599–1600), public domain (QURATOR ad-assets w-matthew) -->
+  <div id="sA" style="z-index:3" class="clip full" data-start="0" data-duration="3.1" data-track-index="1" data-track-kind="graphics" data-motion-blur="off">
+    <div id="clipA" class="full"><div id="artA" class="art"><img src="assets/img/matthew.jpg" alt=""></div></div>
+  </div>
+
+  <!-- Velázquez, Las Meninas (1656), public domain (QURATOR ad-assets w-meninas) -->
+  <div id="sB" style="z-index:3" class="clip full" data-start="5.5" data-duration="4.1" data-track-index="2" data-track-kind="graphics" data-motion-blur="off">
+    <div id="clipB" class="full"><div id="artB" class="art"><img src="assets/img/meninas.jpg" alt=""></div></div>
+  </div>
+
+  <!-- the real app: local QURATOR site #/features/baroque-twelve captured 2026-12-04 (390 css px wide @3x) -->
+  <div id="sP1" style="z-index:2" class="clip full" data-start="2.0" data-duration="3.5" data-track-index="0" data-track-kind="graphics" data-motion-blur="off">
+    <img id="bg1" class="bg" src="assets/img/bg-matthew.jpg" alt="">
+    <div id="pw1" class="full">
+      <div id="phone1" class="phoneFr"></div>
+      <div id="screen1" class="scr">
+        <div class="ui">
+          <div id="page1" style="position:absolute;left:0;top:0;width:390px;height:950px">
+            <img src="assets/img/ui-cardtall.jpg" alt="" style="position:absolute;left:0;top:0;width:390px;height:950px">
+            <!-- the answer sentence, measured with a DOM Range in the same capture (tops 686.06/714.73/743.41 + 20.2) -->
+            <div id="u1" class="ul" style="left:276.7px;top:706.3px;width:86.1px"></div>
+            <div id="u2" class="ul" style="left:76px;top:734.9px;width:251.6px"></div>
+            <div id="u3" class="ul" style="left:76px;top:763.6px;width:99.8px"></div>
+          </div>
+          <img src="assets/img/ui-head.jpg" alt="" style="height:64px">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sP2" style="z-index:2" class="clip full" data-start="8.5" data-duration="2.95" data-track-index="0" data-track-kind="graphics" data-motion-blur="off">
+    <img id="bg2" class="bg" src="assets/img/bg-meninas.jpg" alt="">
+    <div id="pw2" class="full">
+      <div id="phone2" class="phoneFr"></div>
+      <div id="screen2" class="scr">
+        <div class="ui">
+          <img id="uiCover" src="assets/img/ui-cover.jpg" alt="" style="height:844px">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hook" style="z-index:5" class="clip full" data-start="0" data-duration="2.1" data-track-index="5" data-track-kind="graphics">
+    <div id="hookScrim"></div>
+    <div id="tag"><img src="assets/img/logo-lockup-rev.svg" alt=""><i class="ko">무료 특집 · 바로크 12점</i></div>
+    <div id="hookT" class="ko"><span class="mask"><span>이 손은</span></span><span class="mask"><span>누구를 부르고 있을까요?</span></span></div>
+  </div>
+
+  <div id="caps" style="z-index:6" class="clip full" data-start="5.5" data-duration="5.75" data-track-index="6" data-track-kind="graphics">
+    <div id="capM" class="cap ko"><span class="k mono">Velázquez · Las Meninas · 1656</span><div class="t"><span class="mask"><span>거울 속 왕과 왕비는,</span></span><span class="mask"><span>마치 당신이 선 자리에 있는 듯.</span></span></div></div>
+    <div id="capC" class="cap ko"><span class="k mono">Baroque · III parts · 12 works</span><div class="t"><span class="mask"><span>로마에서 네덜란드까지, 열두 점.</span></span></div></div>
+  </div>
+
+  <div id="paperclip" style="z-index:7" class="clip full" data-start="11.05" data-duration="3.75" data-track-index="7" data-track-kind="graphics" data-motion-blur="off">
+    <div id="paper" class="full"></div>
+  </div>
+
+  <div id="end" style="z-index:8" class="clip full" data-start="11.25" data-duration="3.55" data-track-index="8" data-track-kind="graphics">
+    <img id="lock" src="assets/img/logo-lockup.svg" alt="">
+    <div id="endH" class="ko"><span class="mask"><span>빛을 따라,</span></span><span class="mask"><span>그림을 읽다.</span></span></div>
+    <div id="cta"><span class="ko">특집 무료로 읽기 <b id="arr" style="display:inline-block;font-weight:600">→</b></span></div>
+    <div id="note" class="ko">앱 설치 없이 웹에서 바로</div>
+    <div id="endPhone"><div class="fr"></div><div class="sc"><img id="endImg" src="assets/img/ui-card.jpg" alt=""></div></div>
+  </div>
+
+  <div id="grain" style="z-index:9" class="clip full" data-start="0" data-duration="14.8" data-track-index="9"></div>
+  <audio id="mix" src="assets/audio/baroque-mix.wav" data-start="0" data-duration="14.8" data-track-index="10" data-volume="1"></audio>
+</div>
+
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const io=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+const sio=u=>-(Math.cos(Math.PI*u)-1)/2;
+
+/* camera key = scale s + the image point c under screen centre (540,960); s in log space */
+const A=[ // Caravaggio
+ {t:0.0, s:0.8308, cx:2800, cy:1550, e:null},
+ {t:0.4, s:0.8308, cx:2800, cy:1550, e:sio},
+ {t:2.0, s:1.0,    cx:1640, cy:1660, e:io},
+ // card 02 image: cover-fit 3840x3627 in a 298x372.5 css box at (76,78.22): s=U*0.102702, origin (293.07,569.52)
+ {t:3.0, s:0.151683, cx:(540-293.07)/0.151683, cy:(960-569.52)/0.151683, e:null}];
+const B=[ // Velázquez
+ {t:5.5, s:0.72, cx:2016.7, cy:3019.4, e:null},   // doorway (2200,2600) sits where the card's window was (672,658)
+ {t:5.6, s:0.72, cx:2016.7, cy:3019.4, e:sio},
+ {t:7.9, s:1.4,  cx:1581,   cy:2578.6, e:null},   // mirror centre measured in r1 frames ≈ (1581,2450) → screen (540,780)
+ {t:8.5, s:1.4,  cx:1581,   cy:2578.6, e:io},
+ // cover right half: cover-fit 3840x4420 in 195x658.31 at (195,63.97): s=U*0.148939, origin (261.64,548.48)
+ {t:9.5, s:0.219971, cx:(540-261.64)/0.219971, cy:(960-548.48)/0.219971, e:null}];
+function cam(K,t){
+  if(t<=K[0].t) return K[0];
+  for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1]; if(t>=a.t&&t<b.t){ if(!a.e) return a; const u=a.e(seg(t,a.t,b.t));
+    return {s:Math.exp(Math.log(a.s)+(Math.log(b.s)-Math.log(a.s))*u), cx:a.cx+(b.cx-a.cx)*u, cy:a.cy+(b.cy-a.cy)*u};}}
+  return K[K.length-1];
+}
+const artA=document.getElementById("artA"), artB=document.getElementById("artB"), clipA=document.getElementById("clipA"), clipB=document.getElementById("clipB");
+function place(el,c){const tx=540-c.s*c.cx, ty=960-c.s*c.cy; el.style.transform="translate("+tx.toFixed(2)+"px,"+ty.toFixed(2)+"px) scale("+c.s.toFixed(5)+")";}
+function inset(el,u,r){ el.style.clipPath="inset("+(r[1]*u).toFixed(2)+"px "+((1080-r[2])*u).toFixed(2)+"px "+((1920-r[3])*u).toFixed(2)+"px "+(r[0]*u).toFixed(2)+"px)"; }
+const CARD=[364.25,569.52,804.37,1119.67], COVER=[540,548.48,828,1520.76];
+function renderAt(t){
+  place(artA,cam(A,t)); inset(clipA, io(seg(t,2.4,3.0)), CARD);
+  place(artB,cam(B,t)); inset(clipB, io(seg(t,8.9,9.5)), COVER);
+}
+
+/* S1 hook: on screen at frame 0 */
+tl.to("#hookT .mask > span",{yPercent:-112,duration:.2,ease:"power3.in",stagger:.04},1.72);
+tl.to("#tag,#hookScrim",{opacity:0,duration:.2},1.74);
+
+/* S2 pull-out lands in card 02 over a blurred, darkened copy of the same painting */
+tl.fromTo("#bg1",{opacity:0},{opacity:1,duration:.6,ease:"none"},2.15);
+tl.fromTo("#phone1",{opacity:0},{opacity:1,duration:.18,ease:"power2.out"},2.8);
+tl.fromTo("#screen1",{opacity:0},{opacity:1,duration:.12,ease:"none"},2.86);
+tl.to("#clipA",{opacity:0,duration:.06,ease:"none"},2.96);
+
+/* S3 the page scrolls to the commentary while the camera moves in; the answer gets an ink underline */
+tl.to("#pw1",{scale:1.2,duration:.8,ease:"power2.inOut",transformOrigin:"540px 2434px"},3.1);
+tl.to("#page1",{y:-110,duration:.8,ease:"power2.inOut"},3.1);
+tl.fromTo("#u1",{scaleX:0},{scaleX:1,duration:.18,ease:"none"},4.0);
+tl.fromTo("#u2",{scaleX:0},{scaleX:1,duration:.24,ease:"none"},4.18);
+tl.fromTo("#u3",{scaleX:0},{scaleX:1,duration:.14,ease:"none"},4.42);
+/* back out (and scroll back) so the window is on screen again for the match cut on light */
+tl.to("#pw1",{scale:1,duration:.38,ease:"power2.inOut",transformOrigin:"540px 2434px"},5.0);
+tl.to("#page1",{y:0,duration:.38,ease:"power2.inOut"},5.0);
+
+/* S4 Las Meninas */
+tl.set("#capC",{opacity:0},0);
+tl.fromTo("#capM .k",{opacity:0},{opacity:1,duration:.3},5.62);
+tl.fromTo("#capM .mask > span",{opacity:0,y:8},{opacity:1,y:0,duration:.4,ease:"power2.out",stagger:.1},5.66);
+tl.set("#capM",{opacity:0},8.45);
+
+/* S5 into the feature cover, then the contents: 4 + 4 + 4 */
+tl.fromTo("#bg2",{opacity:0},{opacity:1,duration:.6,ease:"none"},8.65);
+tl.fromTo("#phone2",{opacity:0},{opacity:1,duration:.18,ease:"power2.out"},9.3);
+tl.fromTo("#screen2",{opacity:0},{opacity:1,duration:.12,ease:"none"},9.36);
+tl.to("#clipB",{opacity:0,duration:.06,ease:"none"},9.46);
+tl.to("#pw2",{scale:1.07,duration:1.5,ease:"sine.inOut",transformOrigin:"540px 1300px"},9.5);
+tl.set("#capC",{opacity:1},9.15);
+tl.fromTo("#capC .k",{opacity:0},{opacity:1,duration:.3},9.17);
+tl.fromTo("#capC .mask > span",{opacity:0,y:8},{opacity:1,y:0,duration:.4,ease:"power2.out"},9.19);
+tl.set("#capC",{opacity:0},11.05);
+
+/* S6 paper floods out of the phone screen */
+tl.fromTo("#paper",{clipPath:"inset(454px 252px 219.5px 252px round 62px)"},{clipPath:"inset(0px 0px 0px 0px round 0px)",duration:.18,ease:"power2.in"},11.05);
+tl.fromTo("#lock",{opacity:0,y:16},{opacity:1,y:0,duration:.5,ease:"expo.out"},11.28);
+tl.fromTo("#endH .mask > span",{yPercent:112},{yPercent:0,duration:.6,ease:"expo.out",stagger:.08},11.38);
+tl.fromTo("#endPhone",{opacity:0,y:140},{opacity:1,y:0,duration:.9,ease:"expo.out"},11.33);
+tl.fromTo("#cta span",{opacity:0,y:14},{opacity:1,y:0,duration:.45,ease:"expo.out"},11.62);
+tl.fromTo("#note",{opacity:0},{opacity:1,duration:.4},11.75);
+tl.fromTo("#endImg",{scale:1},{scale:1.05,duration:3.2,ease:"sine.inOut",transformOrigin:"50% 30%"},11.5);
+tl.to("#cta span",{scale:.95,duration:.12,ease:"power2.out"},13.2);
+tl.to("#cta span",{scale:1,duration:.3,ease:"power2.out"},13.32);
+tl.to("#arr",{x:10,duration:.22,ease:"power2.out"},13.25);
+tl.to("#arr",{x:0,duration:.3,ease:"power2.inOut"},13.47);
+
+window.addEventListener("hf-seek",e=>renderAt(e.detail.time));
+window.__hf=window.__hf||{}; window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.fonts=Promise.all([document.fonts.load('600 30px SerifKR','특집'),document.fonts.load('700 30px SerifKRB','손은'),document.fonts.load('500 20px PlexMono','A')]).then(()=>renderAt(0));
+renderAt(0);
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+tl.seek(0);
+})();
+</script>
+</body>
+</html>

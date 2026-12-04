@@ -1,0 +1,6 @@
+Fonts in this folder are under the SIL Open Font License 1.1 (https://openfontlicense.org):
+- serif-kr-semibold-subset.otf / serif-kr-bold-subset.otf: Noto Serif CJK KR SemiBold/Bold (Adobe/Google), subset to the ad copy glyphs. Same family as the QURATOR site's Noto Serif KR.
+- ibm-plex-mono-latin-500-normal.woff2: @fontsource/ibm-plex-mono (IBM Plex, IBM Corp.)
+gsap.min.js: gsap@3.15.0 from npm (GreenSock standard license).
+Audio: synthesised by src/sound.py (no outside music, no voice).
+Images: public-domain works from the QURATOR ad-assets branch (w-matthew = Caravaggio, The Calling of Saint Matthew; w-meninas = Velázquez, Las Meninas). ui-*.jpg are captures of the local QURATOR site (#/features/baroque-twelve) taken 2026-12-04; Wikimedia image requests were served from the same ad-assets files, Google Fonts from @fontsource copies of the same families, App Store bar hidden.
