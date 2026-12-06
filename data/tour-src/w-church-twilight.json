@@ -1,0 +1,75 @@
+{
+ "id": "w-church-twilight",
+ "segs": [
+  {
+   "ko": "먼 산 너머로 해가 지고, 하늘 가득 구름이 불붙은 듯 타오릅니다. 미국 화가 프레더릭 에드윈 처치가 1860년에 그린 '황야의 황혼'입니다.",
+   "en": "Beyond a distant mountain the sun is going down, and a whole sky of clouds seems to catch fire. This is Twilight in the Wilderness, painted in 1860 by the American artist Frederic Edwin Church.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 세로 101.6센티미터, 가로 162.6센티미터입니다. 미국 클리블랜드 미술관이 1965년에 사들여 소장하고 있습니다.",
+   "en": "It is oil on canvas, 101.6 by 162.6 centimetres, more than five feet wide. The Cleveland Museum of Art bought it in 1965, and it has become one of the museum's most admired paintings.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "처치는 1826년에 태어나 허드슨강 화파를 연 토머스 콜에게 그림을 배웠습니다. 그는 자연사에 깊은 관심을 두고, 산과 하늘과 빛을 과학자처럼 정밀하게 관찰했습니다. 이 그림은 볼티모어의 수집가 윌리엄 월터스의 주문으로 그려졌습니다.",
+   "en": "Church was born in 1826 and trained with Thomas Cole, the founder of the Hudson River School of American landscape painting. He shared the period's passion for natural history and studied mountains, skies and light with an almost scientific precision. This canvas was commissioned by the Baltimore collector William T. Walters.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "하늘을 보십시오. 보라에서 주황, 노랑으로 번지는 색의 단계가 아주 매끄럽습니다. 미술관은 박물학에 대한 그의 관심이 이런 과학적인 사실감으로 나타났다고 설명합니다. 영국 화가 윌리엄 터너의 하늘에서 받은 영향도 엿보입니다.",
+   "en": "Look at the sky. The colour passes from purple through orange to yellow in the smoothest of gradations, the clouds glowing above a distant purple mountain. The museum links this scientific realism to Church's deep interest in natural history. Scholars also see the influence of the English painter J. M. W. Turner and his blazing skies.",
+   "x": 0.62,
+   "y": 0.38,
+   "z": 1.45
+  },
+  {
+   "ko": "처치는 메인주를 사랑해 1850년부터 30년 동안 열 번 넘게 그곳을 찾았습니다. 이 그림도 카타딘산 근처를 여행하며 남긴 스케치를 바탕으로 뉴욕 작업실에서 그렸습니다. 정확히 어느 곳인지는 알 수 없고, 여러 장소를 합친 풍경으로 보는 학자도 있습니다.",
+   "en": "Church loved Maine, and between 1850 and 1880 he made more than a dozen trips to its northern wilderness and its coast. He painted this picture in his New York studio, basing it partly on sketches made near Mount Katahdin. The exact spot cannot be identified, and some historians believe the view is a composite of several places.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.3
+  },
+  {
+   "ko": "이제 아래쪽 호수를 보십시오. 하늘의 노을이 물에 내려앉아 짙은 붉은빛이 되었습니다. 그 둘레를 비틀리고 길게 뻗은 나무들이 감싸고 있습니다.",
+   "en": "Now look down at the lake. The sunset has settled onto the water and turned it a deep, dark crimson. Around it stand masses of trees, dramatically twisted and stretched, gathering darkness as night comes on.",
+   "x": 0.5,
+   "y": 0.72,
+   "z": 1.4
+  },
+  {
+   "ko": "왼쪽 나뭇가지를 찾아보십시오. 작은 새 한 마리가 앉아 있습니다. 이 넓은 화면에서 살아 있는 것은 그 새뿐이고, 사람의 흔적은 어디에도 없습니다.",
+   "en": "Search the branches at the left. A single small bird is perched there. In this whole vast scene it is the only sign of animal life, and there is no trace of human beings at all: no cabin, no path, no axe mark, only the wilderness at nightfall.",
+   "x": 0.15,
+   "y": 0.45,
+   "z": 1.6
+  },
+  {
+   "ko": "그림이 나온 1860년, 미국은 남북전쟁을 눈앞에 두고 있었습니다. 저물어 가는 하늘은 다가올 전쟁의 징조로 읽혔고, 한 학자는 이 그림을 자연의 묵시록이라 불렀습니다. 사라져 가는 미국의 원시 자연을 아쉬워하는 그림으로 보기도 합니다.",
+   "en": "In 1860, when the picture appeared, the United States was sliding toward civil war. Twilight is a time visibly moving toward an end, and many have read the burning sky as an omen of the coming conflict; one scholar memorably called the painting a natural apocalypse. Others see a lament for an unspoiled American wilderness that was already under threat.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "그해 6월 뉴욕의 화랑에서 선보인 이 그림은 큰 호평을 받았습니다. 한 평론가는 저녁 기도를 올리며 손을 모은 자연이라고 썼습니다.",
+   "en": "It was first shown that June at Goupil's gallery in New York, where it was warmly received. Viewers connected its untouched nature with spirituality, and one critic described it as nature with folded hands, kneeling at her evening prayer.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 아름다움과 불안이 한 하늘에 함께 타오릅니다. 오늘 저녁에는 잠시 서쪽 하늘을 올려다보시기 바랍니다.",
+   "en": "Step back and see it whole once more: beauty and unease burning in the same sky. This evening, take a moment to look up at the western sky as the day ends.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

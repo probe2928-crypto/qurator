@@ -1,0 +1,75 @@
+{
+ "id": "w-gauguin-waves",
+ "segs": [
+  {
+   "ko": "초록 물결 속으로 한 여인이 몸을 던집니다. 프랑스 화가 폴 고갱이 1889년에 그린 '파도 속에서'입니다.",
+   "en": "A woman plunges headlong into green waves. This is In the Waves, painted in 1889 by the French artist Paul Gauguin.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 세로 92.5센티미터, 가로 72.4센티미터입니다. 미국 클리블랜드 미술관이 1978년에 기증받아 소장하고 있습니다. 고갱이 붙인 제목은 파도 속의 벌거벗은 여인이었습니다.",
+   "en": "It is oil on canvas, 92.5 by 72.4 centimetres, about three feet tall, and it was given to the Cleveland Museum of Art in 1978. Gauguin's own title for it was Naked Woman in the Wave.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "고갱은 원래 파리의 증권 회사에서 일하며 주말에 그림을 그렸습니다. 인상주의 화가들과 함께 전시하다가 1883년 전업 화가가 되었습니다. 이후 프랑스 북서부 브르타뉴의 바닷가 마을 퐁타방으로 가, 도시 문명에서 벗어난 자연을 찾았습니다.",
+   "en": "Gauguin began as a stockbroker in Paris who painted in his spare time. He exhibited with the Impressionists, and in 1883 he gave up finance to become a full-time artist. In the late 1880s he went to Pont-Aven, a small village on the coast of Brittany in north-western France, hoping to immerse himself in nature and escape modern civilisation.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "여인을 보십시오. 얼굴은 보이지 않고, 몸은 물결 속으로 막 뛰어드는 중입니다. 미술관은 이 모습을 문명을 버리고 자연과 본능에 몸을 맡기는 현대 유럽 여성의 은유로 읽습니다.",
+   "en": "Look at the woman. We cannot see her face; she is caught at the moment she throws herself into the sea. The museum reads the figure as a metaphor for a modern European woman forsaking civilisation and abandoning herself to her natural instinct, a plunge into something older and wilder than city life.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.4
+  },
+  {
+   "ko": "이제 색을 보십시오. 초록 물결과 주황빛이 정면으로 부딪칩니다. 윤곽은 단순하고 색은 과장되어, 눈으로 본 바다라기보다 마음으로 지어낸 바다에 가깝습니다.",
+   "en": "Now the colour. Greens and oranges collide head on, with no soft transition between them. The outlines are simplified and the colours exaggerated. This is not a sea observed on the spot, as an Impressionist might paint it, but a sea invented in the mind.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.35
+  },
+  {
+   "ko": "이 무렵 고갱과 친구들은 눈앞의 인상을 옮기던 인상주의에서 벗어나, 기억과 상상으로 그리는 길을 찾고 있었습니다. 평평한 색면과 굵은 윤곽으로 감정과 생각을 담으려 한 것입니다. 이 흐름이 곧 상징주의로 불리게 됩니다.",
+   "en": "Around this time Gauguin and his friends were turning away from Impressionism, with its fleeting records of what the eye sees. They wanted to paint from memory and imagination, using flat areas of colour and strong outlines to carry feelings and ideas. This new direction would soon be called Symbolism.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "1889년 파리에서는 만국박람회가 열렸습니다. 공식 전시에 들어갈 수 없던 고갱과 친구들은 박람회장 근처 볼피니의 카페에 그림을 걸었습니다. 고갱은 이 그림을 포함해 열일곱 점을 냈습니다.",
+   "en": "In 1889 Paris hosted the great World's Fair. Shut out of its official art exhibition, Gauguin and his friends hung their work in a café run by a Monsieur Volpini, not far from the fairground's official art pavilion. Gauguin showed seventeen works there, In the Waves among them.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "전시는 신문의 관심도 받지 못하고 실패로 끝났습니다. 그러나 오늘날 이 카페 전시는 상징주의 미술의 첫 전시로 꼽히고, 미술관은 고갱이 이 그림으로 상징주의의 선두에 섰다고 설명합니다.",
+   "en": "The press ignored the show, and at the time it was a failure. Today, though, the café exhibition is recognised as the first Symbolist exhibition in history, and the museum credits this very painting with establishing Gauguin as a leader of the Symbolist movement.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "아래 가운데를 보십시오. 화가의 서명과 89라는 연도가 적혀 있습니다. 2년 뒤인 1891년, 고갱은 이 그림을 포함한 작품들을 경매에 부쳐 타히티로 떠날 여비를 마련했습니다.",
+   "en": "Look at the lower centre, where Gauguin signed the canvas and added the date, 89. Two years later, in February 1891, this painting was among the works he put up for auction in Paris to pay for his journey to Tahiti, where he would spend most of his remaining years.",
+   "x": 0.5,
+   "y": 0.9,
+   "z": 1.6
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 파도는 차갑고, 여인은 망설임 없이 뛰어듭니다. 오늘은 오래 망설여 온 일 하나에 첫발을 내디뎌 보시기 바랍니다.",
+   "en": "Step back and look once more. The waves are cold, and the woman dives in without hesitation. Today, think of one thing you have hesitated over for a long time, and take the first step.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

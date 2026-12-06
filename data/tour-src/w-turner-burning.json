@@ -1,0 +1,75 @@
+{
+ "id": "w-turner-burning",
+ "segs": [
+  {
+   "ko": "불길이 밤하늘을 삼키고, 강물까지 금빛으로 물들었습니다. 영국 화가 윌리엄 터너가 1835년에 그린 '상원과 하원의 화재, 1834년 10월 16일'입니다.",
+   "en": "Fire swallows the night sky and turns the river itself to gold. This is The Burning of the Houses of Lords and Commons, 16 October 1834, painted in 1835 by the British artist Joseph Mallord William Turner.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 세로 92센티미터, 가로 123.2센티미터입니다. 미국 클리블랜드 미술관이 소장하고 있습니다.",
+   "en": "It is oil on canvas, 92 by 123.2 centimetres, about four feet wide. It came to the Cleveland Museum of Art in 1942 as the bequest of the collector John L. Severance, and today it hangs in the museum's gallery of British painting.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "1834년 10월 16일 저녁, 런던 웨스트민스터의 국회의사당에서 불이 났습니다. 템스강 기슭에는 이 무서운 광경을 보려는 사람들이 몰려들었습니다. 쉰아홉 살의 터너도 그 군중 속에 있었습니다.",
+   "en": "On the evening of 16 October 1834, fire broke out in the old Palace of Westminster, home of both Houses of Parliament. Crowds gathered along the banks of the Thames to stare at the terrible spectacle. Among them was Turner, then fifty-nine years old and already famous for his skies, his storms and his light.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그는 강 남쪽 기슭에서 불을 지켜보며 연필과 수채로 스케치를 남겼고, 빌린 배를 타고 강 위에서도 그렸습니다. 이 스케치북들은 지금 런던 테이트 미술관에 있습니다.",
+   "en": "He watched from the south bank, filling two sketchbooks with pencil and watercolour studies made from different vantage points, including from a boat he had rented on the river. Turner left those sketchbooks to the nation, and they are now held by Tate in London.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "불꽃을 보십시오. 금빛과 붉은빛 연기가 바람에 밀려 강 위로 몰아칩니다. 미술관은 터너가 불길을 실제보다 높게 키웠다고 설명합니다. 실제 사건에서 출발했지만, 그는 거대한 힘 앞에 선 인간의 무력함을 그리고 싶었던 것입니다.",
+   "en": "Look at the flames. Clouds of gold and red smoke are driven by the wind out across the water. According to the museum, Turner made the flames much taller than they really were. He began with a real event, but he used it to say something larger: how helpless people are when faced with the destructive powers of nature.",
+   "x": 0.45,
+   "y": 0.35,
+   "z": 1.4
+  },
+  {
+   "ko": "불길 너머 멀리, 의사당과 다리가 빛 속에 녹아듭니다. 넓은 색의 띠와 흔들리는 공기는 형태를 거의 지워 버려, 그림이 추상에 가까워집니다.",
+   "en": "Far off beyond the blaze, the Parliament buildings and the bridge melt into the light. Broad swathes of colour and shifting, smoky air dissolve nearly every solid form. In passages like this, the painting comes remarkably close to abstraction.",
+   "x": 0.55,
+   "y": 0.45,
+   "z": 1.5
+  },
+  {
+   "ko": "이제 오른쪽 아래를 보십시오. 소방 장비를 실은 배가 증기선에 끌려 불을 향해 갑니다. 그날 밤은 썰물이라 강물을 끌어 올리기 어려웠고, 배들도 제대로 움직이지 못했습니다. 불은 몇 시간 동안 잡히지 않았습니다.",
+   "en": "Now look at the lower right. A steamboat tows a boat loaded with people and firefighting equipment toward the flames. That night the tide was low, which made it hard to pump water from the river and slowed the steamers on their way. The fire burned out of control for hours.",
+   "x": 0.82,
+   "y": 0.82,
+   "z": 1.6
+  },
+  {
+   "ko": "터너는 이 사건을 유화 두 점으로 그렸습니다. 다른 한 점은 웨스트민스터 다리 건너편에서 본 장면으로, 필라델피아 미술관에 있습니다. 클리블랜드의 그림은 강 하류 쪽에서 바라보았고, 1835년 왕립 아카데미 여름 전시에 나왔습니다.",
+   "en": "Turner painted the fire twice in oils. The other version, now in the Philadelphia Museum of Art, looks at the blaze from directly across Westminster Bridge and was shown at the British Institution in February 1835. Cleveland's painting views the fire from further downriver, and it was exhibited at the Royal Academy that summer.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "불타 무너지는 옛 건물과 붉은 하늘은 몇 해 뒤의 그림으로도 이어진 것으로 보입니다. 낡은 군함이 마지막 항해를 떠나는 '전함 테메레르'입니다.",
+   "en": "Some scholars think the colours and mood of these canvases fed into a picture Turner painted a few years later, The Fighting Temeraire of 1839, in which an old warship is towed to her last berth beneath a burning sky. Both are pictures about an old order passing away.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 재앙의 밤이 한 화가의 눈을 거쳐 빛의 그림이 되었습니다. 오늘은 무너진 자리에서 새로 시작할 것 하나를 떠올려 보시기 바랍니다.",
+   "en": "Step back and look once more. A night of disaster has passed through one painter's eye and become a painting made of light. Today, think of one thing you might begin again from the place where something came down.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
