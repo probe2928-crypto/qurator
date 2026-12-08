@@ -1467,6 +1467,10 @@ async function loadFeatures() {
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI'];
 function featCover(f, cls = '') {
   const imgs = (f.cover && f.cover.length ? f.cover : f.sections.flatMap(s => s.items).filter(i => i.img).map(i => i.img)).slice(0, 4);
+  if (!imgs.length) {  // 이미지 없는 특집(저작권 작품 위주 전시 가이드 등): 빈 검은 칸 대신 첫 세 항목의 타이포 카드
+    const its = f.sections.flatMap(s => s.items).slice(0, 3);
+    return `<div class="ft-cover ft-cover-type ${cls} n${its.length}">${its.map(it => `<div class="art ft-type"><span class="ft-type-a">${esc(pick(it.artist))}</span><span class="ft-type-t">${esc(pick(it.title))}</span><span class="ft-type-y">${esc(pickYr(it.year))}</span></div>`).join('')}</div>`;
+  }
   return `<div class="ft-cover ${cls} n${imgs.length}">${imgs.map(src => `<div class="art" data-src="${esc(src)}"><span class="ph"></span></div>`).join('')}</div>`;
 }
 async function viewFeatures() {

@@ -1,0 +1,75 @@
+{
+ "id": "w-rousseau-tiger",
+ "segs": [
+  {
+   "ko": "거대한 잎과 꽃이 빽빽한 정글 한가운데서 호랑이가 물소에게 달려듭니다. 프랑스 화가 앙리 루소가 1908년에 그린 '호랑이와 물소의 싸움'입니다.",
+   "en": "In the middle of a jungle crowded with giant leaves and flowers, a tiger springs on a buffalo. This is Fight Between a Tiger and a Buffalo, painted in 1908 by the French artist Henri Rousseau.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로, 세로 170센티미터, 가로 189.5센티미터의 큰 그림입니다. 클리블랜드 미술관은 이 그림을 루소의 작품 가운데서도 가장 크고 중요한 그림의 하나로 꼽습니다. 미술관은 1949년에 이 그림을 사들였습니다.",
+   "en": "It is oil on canvas, 170 by 189.5 centimetres, about five and a half feet tall and more than six feet wide. The Cleveland Museum of Art, which bought it in 1949, counts it among the largest and most important works of his career.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "루소는 정식 미술 교육을 받은 적이 없는 독학 화가였습니다. 군대를 거쳐 파리로 들어오는 물건에 세금을 매기는 관청에서 오래 일했고, 그래서 '세관원'이라는 별명으로 불렸습니다. 그림은 마흔 무렵부터 본격적으로 그리기 시작했습니다.",
+   "en": "Rousseau was a self-taught painter with no academic training at all. After army service he spent years as a toll collector, taxing goods that came into Paris, which earned him the affectionate nickname Le Douanier, the customs officer. He took up painting seriously only in his early forties.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그의 그림은 오랫동안 비웃음을 샀습니다. 신문은 그가 발로 그린다고 조롱했고, 그림은 거의 팔리지 않았습니다. 그래도 그는 해마다 앵데팡당전에 그림을 내걸며 붓을 놓지 않았습니다.",
+   "en": "For years his work was laughed at. Journalists joked that he painted with his feet, and he sold almost nothing. Still he kept exhibiting, year after year, at the Salon des Indépendants, the open exhibition in Paris that had no jury.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이제 정글을 보십시오. 놀랍게도 루소는 평생 프랑스를 떠난 적이 없습니다. 그는 파리 식물원의 온실을 드나들며 이국의 식물을 보았고, 여행 책을 읽으며 정글을 상상했습니다. 온실에 들어서면 꿈속으로 들어가는 것 같다고 그는 말했습니다.",
+   "en": "Now look at the jungle. Remarkably, Rousseau never left France. He studied exotic plants in the glasshouses of the Paris botanical garden and pictured the jungle from travel books. Walking into the hothouses, he said, felt like entering a dream.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.25
+  },
+  {
+   "ko": "그래서 이 정글은 식물학적으로 정확하지 않습니다. 바나나가 거꾸로 매달린 것을 찾아보십시오. 온실의 화초들은 무시무시할 만큼 크게 부풀려졌고, 잎마다 또렷한 윤곽선이 둘려 있습니다.",
+   "en": "So this jungle is not botanically accurate. Look for the bananas growing upside down. The hothouse plants have been enlarged to fearsome proportions, and every leaf is sharply outlined.",
+   "x": 0.5,
+   "y": 0.35,
+   "z": 1.45
+  },
+  {
+   "ko": "그 한가운데에 호랑이와 물소가 얽혀 있습니다. 맹수의 싸움이지만, 또렷한 윤곽과 맑은 색으로 짜인 화면은 사실의 기록이라기보다 꿈의 한 장면에 가깝습니다.",
+   "en": "At the centre of it all, the tiger and the buffalo are locked together. It is a fight between wild beasts, yet a picture built of crisp outlines and clear colour feels less like a record of fact than a scene from a dream.",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.45
+  },
+  {
+   "ko": "이 그림에는 믿기 어려운 사연이 있습니다. 1907년 12월 루소는 은행 사기 사건에 휘말려 감옥에 갇혔고, 그 와중에도 이 그림을 붙들고 있었습니다. 당국은 그를 일찍 풀어 주었고, 그는 그림을 완성해 1908년 3월 앵데팡당전에 내걸었습니다.",
+   "en": "The painting has an almost unbelievable backstory. In December 1907 Rousseau was jailed after becoming caught up in a bank fraud, and he was working on this canvas even then. The authorities granted him early release so he could finish it, and in March 1908 it hung at the Salon des Indépendants.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "오른쪽 아래에는 앙리 루소라는 서명과 1908이라는 해가 적혀 있습니다. 바로 그해 피카소는 자신의 작업실에서 루소를 기리는 연회를 열었습니다. 젊은 전위 화가들은 그의 꾸밈없는 눈과 분명한 화면 구성에서 새로운 미술의 실마리를 보았습니다.",
+   "en": "At lower right are his signature, Henri Rousseau, and the year 1908. That same year Picasso threw a famous banquet in his studio in Rousseau's honour. The young avant-garde saw in his direct vision and clear design a key to a new kind of art.",
+   "x": 0.85,
+   "y": 0.88,
+   "z": 1.6
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 가 본 적 없는 정글이 이렇게 생생하게 살아 있습니다. 오늘은 화분 하나 앞에 잠시 서서, 그 잎이 데려다주는 먼 곳을 상상해 보시기 바랍니다.",
+   "en": "Step back and look at the whole once more: a jungle its painter never saw, and yet it is fully alive. Today, stand for a moment before a single houseplant and let its leaves carry you somewhere far away.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

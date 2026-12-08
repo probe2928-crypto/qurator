@@ -1,0 +1,75 @@
+{
+ "id": "k-sansi-cheongnam",
+ "segs": [
+  {
+   "ko": "높은 바위산 아래로 집과 다리, 소나무와 사람들이 층층이 이어지고, 산 너머에는 장터가 펼쳐집니다. 조선 초기, 16세기 전반에 그린 산수화 '산시청람도'입니다.",
+   "en": "Beneath a towering rocky mountain, houses, bridges, pines and people rise in tiers, and beyond the mountain a market town spreads out. This is Mountain Market, Clear with Rising Mist, a Korean landscape painted in the early sixteenth century, in the first age of the Joseon dynasty.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "이름은 산속 저잣거리에 맑게 갠 날 아지랑이가 피어오른다는 뜻입니다. 중국 소상강 일대의 여덟 풍경을 그리는 소상팔경 가운데 한 장면으로, 조선 초기에 널리 그린 주제였습니다. 비단에 먹으로 그렸고, 그림 부분은 세로 115.3센티미터, 가로 60센티미터입니다.",
+   "en": "The title names a market in the hills on a clear day, with mist rising. It is one of the Eight Views of the Xiao and Xiang Rivers, a set of poetic landscape themes from China that early Joseon painters took up widely. It is ink on silk, and the painting measures 115.3 by 60 centimetres, nearly four feet tall.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 그림에는 반전의 역사가 있습니다. 화풍 때문에 오랫동안 12세기 중국 북송의 그림으로 여겨졌습니다. 지금은 드물게 전하는 조선 초기 산수화로 손꼽힙니다.",
+   "en": "The painting has a twist in its history. Because of its style, it was long taken for a Chinese painting of the Northern Song dynasty, from the twelfth century. Its attribution has since changed, and today it is valued as one of the rare landscapes to survive from early Joseon Korea.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이 그림은 단출한 일본식 족자에 꾸며진 채 2015년 미국 클리블랜드 미술관에 기증되었습니다. 2018년 한국으로 보내져 보존 처리를 받고, 쪽빛 비단을 두른 전통 한국식 족자로 다시 태어났습니다. 이듬해 가을에는 서울 국립고궁박물관에서 잠시 고국의 관람객을 만나기도 했습니다.",
+   "en": "It came to the Cleveland Museum of Art in 2015 as a bequest, mounted in a plain Japanese-style scroll. In 2018 it was sent to Korea for conservation and remounted as a traditional Korean hanging scroll, with borders of indigo-dyed silk. The following autumn it was briefly shown in Seoul, at the National Palace Museum of Korea.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이제 그림 속 선비의 하루를 따라가 보겠습니다. 그림은 작은 장면들이 이어지며 이야기를 풀어 갑니다. 왼쪽 아래 모서리, 마당에서 선비가 찾아온 손님을 맞고 있습니다.",
+   "en": "Now follow a day in the scholar's life through the painting, which unfolds in small vignettes, like scenes in a picture book. In the lower left corner, the scholar-hermit welcomes a guest in his courtyard.",
+   "x": 0.2,
+   "y": 0.82,
+   "z": 1.6
+  },
+  {
+   "ko": "아래 가운데 다리 위에서는 선비와 손님이 지나가던 나그네와 마주쳐 인사를 나눕니다. 다리를 건넌 선비는 여러 채의 건물이 모인 벗의 집을 찾아갑니다.",
+   "en": "On the bridge at lower centre, the scholar and his guest meet another traveller and exchange greetings. Across the bridge, the scholar calls on a friend who lives in a compound of several buildings.",
+   "x": 0.5,
+   "y": 0.85,
+   "z": 1.6
+  },
+  {
+   "ko": "두 벗은 잠시 걷기로 합니다. 층진 벼랑 위에 함께 서서 산을 바라보며, 바람에 실려 오는 늙은 소나무의 향을 즐깁니다.",
+   "en": "The two friends decide on a short walk. They appear together on a terraced cliff, taking in the mountain view and the scent of an old pine carried on a gentle wind.",
+   "x": 0.5,
+   "y": 0.6,
+   "z": 1.35
+  },
+  {
+   "ko": "선비는 하인 둘을 데리고 구불구불한 나무다리를 건너 길을 이어 갑니다. 거대한 바위산 바로 너머에는 붐비는 장터가 펼쳐집니다. 미술관은 선비가 책과 종이, 붓처럼 공부에 꼭 필요한 물건을 사러 가는 길일지도 모른다고 봅니다.",
+   "en": "He goes on with two servants, crossing a winding wooden bridge. Just beyond the colossal rock, a busy market town opens out. The museum suggests he may be on his way to buy the essentials of a scholar's life: books, rolls of paper and brushes.",
+   "x": 0.55,
+   "y": 0.4,
+   "z": 1.3
+  },
+  {
+   "ko": "이제 왼쪽 위를 보십시오. 또 한 무리의 나그네가 배에서 내려 성문으로 이어지는 강기슭에 오르고 있습니다. 그들은 산꼭대기에 자리한 여러 층의 탑으로 향하는 길인지도 모릅니다.",
+   "en": "Now look to the upper left. Another group of travellers is landing on the riverbank that leads to the city gate. Perhaps they are heading for the many-storeyed Buddhist pagoda set high among the mountain peaks.",
+   "x": 0.2,
+   "y": 0.2,
+   "z": 1.5
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 한 폭 안에서 맞이하고, 만나고, 걷고, 장을 보러 가는 하루가 아래에서 위로 이어집니다. 오늘은 가까운 벗 한 사람과 짧은 산책을 약속해 보시기 바랍니다.",
+   "en": "Step back and take in the whole scroll again. Within one picture, a whole day of welcoming, meeting, walking and setting off for market climbs from the bottom to the top. Today, why not arrange a short walk with a friend?",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

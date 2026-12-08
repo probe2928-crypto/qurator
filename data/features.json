@@ -1,5 +1,477 @@
 [
  {
+  "id": "korea-exhibitions-2026-december",
+  "asof": "2026.12.09",
+  "kicker": {
+   "ko": "전시 가이드",
+   "en": "Exhibition Guide"
+  },
+  "title": {
+   "ko": "12월에 새로 문 연 국내 전시 11",
+   "en": "11 New Exhibitions in Korea This December"
+  },
+  "dek": {
+   "ko": "1900년 파리 박람회에 걸렸던 1755년의 감로도, 55년 만에 서울에 다시 온 샤갈의 〈전쟁〉, 파리로 건너간 한국 화가 50여 명부터 서서울미술관의 첫 뉴미디어 국제전까지. 11월 말과 12월에 새로 문을 연 전시를 골랐습니다.",
+   "en": "From a 1755 Buddhist painting that hung at the 1900 Paris Exposition and Chagall's The War, back in Seoul after 55 years, to some fifty Korean artists who made their way to Paris and the first international new media show at Seoul's newest public museum: the exhibitions that opened in late November and December."
+  },
+  "intro": {
+   "ko": "11월 18일 겨울 전시 특집 이후, 서울과 경기의 박물관·미술관이 연말과 새해를 겨냥한 새 전시를 잇달아 열었습니다. 11월 24일부터 12월 18일 사이에 개막했거나 개막할 전시 가운데, 미술사적 의미가 분명하고 겨울 내내 볼 수 있는 열한 곳을 골랐습니다. 10월과 11월 특집에 실은 전시는 뺐습니다.\n올해가 한불 수교 140주년이어서 파리와 서울을 잇는 전시가 유난히 많습니다. 옛 유물을 새로 읽는 박물관 전시, 파리와 서울 사이를 오간 근현대 미술, 지금의 동시대 미술 세 갈래로 나누었습니다. 관람 시간과 휴관일, 예약 여부는 방문 전 각 기관 공지를 한 번 더 확인해 주세요.",
+   "en": "Since our winter exhibition feature of 18 November, museums in Seoul and Gyeonggi have opened a run of new shows aimed at the year's end and the new year. From the exhibitions that opened, or will open, between 24 November and 18 December, we picked eleven that matter for art history and stay open through the winter. Shows covered in our October and November features are left out.\nThis year marks 140 years of diplomatic ties between Korea and France, so an unusual number of shows link Paris and Seoul. We have grouped them three ways: museum shows that read old objects anew, modern art that travelled between Paris and Seoul, and contemporary art now. Please check each venue's opening hours, closing days and booking rules before you go."
+  },
+  "cover": [],
+  "sections": [
+   {
+    "title": {
+     "ko": "옛것을 새로 읽다",
+     "en": "Old things, read anew"
+    },
+    "dek": {
+     "ko": "만국박람회의 조선관, 프랑스 왕비의 옷장, 그리고 정미년의 양.",
+     "en": "Korea at the world's fairs, a French queen's wardrobe and the Year of the Sheep."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "감로도",
+       "en": "Gamnodo (Painting of Sweet Dew)"
+      },
+      "artist": {
+       "ko": "작자 미상",
+       "en": "Unknown"
+      },
+      "year": "1755",
+      "medium": {
+       "ko": "불화 · 프랑스 국립기메아시아예술박물관 소장",
+       "en": "Buddhist painting · Musée national des arts asiatiques – Guimet, Paris"
+      },
+      "headline": {
+       "ko": "만국박람회, 세계 앞에 선 조선과 대한제국 · 국립고궁박물관 기획전시실1 · 2026.12.05–2027.02.21",
+       "en": "World's Fairs: Joseon and the Korean Empire before the World · National Palace Museum of Korea, Special Exhibition Gallery 1 · 5 Dec 2026 – 21 Feb 2027"
+      },
+      "why": {
+       "ko": "조선이 처음 공식 참가한 1893년 시카고 박람회와, 대한제국이 경복궁 근정전을 본뜬 전시관을 세운 1900년 파리 박람회의 출품작과 기록 180여 건을 미국·프랑스 여섯 기관에서 모았다. 전쟁과 병으로 죽은 넋을 달래는 이 감로도는 파리 대한제국관 벽에 걸렸다가 기메 박물관 소장품이 된 그림으로, 국내 관람객과는 처음 만난다. 시카고에서 왕실 음악을 연주한 용고·해금과 대형 의장기 5점도 국내 첫 공개이며, 관람은 무료다.",
+       "en": "The show gathers some 180 objects and records from six American and French institutions, covering the 1893 Chicago fair, Joseon's first official appearance at a world's fair, and the 1900 Paris Exposition, where the Korean Empire built a pavilion modelled on the throne hall of Gyeongbokgung Palace. This Gamnodo, painted to console souls lost to war and disease, hung on a wall of the Korean pavilion in Paris before entering the Guimet; it is being shown in Korea for the first time. The drum and haegeum fiddle played by court musicians in Chicago and five large ceremonial banners are also on view in Korea for the first time. Admission is free."
+      },
+      "pd": true,
+      "img": null,
+      "sources": [
+       {
+        "label": "한겨레",
+        "url": "https://www.hani.co.kr/arti/culture/culture_general/1290546.html"
+       },
+       {
+        "label": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261204_0003895661"
+       },
+       {
+        "label": "이데일리",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03939286645675240"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "마리 앙투아네트의 유품과 그 뒤의 250년",
+       "en": "Marie Antoinette's belongings and 250 years of her style"
+      },
+      "artist": {
+       "ko": "여러 작가",
+       "en": "Various makers"
+      },
+      "year": "18세기–현재 · 18th c. – today",
+      "medium": {
+       "ko": "의상·장식미술·공예·설치 190여 건",
+       "en": "Some 190 works of dress, decorative art, craft and installation"
+      },
+      "headline": {
+       "ko": "마리 앙투아네트 스타일 · 국립중앙박물관 특별전시실2 · 2026.12.18–2027.03.31",
+       "en": "Marie Antoinette Style · National Museum of Korea, Special Exhibition Gallery 2 · 18 Dec 2026 – 31 Mar 2027"
+      },
+      "why": {
+       "ko": "영국 빅토리아 앤드 앨버트 박물관과 함께 꾸린 국제 순회전의 서울 전시다. 왕비의 유품과 그에게서 영감을 받은 후대의 의상·장식미술·공예를 따라가며, 사치의 상징이자 혁명의 희생자였고 오늘날 패션 아이콘으로 되살아난 이미지가 어떻게 하나의 양식이 되었는지 살핀다. 서울 전시에는 한국 작가의 신작이 더해진다.",
+       "en": "This is the Seoul stop of an international touring show organised with London's Victoria and Albert Museum. Through the queen's own belongings and the dress, decorative art and crafts she inspired, it traces how an image that has meant luxury, revolutionary victim and fashion icon by turns became a style in its own right. In Seoul, new work by Korean artists is added."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "한국미술신문(kmisul)",
+        "url": "https://kmisul.com/article/202612081712001"
+       },
+       {
+        "label": "헤럴드경제",
+        "url": "https://biz.heraldcorp.com/article/10957574"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "양과 함께한 생활 문화 자료 70건 104점",
+       "en": "70 entries, 104 objects on life with sheep"
+      },
+      "artist": {
+       "ko": "여러 제작자",
+       "en": "Various makers"
+      },
+      "year": "고려–현대 · Goryeo to today",
+      "medium": {
+       "ko": "민속 자료",
+       "en": "Folk material"
+      },
+      "headline": {
+       "ko": "함께해, 양! – 멀고도 가까운 양 이야기 · 국립민속박물관 기획전시실2 · 2026.12.08–2027.03.01",
+       "en": "Together with Sheep! Stories of a Distant, Familiar Animal · National Folk Museum of Korea, Special Exhibition Gallery 2 · 8 Dec 2026 – 1 Mar 2027"
+      },
+      "why": {
+       "ko": "국립민속박물관이 2002년부터 이어 온 십이지 전시의 2027년 정미년 편이다. '상상 속의 양', '다가오는 양', '세상을 누비는 양'의 3부로, 고려 시대 제사에서 털실과 섬유까지 양을 둘러싼 우리 생활 문화와 여러 문화권의 유목 생활을 함께 보여 준다. 착할 선, 옳을 의, 아름다울 미에 모두 양 자가 들어 있듯 양을 길상의 동물로 여긴 생각을 따라가 보기 좋은 새해 전시다.",
+       "en": "The 2027 instalment, for the Year of the Sheep, of the zodiac series the National Folk Museum has run since 2002. In three parts, the imagined sheep, the sheep that comes near and the sheep that roams the world, it moves from Goryeo-period rites to wool and textiles, alongside the herding life of other cultures. The Chinese characters for goodness, righteousness and beauty all contain the character for sheep, and the show is a fine way into why the animal stood for good fortune."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "뉴시스",
+        "url": "https://newsis.com/view/NISX20261208_0003900899"
+       },
+       {
+        "label": "더프레스",
+        "url": "https://thepress1.com/bbs/board.php?bo_table=news&wr_id=13926"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "파리와 서울 사이",
+     "en": "Between Paris and Seoul"
+    },
+    "dek": {
+     "ko": "한불 수교 140주년. 샤갈의 귀환, 파리로 간 한국 화가들, 그리고 양평의 한불 교류전.",
+     "en": "140 years of Korea–France ties: Chagall's return, the Korean painters who went to Paris, and a joint show in Yangpyeong."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "전쟁",
+       "en": "The War (La Guerre)"
+      },
+      "artist": {
+       "ko": "마르크 샤갈",
+       "en": "Marc Chagall"
+      },
+      "year": "1943",
+      "medium": {
+       "ko": "회화 · 퐁피두센터 소장",
+       "en": "Painting · Centre Pompidou, Paris"
+      },
+      "headline": {
+       "ko": "샤갈, 너머의 여정 · 퐁피두센터 한화 제1전시실(여의도) · 2026.11.24–2027.03.28",
+       "en": "Chagall, Ever Crossing · Centre Pompidou Hanwha, Gallery 1 (Yeouido) · 24 Nov 2026 – 28 Mar 2027"
+      },
+      "why": {
+       "ko": "퐁피두센터가 소장한 샤갈의 회화 57점과 조각·도자 8점, 모두 65점이 나오며 그 가운데 61점이 국내 첫 공개다. 뉴욕 망명 중이던 1943년 나치 치하 유대인의 참상을 그린 〈전쟁〉은 1971년 국내 첫 샤갈전에 샤갈이 손수 골라 보낸 그림으로, 55년 만에 다시 서울에 걸렸다. 〈에펠탑의 신랑 신부〉와 말년작 〈이카로스의 추락〉도 함께 볼 수 있다.",
+       "en": "Sixty-five works from the Centre Pompidou's Chagall collection, 57 paintings and 8 sculptures and ceramics, are on show, 61 of them for the first time in Korea. The War, painted in 1943 in New York exile as the Nazi persecution of Jews unfolded, was chosen by Chagall himself for Korea's first Chagall exhibition in 1971; it now hangs in Seoul again after 55 years. The Bride and Groom of the Eiffel Tower and the late Fall of Icarus are here too."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "동아일보",
+        "url": "https://www.donga.com/news/Culture/article/all/20261208/135161940/1"
+       },
+       {
+        "label": "뉴스1",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6356632"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "도불 작가 50여 명의 파리 시절",
+       "en": "The Paris years of some fifty Korean artists"
+      },
+      "artist": {
+       "ko": "이종우·이응노·이성자·김창열 외",
+       "en": "Lee Jong-woo, Lee Ungno, Rhee Seund-ja, Kim Tschang-yeul and others"
+      },
+      "year": "1925–1970년대 · 1925–1970s",
+      "medium": {
+       "ko": "회화·판화·조각",
+       "en": "Painting, print and sculpture"
+      },
+      "headline": {
+       "ko": "파리의 이방인 · 국립현대미술관 덕수궁 전관 · 2026.12.17–2027.05.09",
+       "en": "Strangers in Paris · MMCA Deoksugung, all galleries · 17 Dec 2026 – 9 May 2027"
+      },
+      "why": {
+       "ko": "한불 수교 140주년 기념전으로, 1925년 한국 화가로는 처음 파리에 간 이종우에서 출발해 1950~70년대 프랑스에서 공부하거나 활동한 작가 약 50명의 작업을 모은다. 1958년 건너가 문자추상과 군상으로 나아간 이응노, 1951년 건너가 판화와 회화로 독자적 추상을 연 이성자, 1969년 프랑스로 가 물방울 회화를 본격화한 김창열까지, 낯선 도시에서 각자의 언어를 찾아간 과정을 따라간다.",
+       "en": "Marking 140 years of Korea–France relations, the show starts from Lee Jong-woo, the first Korean painter to go to Paris, in 1925, and brings together some fifty artists who studied or worked in France from the 1950s to the 1970s. From Lee Ungno, who arrived in 1958 and moved from letter abstraction to his crowds of figures, to Rhee Seund-ja, there from 1951 with her own abstraction in print and paint, and Kim Tschang-yeul, who went in 1969 and developed his water-drop paintings, it follows how each found a language of their own in a foreign city."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "문화매거진",
+        "url": "https://www.munwhamagazine.co.kr/news/articleView.html?idxno=6419"
+       },
+       {
+        "label": "아트넷 전시 미리보기",
+        "url": "https://artnet.kr/p/art-information/116"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "한국·프랑스 작가 36명의 작품 100여 점",
+       "en": "Some 100 works by 36 Korean and French artists"
+      },
+      "artist": {
+       "ko": "한국 작가 19명·프랑스 작가 17명",
+       "en": "19 Korean and 17 French artists"
+      },
+      "year": "동시대 · contemporary",
+      "medium": {
+       "ko": "회화·조각·영상·설치",
+       "en": "Painting, sculpture, video and installation"
+      },
+      "headline": {
+       "ko": "내일의 뉴스 · 양평군립미술관 · 2026.12.11–2027.02.28",
+       "en": "Tomorrow's News · Yangpyeong Art Museum · 11 Dec 2026 – 28 Feb 2027"
+      },
+      "why": {
+       "ko": "한불 수교 140주년과 미술관 개관 15주년을 기념한 국제교류전으로, 프랑스 페르낭 레제 조형예술센터를 비롯한 남프랑스 여섯 문화예술기관이 함께 꾸렸다. 오늘의 뉴스가 이미 일어난 일을 전한다면, 예술가들이 전하는 내일의 뉴스는 어떤 모습일지 묻는다. 1·2층 전시실과 야외 공간을 모두 쓴다.",
+       "en": "An exchange show marking 140 years of Korea–France ties and the museum's fifteenth anniversary, organised with six arts institutions in the south of France, among them the Fernand Léger art centre. If today's news reports what has already happened, it asks, what would tomorrow's news from artists look like? It fills both gallery floors and the outdoor grounds."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "뉴시스",
+        "url": "https://newsis.com/view/NISX20261204_0003895606"
+       },
+       {
+        "label": "내외뉴스통신",
+        "url": "http://nbnnews.co.kr/news/articleView.html?idxno=1075659"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "지금, 동시대 미술",
+     "en": "Contemporary art now"
+    },
+    "dek": {
+     "ko": "딥타임과 기후, 소리와 듣기, 속담을 품은 이불, 한국 그래픽 디자인 50년, 그리고 100살 건물의 힘.",
+     "en": "Deep time and climate, sound and listening, proverb quilts, fifty years of Korean graphic design and the energy of a hundred-year-old building."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "미래의 기억",
+       "en": "Memories of the Future"
+      },
+      "artist": {
+       "ko": "셰자드 다우드",
+       "en": "Shezad Dawood"
+      },
+      "year": "동시대 · contemporary",
+      "medium": {
+       "ko": "회화·직물·조각·영상·VR 40여 점",
+       "en": "Some 40 works in painting, textile, sculpture, video and VR"
+      },
+      "headline": {
+       "ko": "셰자드 다우드: 미래의 기억 · 서울시립 서서울미술관 · 2026.12.03–2027.02.28",
+       "en": "Shezad Dawood: Memories of the Future · Seoul Museum of Art, SeMA West · 3 Dec 2026 – 28 Feb 2027"
+      },
+      "why": {
+       "ko": "서서울미술관 개관 후 첫 뉴미디어 국제전이자 영국 작가 다우드의 국내 첫 미술관 개인전이다. 지구의 긴 시간을 뜻하는 '딥타임'을 축으로, 한때 바다였던 사막과 거제 옥포조선소, 제주 바다를 오가며 기후변화와 이주처럼 얽힌 문제를 다룬다. 관람은 무료이고, 매일 오후 3시에 전시 해설이 있다.",
+       "en": "The first international new media exhibition since SeMA West opened, and the British artist's first museum solo show in Korea. Built around deep time, the long time of the earth, it moves between a desert that was once sea, the Okpo shipyard on Geoje Island and the sea off Jeju to take up entangled questions such as climate change and migration. Admission is free, with a gallery talk daily at 3 pm."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261201162800004"
+       },
+       {
+        "label": "뉴스1",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6374188"
+       },
+       {
+        "label": "한국미술21(koreaart21)",
+        "url": "https://koreaart21.com/news/articleView.html?idxno=4583"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "사운드는 언제나 살아있다",
+       "en": "Sound Always Alive"
+      },
+      "artist": {
+       "ko": "한국·폴란드·독일 작가 약 20팀",
+       "en": "About 20 artists and groups from Korea, Poland and Germany"
+      },
+      "year": "동시대 · contemporary",
+      "medium": {
+       "ko": "드로잉·사운드·영상·설치·퍼포먼스 110여 점",
+       "en": "Some 110 works of drawing, sound, video, installation and performance"
+      },
+      "headline": {
+       "ko": "사운드는 언제나 살아있다 · 서울시립 북서울미술관 1·2층 · 2026.12.10–2027.03.21",
+       "en": "Sound Always Alive · Seoul Museum of Art, SeMA Buk-Seoul, floors 1–2 · 10 Dec 2026 – 21 Mar 2027"
+      },
+      "why": {
+       "ko": "폴란드 아담 미츠키에비츠 문화원이 공동 제작하고 바르샤바 현대미술관과 우치 시립미술관이 작품을 빌려준 국제교류전이다. 라디오와 전자음악을 중심으로 한 전후의 사운드 실험에서 동시대 사운드 설치까지, 듣는 일이 어떻게 미술이 되어 왔는지 따라간다. 관람은 무료다.",
+       "en": "An exchange show co-produced with Poland's Adam Mickiewicz Institute, with loans from the Museum of Modern Art in Warsaw and the Muzeum Sztuki in Łódź. From postwar experiments in sound built around radio and electronic music to sound installations of today, it traces how listening has become art. Admission is free."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "서울시 내 손안에 서울",
+        "url": "https://news.seoul.go.kr/culture/archives/535428"
+       },
+       {
+        "label": "몰루 뉴스",
+        "url": "https://news.molroo.com/ko/posts/2026-12-seoul-museum-of-art-free-winter-exhibitions"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "이불 프로젝트: U",
+       "en": "Blanket Project: U"
+      },
+      "artist": {
+       "ko": "이슬기",
+       "en": "Seulgi Lee"
+      },
+      "year": "1990년대 말–2026 · late 1990s–2026",
+      "medium": {
+       "ko": "조각·설치·사진 70여 점",
+       "en": "Some 70 works in sculpture, installation and photography"
+      },
+      "headline": {
+       "ko": "요모조모 이슬기 · 서울시립미술관 서소문본관 1층 · 2026.11.26–2027.02.28",
+       "en": "YOMO JOMO Seulgi Lee · Seoul Museum of Art, Seosomun Main Building, floor 1 · 26 Nov 2026 – 28 Feb 2027"
+      },
+      "why": {
+       "ko": "1992년부터 프랑스를 기반으로 활동해 온 이슬기의 국내 국공립미술관 첫 개인전이다. 속담을 품은 누비이불 연작 〈이불 프로젝트: U〉, 천장에 매달린 거대한 문살처럼 여러 나라의 공예 장인과 함께 만든 작업으로 언어와 공예, 개인의 경험과 문화적 기억이 겹치는 자리를 보여 준다. 이번 전시를 위한 신작 9점이 포함되며 관람은 무료다.",
+       "en": "The first solo show at a Korean public museum for Seulgi Lee, who has been based in France since 1992. Through work made with craftspeople in several countries, such as her quilts that each carry a Korean proverb and a giant lattice door hung from the ceiling, it shows where language and craft, personal experience and cultural memory overlap. Nine new works were made for the show. Admission is free."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "서울시립미술관",
+        "url": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752"
+       },
+       {
+        "label": "서울시정일보",
+        "url": "https://msnews.co.kr/news/articleView.html?idxno=969732"
+       },
+       {
+        "label": "K공감뉴스(kksm)",
+        "url": "https://kksm.co.kr/news/articleView.html?idxno=11768"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "읽기의 기술",
+       "en": "Ways of Reading"
+      },
+      "artist": {
+       "ko": "안상수·정병규·이상철 등 40인(팀)",
+       "en": "Ahn Sang-soo, Jung Byoung-kyoo, Lee Sang-chul and about 40 artists and teams"
+      },
+      "year": "1970년대–현재 · 1970s–today",
+      "medium": {
+       "ko": "출판물·제작 도구·아카이브·영상·신작 약 500점",
+       "en": "About 500 publications, tools, archive items, videos and new works"
+      },
+      "headline": {
+       "ko": "읽기의 기술 · 국립현대미술관 서울 6·7전시실, 전시마당 · 2026.11.27–2027.04.11",
+       "en": "Ways of Reading · MMCA Seoul, Galleries 6–7 and Madang · 27 Nov 2026 – 11 Apr 2027"
+      },
+      "why": {
+       "ko": "1970년대 이후 한국 그래픽 디자인과 편집·출판 환경의 변화를 '읽기'라는 일상의 행위로 풀어낸 전시로, 기혜경 관장 취임 후 첫 전시다. 이상철 디자인 아카이브에서 출발해 잡지와 책, 타자기와 컴퓨터까지 종이에서 화면으로 옮겨 간 읽기의 역사를 보여 준다. 활자를 고르고 책을 만들어 보는 무료 참여형 워크숍도 열린다.",
+       "en": "Seen through the everyday act of reading, the show follows how Korean graphic design, editing and publishing have changed since the 1970s; it is the first exhibition under the museum's new director, Ki Hey-kyung. Starting from Lee Sang-chul's design archive, it moves through magazines and books, typewriters and computers, the history of reading as it moved from paper to screen. Free hands-on workshops let visitors set type and make books."
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "뉴스1",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6367008"
+       },
+       {
+        "label": "파이낸셜뉴스(뉴시스)",
+        "url": "https://fnnews.com/news/202611261407199611"
+       },
+       {
+        "label": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261126068551005"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "마나",
+       "en": "MANA"
+      },
+      "artist": {
+       "ko": "이형구·구동희·정금형 외 3명",
+       "en": "Lee Hyungkoo, Koo Donghee, Geumhyung Jeong and three others"
+      },
+      "year": "2026",
+      "medium": {
+       "ko": "조각·설치·영상",
+       "en": "Sculpture, installation and video"
+      },
+      "headline": {
+       "ko": "마나 · 일민미술관(광화문) · 2026.11.25–2027.01.24",
+       "en": "MANA · Ilmin Museum of Art (Gwanghwamun) · 25 Nov 2026 – 24 Jan 2027"
+      },
+      "why": {
+       "ko": "옛 동아일보 사옥으로 출발한 일민미술관 건물의 완공 100주년 기념전이다. 쓰면 닳고 쉬면 다시 차오르는 힘, '마나'를 제목 삼아 몸과 기계, 사물 사이에 작용하는 에너지를 여섯 작가의 조각·설치·영상으로 살핀다. 아트리움에는 이형구의 대형 모빌 신작이 걸린다.",
+       "en": "Marking a hundred years since the completion of the building, which began life as the Dong-A Ilbo newspaper headquarters, the show takes its title from mana, a power that drains with use and returns with rest, and looks at the energies acting between bodies, machines and things through sculpture, installation and video by six artists. A large new mobile by Lee Hyungkoo hangs in the atrium."
+      },
+      "record": {
+       "ko": "1월 24일 폐막 — 이 목록에서 가장 먼저 끝남",
+       "en": "Closes 24 January, the first on this list to end"
+      },
+      "pd": false,
+      "img": null,
+      "sources": [
+       {
+        "label": "뉴스1",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6363533"
+       },
+       {
+        "label": "디아트(d-art)",
+        "url": "https://d-art.co.kr/news/articleView.html?idxno=6749"
+       },
+       {
+        "label": "컬처램프",
+        "url": "https://culturelamp.kr/news/articleView.html?idxno=3740"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "전시명·장소·기간은 기관 안내와 언론 보도 가운데 두 곳 이상에서 확인했습니다. 일정은 기관 사정으로 바뀔 수 있으니 방문 전 공식 공지를 확인해 주세요. 영문 전시명과 작품명 가운데 공식 영문명이 확인되지 않은 것은 QURATOR가 옮겼습니다. 저작권이 남아 있는 작품과 이미지 이용 조건을 확인하지 못한 유물은 이미지를 싣지 않았습니다.",
+   "en": "Titles, venues and dates were checked against at least two sources among venue notices and press reports. Schedules can change, so check the venue's own notice before you go. Where no official English title for an exhibition or work was found, the translation is QURATOR's. Works still in copyright, and objects whose image terms we could not confirm, are shown without images."
+  }
+ },
+ {
   "id": "kandinsky-160-thirteen",
   "asof": "2026.12.07",
   "kicker": {
