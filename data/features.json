@@ -1,5 +1,427 @@
 [
  {
+  "id": "year-of-the-sheep-2027",
+  "asof": "2026.12.11",
+  "kicker": {
+   "ko": "계절·테마",
+   "en": "Season & Theme"
+  },
+  "title": {
+   "ko": "2027 정미년, 양을 그린 명화 10점",
+   "en": "Year of the Sheep 2027: Ten Masterpieces with Sheep"
+  },
+  "dek": {
+   "ko": "희생의 어린 양에서 바닷가의 양 떼, 새해의 복을 비는 세 마리 양까지. 2027년 정미년을 앞두고 동서양 화가들이 양을 그린 열 점을 모았습니다.",
+   "en": "From the sacrificial lamb to flocks by the sea and three sheep welcoming the New Year. Ahead of the Year of the Sheep, ten works in which painters East and West turned to sheep."
+  },
+  "intro": {
+   "ko": "2027년은 육십갑자로 정미년(丁未年), 양의 해입니다. 음력 설날인 2월 6일부터 양띠 해가 시작됩니다. 서양에서 양은 희생과 구원의 상징이자 목가적인 들판의 주인공이었고, 동아시아에서는 양(羊)과 양(陽)의 소리가 같아 봄과 복을 부르는 동물이었습니다. 마침 파리 루브르에서는 다리 묶인 양으로 유명한 수르바란의 회고전이 2027년 1월 25일까지 열리고 있습니다.\n세 갈래로 걷습니다. 반 에이크와 수르바란의 '신의 어린 양', 헌트·밀레·보뇌르·세간티니·반 고흐가 그린 들판과 목자, 그리고 조맹부의 두 마리 양에서 신라 무덤의 십이지까지 이어지는 동아시아의 양입니다. 모든 작품은 작가 사후 70년이 지난 퍼블릭 도메인이며, 소장처·연도·크기는 미술관 자료와 다른 출처를 대조했습니다.",
+   "en": "In the sexagenary cycle 2027 is a dingwei year, the Year of the Sheep (or Goat), beginning with the Lunar New Year on 6 February. In the West the sheep stood for sacrifice and salvation and starred in pastoral landscapes; in East Asia the word for sheep sounds like yang, the bright force of spring, so sheep called in good fortune. And at the Louvre, a retrospective of Zurbarán, famous for his bound lamb, runs until 25 January 2027.\nWe walk three paths: the Lamb of God in Van Eyck and Zurbarán; fields and shepherds by Hunt, Millet, Bonheur, Segantini and Van Gogh; and sheep in East Asia, from Zhao Mengfu's pair to the zodiac carved around a Silla tomb. Every work is in the public domain, and collections, dates and sizes were checked against museum records and other sources."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Holman%20Hunt%20-%20Our%20English%20Coasts%2C%201852%20%28%60Strayed%20Sheep%27%29%20-%20Google%20Art%20Project.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "신의 어린 양",
+     "en": "The Lamb of God"
+    },
+    "dek": {
+     "ko": "제단 위의 양, 탁자 위의 양. 희생을 앞둔 양은 서양 미술에서 그리스도를 뜻했다.",
+     "en": "A lamb on an altar, a lamb on a table. In Western art the lamb awaiting sacrifice meant Christ."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "신비한 어린 양의 경배 (헨트 제단화)",
+       "en": "Adoration of the Mystic Lamb (Ghent Altarpiece)"
+      },
+      "artist": {
+       "ko": "후베르트·얀 반 에이크",
+       "en": "Hubert and Jan van Eyck"
+      },
+      "year": "1432",
+      "medium": {
+       "ko": "패널에 유채, 12면 제단화",
+       "en": "Oil on panel, altarpiece of twelve panels"
+      },
+      "headline": {
+       "ko": "성 바보 대성당, 헨트 · 1432",
+       "en": "St Bavo's Cathedral, Ghent · 1432"
+      },
+      "why": {
+       "ko": "열두 면으로 이뤄진 헨트 제단화의 한가운데에서 사람들이 제단 위의 어린 양을 경배한다. 1550년에 덧칠로 가려졌던 양의 얼굴이 벨기에 왕립문화유산연구소(KIK-IRPA)의 복원에서 드러나, 정면을 똑바로 보는 눈이 2019년 말 세계적인 화제가 됐다. 2020년 『사이언스 어드밴시스』 연구는 이 얼굴이 반 에이크 형제의 원래 의도와 맞는다고 확인했고, 제단화는 2021년 3월 대성당의 새 유리 진열장으로 돌아갔다.",
+       "en": "At the heart of the twelve-panel Ghent Altarpiece, a lamb on an altar is adored. The lamb's face, hidden by overpaint added in 1550, re-emerged during restoration by Belgium's Royal Institute for Cultural Heritage (KIK-IRPA), and its frontal stare made headlines around the world at the end of 2019. A 2020 study in Science Advances confirmed the face matches the Van Eycks' intent, and in March 2021 the altarpiece returned to a new glass case in the cathedral."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Smithsonian Magazine · Ghent Altarpiece restorations reveal the Mystic Lamb's face (2019·2020)",
+        "url": "https://www.smithsonianmag.com/smart-news/ghent-altarpiece-restorations-reveal-alarmingly-humanoid-face-famous-mystical-lamb-180973846/"
+       },
+       {
+        "label": "The Art Newspaper · Restored Ghent Altarpiece returns to Saint Bavo's Cathedral (2021)",
+        "url": "https://www.theartnewspaper.com/2021/03/25/restored-ghent-altarpiece-returns-to-saint-bavos-cathedral-with-a-temperature-controlled-case-and-ar-headsets"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "어린 양 (보레기요, 옛 제목 '아뉴스 데이')",
+       "en": "Little Sheep (Borreguillo, formerly Agnus Dei)"
+      },
+      "artist": {
+       "ko": "프란시스코 데 수르바란",
+       "en": "Francisco de Zurbarán"
+      },
+      "year": "1635–40",
+      "medium": {
+       "ko": "캔버스에 유채, 38×62cm",
+       "en": "Oil on canvas, 38 × 62 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1635–40년경 · 지금 루브르 '수르바란'전 출품(~2027.1.25)",
+       "en": "Museo del Prado, Madrid · c. 1635–40 · now in the Louvre's Zurbarán exhibition (to 25 Jan 2027)"
+      },
+      "why": {
+       "ko": "네 다리가 가는 끈으로 묶인 양 한 마리가 어두운 배경 앞 회색 탁자 위에 누워 있다. 오랫동안 '아뉴스 데이(하느님의 어린 양)'로 불리며 희생을 앞둔 그리스도로 읽혔지만, 루브르는 18세기 초 팔로미노가 붙인 '보레기요(어린 양)'라는 제목을 쓰며 정물을 종교적으로만 읽는 해석을 다시 묻는다. 같은 모티프의 다른 판이 다섯 점 더 알려져 있고, 그림은 런던 내셔널 갤러리를 거쳐 지금 파리 루브르 나폴레옹 홀의 수르바란 회고전에 걸려 있다.",
+       "en": "A sheep with its legs bound by a thin cord lies on a grey table against a dark ground. Long called Agnus Dei and read as Christ awaiting sacrifice, it appears at the Louvre under Borreguillo, the title Palomino gave it in the early eighteenth century, as scholars reconsider purely religious readings of still life. Five other versions of the motif are known, and after London's National Gallery the painting now hangs in the Zurbarán retrospective in the Louvre's Hall Napoléon."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Musée du Louvre · Zurbarán, selected artworks: Little Sheep",
+        "url": "https://www.louvre.fr/en/what-s-on/exhibitions/zurbaran/selected-artworks/little-sheep"
+       },
+       {
+        "label": "Musée du Louvre · Zurbarán (7 Oct 2026 – 25 Jan 2027)",
+        "url": "https://www.louvre.fr/en/what-s-on/exhibitions/zurbaran"
+       },
+       {
+        "label": "The National Gallery · Zurbarán (2 May – 23 Aug 2026)",
+        "url": "https://www.nationalgallery.org.uk/exhibitions/past/zurbaran"
+       },
+       {
+        "label": "Wikipedia · Agnus Dei (Zurbarán)",
+        "url": "https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbar%C3%A1n)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "들판과 목자",
+     "en": "Fields and Shepherds"
+    },
+    "dek": {
+     "ko": "1852–1889. 바닷가 절벽과 평원, 호수 위에서 화가들은 양 떼로 빛과 시간을 그렸다.",
+     "en": "1852–1889. On cliffs, plains and lakes, painters used the flock to paint light and time."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "우리 영국 해안, 1852 (길 잃은 양)",
+       "en": "Our English Coasts, 1852 ('Strayed Sheep')"
+      },
+      "artist": {
+       "ko": "윌리엄 홀먼 헌트",
+       "en": "William Holman Hunt"
+      },
+      "year": "1852",
+      "medium": {
+       "ko": "캔버스에 유채, 43.2×58.4cm",
+       "en": "Oil on canvas, 43.2 × 58.4 cm"
+      },
+      "headline": {
+       "ko": "테이트 브리튼, 런던 · 1852",
+       "en": "Tate Britain, London · 1852"
+      },
+      "why": {
+       "ko": "라파엘전파 화가 헌트가 1852년 8월부터 12월까지 헤이스팅스 근처 페어라이트의 바닷가 절벽에서 추위와 비를 견디며 야외에서 그렸다. 처음엔 〈고용된 목자〉 배경의 양 떼만 따로 그려 달라는 주문이었지만, 헌트는 주문자를 설득해 새 그림을 만들었다. 1853년 로열 아카데미에 '우리 영국 해안'으로 걸렸고, 1855년 파리 만국박람회에는 '길 잃은 양'이라는 제목으로 나갔다.",
+       "en": "The Pre-Raphaelite Hunt painted it outdoors on the cliffs at Fairlight near Hastings from August to December 1852, through cold and rain. It began as a commission to repeat the sheep in the background of The Hireling Shepherd, but Hunt persuaded the patron that an original picture would be better. Shown at the Royal Academy in 1853 as Our English Coasts, it went to the 1855 Exposition Universelle in Paris as Strayed Sheep."
+      },
+      "pd": true,
+      "commons": "William Holman Hunt - Our English Coasts, 1852 (`Strayed Sheep') - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Art UK · Our English Coasts, 1852 ('Strayed Sheep'), Tate N05665",
+        "url": "https://batch.artuk.org/discover/artworks/our-english-coasts-1852-strayed-sheep-117732"
+       },
+       {
+        "label": "Wikipedia · Our English Coasts",
+        "url": "https://en.wikipedia.org/wiki/Our_English_Coasts"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "양 떼를 지키는 목녀",
+       "en": "Shepherdess with her Flock"
+      },
+      "artist": {
+       "ko": "장프랑수아 밀레",
+       "en": "Jean-François Millet"
+      },
+      "year": "c. 1863",
+      "medium": {
+       "ko": "캔버스에 유채, 81×101cm",
+       "en": "Oil on canvas, 81 × 101 cm"
+      },
+      "headline": {
+       "ko": "오르세 미술관, 파리 · 1863년경",
+       "en": "Musée d'Orsay, Paris · c. 1863"
+      },
+      "why": {
+       "ko": "어린 목녀와 양 떼를 그린 이 그림은 1864년 살롱에서 큰 성공을 거뒀고(목녀의 모델은 화가의 딸이었을 수 있다), 역광으로 빛나는 화면은 인상주의를 10년 가까이 앞서 예고한다고 평가된다. 국가가 사들이려 했지만 밀레는 수집가 폴 테스에게 팔았고, 그림은 1909년 쇼샤르 유증으로 루브르에 들어갔다가 1986년 오르세로 옮겨졌다.",
+       "en": "This picture of a young shepherdess and her flock, perhaps modelled on the artist's daughter, was a great success at the Salon of 1864, and its backlit, luminous handling is often said to anticipate Impressionism by almost a decade. The state tried to buy it, but Millet sold it to the collector Paul Tesse; it entered the Louvre with the Chauchard bequest in 1909 and moved to the Musée d'Orsay in 1986."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Wikipedia · Shepherdess with her Flock",
+        "url": "https://en.wikipedia.org/wiki/Shepherdess_with_her_Flock"
+       },
+       {
+        "label": "Musée d'Orsay · Bergère avec son troupeau",
+        "url": "https://www.musee-orsay.fr/fr/oeuvres/341"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "바닷가의 양들",
+       "en": "Sheep by the Sea"
+      },
+      "artist": {
+       "ko": "로자 보뇌르",
+       "en": "Rosa Bonheur"
+      },
+      "year": "1865",
+      "medium": {
+       "ko": "패널에 유채, 32.4×45.7cm",
+       "en": "Oil on panel, 12¾ × 18 in."
+      },
+      "headline": {
+       "ko": "국립여성미술관, 워싱턴 D.C. · 1865",
+       "en": "National Museum of Women in the Arts, Washington, DC · 1865"
+      },
+      "why": {
+       "ko": "동물화가 보뇌르가 1855년 여름 스코틀랜드 고지대 여행의 기억으로 그린 양 일곱 마리. 프랑스 황후 외제니가 주문했고, 1867년 살롱에 걸린 뒤 황후의 소장품이 됐다. 동물에 사람의 드라마를 입힌 영국 화가 랜드시어와 달리, 보뇌르는 양을 제 서식지 속 있는 그대로의 동물로 그렸다.",
+       "en": "Seven sheep painted from Bonheur's memories of a summer 1855 trip through the Scottish Highlands. Empress Eugénie commissioned it, and after the Salon of 1867 it entered her collection. Unlike Edwin Landseer, whose animals act out human dramas, Bonheur painted sheep as animals in their own habitat."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "National Museum of Women in the Arts · Sheep by the Sea",
+        "url": "https://nmwa.org/art/collection/sheep-sea/"
+       },
+       {
+        "label": "Google Arts & Culture · Sheep by the Sea (NMWA)",
+        "url": "https://artsandculture.google.com/asset/sheep-by-the-sea-rosa-bonheur/5gHe7NOwPF5ThQ"
+       },
+       {
+        "label": "DailyArt Magazine · Rosa Bonheur, Sheep by the Sea",
+        "url": "https://www.dailyartmagazine.com/rosa-bonheur-sheep-by-the-sea/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "호수를 건너는 아베 마리아",
+       "en": "Ave Maria a trasbordo (Ave Maria Crossing the Lake)"
+      },
+      "artist": {
+       "ko": "조반니 세간티니",
+       "en": "Giovanni Segantini"
+      },
+      "year": "1886",
+      "medium": {
+       "ko": "유화 · 두 번째 판",
+       "en": "Oil painting · second version"
+      },
+      "headline": {
+       "ko": "세간티니 미술관, 장크트모리츠(오토 피슈바허 재단 기탁) · 1886",
+       "en": "Segantini Museum, St. Moritz (on deposit from the Otto Fischbacher Foundation) · 1886"
+      },
+      "why": {
+       "ko": "저녁 기도 종이 울릴 무렵, 목자 가족이 양 떼를 배에 싣고 호수를 건넌다. 1882년 브리안차의 푸시아노에서 그린 첫 판이 이듬해 암스테르담 박람회 금메달로 세간티니의 이름을 알렸고, 스위스 그라우뷘덴으로 옮긴 뒤 순색의 작은 붓질을 나란히 놓는 분할주의 기법으로 다시 그렸다. 이 두 번째 판은 이탈리아 분할주의의 첫 사례로 꼽힌다.",
+       "en": "As the evening Angelus rings, a shepherd's family ferries a boatload of sheep across the lake. The first version, painted at Pusiano in the Brianza in 1882, won a gold medal in Amsterdam the next year and made Segantini's name; after moving to Graubünden in Switzerland he repainted it in the Divisionist manner, laying small strokes of pure colour side by side. This second version is counted as the first example of Divisionism in Italy."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Finestre sull'Arte · Ave Maria a trasbordo di Giovanni Segantini",
+        "url": "https://www.finestresullarte.info/operadelgiorno/2012/66-giovanni-segantini-ave-maria-a-trasbordo.php"
+       },
+       {
+        "label": "The Eclectic Light Company · The Symbolist Landscape: Giovanni Segantini 1",
+        "url": "https://eclecticlight.co/2019/10/10/the-symbolist-landscape-giovanni-segantini-1/"
+       },
+       {
+        "label": "Historisches Lexikon der Schweiz · Segantini, Giovanni",
+        "url": "https://hls-dhs-dss.ch/articles/022102"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "양털 깎는 사람 (밀레를 따라)",
+       "en": "The Sheepshearer (after Millet)"
+      },
+      "artist": {
+       "ko": "빈센트 반 고흐",
+       "en": "Vincent van Gogh"
+      },
+      "year": "1889",
+      "medium": {
+       "ko": "유채",
+       "en": "Oil paint"
+      },
+      "headline": {
+       "ko": "반 고흐 미술관, 암스테르담(빈센트 반 고흐 재단) · 1889년 9월",
+       "en": "Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation) · September 1889"
+      },
+      "why": {
+       "ko": "생레미의 요양원에 머물던 반 고흐가 밀레의 '들일' 연작을 옮긴 흑백 목판화를 보고 색을 입혀 다시 그린 그림이다. 그는 동생 테오에게 이 인물을 라일락에서 노랑까지 이르는 색 음계로 그렸다고 썼다. 베껴 그리기가 자신감을 되찾고 인물을 놓치지 않게 해 준다고 여겼으니, 밀레의 양은 그에게 회복의 연습이었다.",
+       "en": "Staying at the asylum in Saint-Rémy, Van Gogh repainted in colour a black-and-white wood engraving after Millet's series Labours of the Fields. He told his brother Theo he had painted the figure in a scale of colour running from lilac to yellow. Copying, he felt, restored his confidence and kept him close to the figure, so Millet's sheep became an exercise in recovery."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Van Gogh Museum · The Sheepshearer (after Millet)",
+        "url": "https://www.vangoghmuseum.nl/en/collection/s0042V1962"
+       },
+       {
+        "label": "Google Arts & Culture · The Sheepshearer (after Millet)",
+        "url": "https://artsandculture.google.com/asset/nQENJGv_m62dmw"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "동아시아의 양",
+     "en": "Sheep in East Asia"
+    },
+    "dek": {
+     "ko": "양(羊)은 양(陽)이다. 사생의 즐거움에서 새해의 축원, 무덤을 지키는 띠 동물까지.",
+     "en": "Sheep sounds like spring. From the joy of drawing from life to New Year blessings and a zodiac guardian of the tomb."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "이양도 (二羊圖)",
+       "en": "Sheep and Goat"
+      },
+      "artist": {
+       "ko": "조맹부",
+       "en": "Zhao Mengfu"
+      },
+      "year": "c. 1300",
+      "medium": {
+       "ko": "종이에 수묵, 두루마리",
+       "en": "Handscroll, ink on paper"
+      },
+      "headline": {
+       "ko": "프리어 미술관(스미스소니언), 워싱턴 · 1300년경",
+       "en": "Freer Gallery of Art (Smithsonian), Washington · c. 1300"
+      },
+      "why": {
+       "ko": "원나라 문인화가 조맹부가 양과 염소 한 마리씩을 나란히 그렸다. 그는 그림 옆에 '말은 그려 봤어도 양은 그린 적이 없어, 부탁을 받고 재미 삼아 사생했다'고 적고, 옛사람에 미치진 못해도 기운은 얻었다고 덧붙였다. 1384년의 발문과 청 건륭제의 시가 이어지며, 건륭제는 이 그림을 '신품(神品)'이라 불렀다. 2027년 1월 1일 Daily Art에서도 만날 수 있다.",
+       "en": "The Yuan scholar-painter Zhao Mengfu drew a sheep and a goat side by side. Beside them he wrote that he had painted horses but never sheep, and drew these from life in fun when a friend asked, adding that though he could not match the ancients he had caught their spirit. A colophon of 1384 and a poem by the Qianlong Emperor follow; Qianlong called it a 'divine work'. It is also our Daily Art on 1 January 2027."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Freer Gallery of Art · F1931.4 Sheep and Goat 二羊圖",
+        "url": "https://archive.asia.si.edu/songyuan/F1931.4/F1931.4.asp"
+       },
+       {
+        "label": "InscrChArt (Miami University) · Sheep and Goat 二羊圖, inscriptions",
+        "url": "https://inscrchart.lib.miamioh.edu/s/InscrChArt/item/5057"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "삼양개태도 (三陽開泰圖)",
+       "en": "Three Sheep: The Coming of Spring (San yang kai tai)"
+      },
+      "artist": {
+       "ko": "명 선종 주첨기(선덕제)",
+       "en": "Zhu Zhanji, the Xuande Emperor"
+      },
+      "year": "1429",
+      "medium": {
+       "ko": "족자, 옅은 채색",
+       "en": "Hanging scroll, light colour"
+      },
+      "headline": {
+       "ko": "국립고궁박물원, 타이베이 · 1429",
+       "en": "National Palace Museum, Taipei · 1429"
+      },
+      "why": {
+       "ko": "명나라 황제 선덕제가 1429년 대나무와 동백 사이의 양 세 마리를 그렸다. 『주역』에서 정월은 아래에 양효 셋이 자라나는 '태(泰)' 괘로, 겨울이 물러가고 봄이 오는 때를 뜻한다. 양(羊)과 양(陽)의 소리가 같아 양 세 마리는 새해의 복을 비는 그림이 됐고, 대나무(竹)는 축(祝)과 소리가 통한다. 300여 년 뒤 건륭제도 1772년 새해에 이 그림을 본떠 〈개태도〉를 그렸다.",
+       "en": "In 1429 the Ming Xuande Emperor painted three sheep among bamboo and camellias. In the Book of Changes the first month belongs to the hexagram Tai, with three yang lines growing from below: winter recedes and spring begins. Because yang (sheep) sounds like yang (the bright force), three sheep became a New Year wish for good fortune, and bamboo (zhu) echoes the word for blessing. More than three centuries later, at New Year 1772, the Qianlong Emperor painted his own version after it."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "臺灣數位典藏 · 明宣宗畫三陽開泰圖 軸 (國立故宮博物院)",
+        "url": "https://catalog.digitalarchives.tw/item/00/10/8e/1a.html"
+       },
+       {
+        "label": "臺灣數位典藏 · 清高宗御筆開泰說並仿明宣宗開泰圖 軸",
+        "url": "https://catalog.digitalarchives.tw/item/00/21/96/dd.html"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "김유신 묘 십이지신상 중 양(未)",
+       "en": "Sheep from the Twelve Zodiac Figures, Tomb of General Kim Yu-sin"
+      },
+      "artist": {
+       "ko": "통일신라 석공",
+       "en": "Unified Silla stone carvers"
+      },
+      "year": "통일신라 · Unified Silla",
+      "medium": {
+       "ko": "호석 탱주석에 새긴 부조, 높이 약 95cm",
+       "en": "Relief carved on the tomb's retaining stones, about 95 cm high"
+      },
+      "headline": {
+       "ko": "경주 김유신 묘(사적) · 통일신라",
+       "en": "Tomb of Kim Yu-sin, Gyeongju (Historic Site) · Unified Silla"
+      },
+      "why": {
+       "ko": "봉분 둘레를 두른 돌에 쥐부터 돼지까지 열두 띠의 신상이 차례로 새겨져 있고, 그 가운데 여덟 번째가 양이다. 갑옷 대신 평상복을 입고 무기를 든 채 모두 오른쪽을 향해 몸을 비틀고 있으며, 얕게 새겼지만 솜씨가 빼어나다. 왕릉과 귀족 무덤 둘레에 십이지를 새기는 것은 통일신라가 새로 연 양식으로, 2027 정미년의 띠 동물을 신라 석공의 솜씨로 만날 수 있다.",
+       "en": "The twelve zodiac guardians, from rat to boar, are carved in sequence on the stones ringing the mound; the sheep is the eighth. Wearing everyday clothes rather than armour and holding weapons, they all turn to the right with twisting bodies, shallowly carved but with real skill. Carving the zodiac around royal and noble tombs was a Unified Silla innovation, and here the animal of 2027 appears through the hands of Silla carvers."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 경주 김유신 묘",
+        "url": "https://encykorea.aks.ac.kr/Article/E0010087"
+       },
+       {
+        "label": "한국민족문화대백과사전 · 호석",
+        "url": "https://encykorea.aks.ac.kr/Article/E0063796"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품은 작가 사후 70년이 지났거나 작자 미상의 옛 작품입니다. 이미지는 커먼즈 파일 이름이 검색 결과로 확인된 헌트의 그림 한 점만 쓰고, 나머지는 판본이 여럿이거나 파일을 확인하지 못해 글 카드로 보여 드립니다. 수르바란 〈어린 양〉의 제작 연대는 프라도 쉬운 글 안내가 1640년, 루브르·런던 내셔널 갤러리·위키백과가 1635–40년경으로 적어 후자를 따랐습니다. 헌트 그림의 크기는 자료마다 달라 아트 UK(테이트 소장품 정보)를 따랐습니다. 세간티니 두 번째 판의 소장처는 Finestre sull'Arte 기준이며, 첫 판(1882)의 소재는 확인되지 않아 적지 않았습니다. 선덕제 〈삼양개태도〉의 크기는 목록 표기가 모호해 적지 않았습니다. 정미년과 설날(2027년 2월 6일)은 홍콩 천문대 2027년 역표로 확인했습니다. 2026년 12월 11일 기준.",
+   "en": "All works are by artists who died more than seventy years ago or are anonymous early works. Only Hunt's painting uses an image, a Commons file confirmed by name in search results; the others appear as text cards because several versions exist or the file could not be confirmed. For Zurbarán's Little Sheep we follow the Louvre, the National Gallery and Wikipedia (c. 1635–40) rather than the Prado's easy-read page (1640). Sources disagree on the size of Hunt's canvas; we follow Art UK's Tate record. The location of Segantini's second version follows Finestre sull'Arte; the whereabouts of the 1882 first version are not stated. The size of the Xuande Emperor's scroll is ambiguous in the catalogue and omitted. The dingwei year and Lunar New Year (6 February 2027) were checked against the Hong Kong Observatory's 2027 calendar. As of 11 December 2026."
+  }
+ },
+ {
   "id": "korea-exhibitions-2026-december",
   "asof": "2026.12.09",
   "kicker": {
