@@ -1,0 +1,82 @@
+{
+ "id": "w-vangogh-adeline",
+ "segs": [
+  {
+   "ko": "파란 옷을 입은 소녀가 파란 배경 앞에 앉아 있습니다. 빈센트 반 고흐가 생애 마지막 여름인 1890년 6월에 그린 '아들린 라부'입니다.",
+   "en": "A girl in a blue dress sits against a blue background. This is Adeline Ravoux, painted by Vincent van Gogh in June 1890, the last summer of his life.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "천에 유채로, 가로세로 50센티미터 남짓한 거의 정사각형 그림입니다. 미국 클리블랜드 미술관에 있으며, 1958년 소장가 레너드 해나 주니어의 유증으로 들어왔습니다.",
+   "en": "It is oil on fabric, an almost square canvas about 50 centimetres each way. It belongs to the Cleveland Museum of Art, which received it in 1958 as a bequest from the collector Leonard C. Hanna Jr.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "1890년 5월, 반 고흐는 파리 북쪽의 작은 마을 오베르쉬르우아즈에 와서 아르튀르 라부가 운영하는 여관에 방을 얻었습니다. 그림 속 소녀는 여관 주인의 딸 아들린입니다.",
+   "en": "In May 1890 Van Gogh arrived in Auvers-sur-Oise, a small town north of Paris, and rented a room at the inn run by Arthur Ravoux. The girl in the picture is the innkeeper's daughter, Adeline.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "반 고흐는 동생 테오에게, 이번 주에 하숙집 딸을 파란 배경에 파란 옷으로 그렸다고 썼습니다. 그는 소녀를 열여섯쯤으로 보았지만, 아들린은 훗날 그때 자기가 열세 살이었다고 회상했습니다.",
+   "en": "Van Gogh told his brother Theo that this week he had painted the daughter of the people he was lodging with, in blue against a blue background. He took her to be about sixteen; Adeline later recalled that she was thirteen at the time.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이제 파랑을 보십시오. 옷도 파랗고, 머리를 묶은 리본도 파랗고, 배경도 파랗습니다. 아들린은 자기 눈도 파란색이었다며, 이 그림을 파랑의 교향곡이라 불렀습니다.",
+   "en": "Now look at the blues. The dress is blue, the ribbon tying her hair is blue, the background is blue. Adeline, who noted that her eyes were blue as well, called it a symphony in blue.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.3
+  },
+  {
+   "ko": "아들린은 1956년, 일흔여섯의 나이에 그날을 글로 남겼습니다. 어느 오후 단 한 번 앉아 있었고, 그동안 반 고흐는 한마디도 하지 않은 채 쉬지 않고 파이프를 피웠다고 합니다.",
+   "en": "In 1956, at the age of seventy-six, Adeline wrote down her memories of that day. She sat for him just once, one afternoon, and throughout the sitting he said not a word and smoked his pipe without pause.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.2
+  },
+  {
+   "ko": "그녀는 모델이 된 것이 자랑스러웠고, 그가 그리는 모습을 지켜보는 것이 재미있었다고 했습니다. 하지만 완성된 그림에는 실망했습니다. 자기를 닮지 않았다고 느꼈기 때문입니다.",
+   "en": "She was proud to pose, she said, and enjoyed watching him paint. But the finished portrait disappointed her, because she could see no resemblance to herself.",
+   "x": 0.5,
+   "y": 0.35,
+   "z": 1.5
+  },
+  {
+   "ko": "반 고흐가 원한 것은 사진 같은 닮음이 아니었습니다. 그는 초상화가 현대적인 색 감각으로 이 시대 사람들의 열정적인 면모를 전하기를 바랐습니다. 그런데 클리블랜드 미술관은 칠십 대 후반의 아들린을 찍은 사진이 이 그림과 놀랍도록 닮았다고 전합니다.",
+   "en": "Photographic likeness was not what Van Gogh was after. He wanted his portraits to convey the impassioned side of modern life through a modern taste for colour. Yet the museum notes that a photograph of Adeline in her late seventies bears a truly remarkable resemblance to the painting.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.4
+  },
+  {
+   "ko": "반 고흐는 처음 그린 초상을 라부 가족에게 주고, 테오를 위해 정사각형 화면에 한 점을 더 그렸습니다. 클리블랜드의 이 그림은 테오의 아내 요한나의 손을 거쳐 미국으로 건너왔습니다.",
+   "en": "Van Gogh gave the first portrait to the Ravoux family and painted a square variant for Theo. This Cleveland picture passed through the hands of Theo's widow, Johanna van Gogh-Bonger, before it crossed to America.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 그림을 그리고 한 달 남짓 지난 1890년 7월 말, 반 고흐는 바로 그 여관에서 세상을 떠났습니다. 오베르에 머문 두 달 남짓 동안 그는 거의 쉬지 않고 그렸습니다.",
+   "en": "Little more than a month after this sitting, at the end of July 1890, Van Gogh died in that same inn. In barely two months at Auvers he had painted almost without stopping.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 열세 살 소녀는 자기를 닮지 않았다고 했지만, 그림은 그녀가 앞으로 될 여인을 먼저 본 것인지도 모릅니다. 오늘은 남이 본 나의 모습에 한번 귀 기울여 보시기 바랍니다.",
+   "en": "Step back and look once more. The thirteen-year-old said it did not look like her, yet perhaps the painting glimpsed the woman she would become. Today, listen for a moment to how others see you.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
