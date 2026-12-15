@@ -1,0 +1,82 @@
+{
+ "id": "w-courbet-dentsdumidi",
+ "segs": [
+  {
+   "ko": "호수 너머로 눈 덮인 봉우리들이 길게 이어집니다. 귀스타브 쿠르베가 1877년 스위스에서 그린 알프스 파노라마, 당뒤미디입니다.",
+   "en": "Beyond a lake, snow-covered peaks stretch across the horizon. This is Panoramic View of the Alps, Les Dents du Midi, painted by Gustave Courbet in Switzerland in 1877.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "천에 유채로, 가로가 2미터를 넘는 큰 그림입니다. 미국 클리블랜드 미술관이 1964년에 소장했습니다.",
+   "en": "It is oil on fabric and more than two metres wide. The Cleveland Museum of Art acquired it in 1964.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "쿠르베는 사실주의를 이끈 프랑스 화가입니다. 눈에 보이는 것만 그리겠다며, 이상화하지 않은 농부와 노동자를 역사화만큼 큰 화면에 그려 파리를 놀라게 했습니다. 1870년에는 정부가 주려던 레지옹 도뇌르 훈장도 거절했습니다.",
+   "en": "Courbet was the French painter who led the Realist movement. Committed to painting only what he could see, he shocked Paris by showing peasants and workers without idealising them, on canvases as large as history paintings. In 1870 he even refused the Legion of Honour.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "1871년 파리 코뮌 때 그는 시민 정부에 참여했고, 나폴레옹의 승리를 기리는 방돔 기념주가 무너졌습니다. 코뮌이 진압된 뒤 그는 책임을 지고 여섯 달 동안 감옥에 갇혔습니다.",
+   "en": "During the Paris Commune of 1871 he took part in the revolutionary government, and the Vendôme Column, a monument to Napoleon's victories, was pulled down. When the Commune was crushed, he was held responsible and spent six months in prison.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "정부는 기념주를 다시 세우는 비용까지 그에게 물렸습니다. 30만 프랑이 넘는 돈을 해마다 나눠 갚으라는 것이었습니다. 체포를 두려워한 쿠르베는 1873년 스위스로 떠나 남은 생을 망명지에서 보냈습니다.",
+   "en": "The government then decided he should pay to rebuild the column, a bill of more than three hundred thousand francs to be paid off year by year. Fearing arrest, Courbet left for Switzerland in 1873 and spent the rest of his life in exile.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그는 레만 호숫가의 작은 마을 라투르드펠즈에 살았습니다. 이 그림은 호수 너머 남쪽, 당뒤미디라 불리는 봉우리들을 바라본 풍경입니다.",
+   "en": "He settled in La Tour-de-Peilz, a small town on the shore of Lake Geneva. This painting looks south across the lake to the range of peaks known as the Dents du Midi, the Teeth of the South.",
+   "x": 0.5,
+   "y": 0.35,
+   "z": 1.3
+  },
+  {
+   "ko": "이제 산을 가까이 보십시오. 바위와 눈은 붓이 아니라 팔레트 나이프로 물감을 두껍게 펴 바르고 다져서 만들었습니다. 손으로 쌓아 올린 듯한 산의 무게가 화면 위에 그대로 남아 있습니다.",
+   "en": "Now look closely at the mountains. The rock and snow were made not with a brush but with the palette knife, spreading and pressing the paint on thickly. The weight of the mountain, built up as if by hand, stays on the surface.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 1.55
+  },
+  {
+   "ko": "이번에는 오른쪽 아래를 보십시오. 다른 곳과 달리 아직 완성되지 않은 부분이 남아 있습니다. 미술관에 따르면 쿠르베는 이 그림을 파리 만국박람회에 내려고 그리고 있었습니다.",
+   "en": "Then look at the lower right. Unlike the rest, part of it is still unfinished. According to the museum, Courbet meant to send this painting to a Universal Exposition in Paris.",
+   "x": 0.75,
+   "y": 0.75,
+   "z": 1.5
+  },
+  {
+   "ko": "그러나 그는 이 그림을 끝내지 못한 채 1877년 12월 31일, 쉰여덟의 나이로 세상을 떠났습니다. 그림은 그의 누이 쥘리에트에게 남았다가, 1919년 파리 경매를 거쳐 세상에 나왔습니다.",
+   "en": "But he died before he could finish it, on 31 December 1877, at the age of fifty-eight. The painting stayed with his sister Juliette and came to light again at a Paris sale in 1919.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "2027년 12월 31일은 그가 세상을 떠난 지 백오십 년이 되는 날입니다. 조국에 돌아가지 못한 화가는 날마다 호수 너머의 산을 보며, 끝까지 눈에 보이는 것을 그렸습니다.",
+   "en": "The thirty-first of December 2027 marks a hundred and fifty years since his death. Unable to return to France, the painter looked at the mountains across the lake every day and, to the end, painted what he could see.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 완성된 산과 비어 있는 구석이 한 화면에 함께 있습니다. 오늘, 다 끝내지 못한 일도 내 삶의 일부라는 것을 받아들여 보시기 바랍니다.",
+   "en": "Step back and look once more. The finished mountains and the empty corner share one canvas. Today, try accepting that the things left unfinished are part of your life too.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

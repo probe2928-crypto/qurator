@@ -1,5 +1,493 @@
 [
  {
+  "id": "prado-twelve",
+  "asof": "2026.12.16",
+  "kicker": {
+   "ko": "미술관 가이드",
+   "en": "Museum Guide"
+  },
+  "title": {
+   "ko": "마드리드 프라도 미술관에서 꼭 봐야 할 12점",
+   "en": "Twelve Paintings Not to Miss at the Prado, Madrid"
+  },
+  "dek": {
+   "ko": "스페인 왕실이 수백 년 동안 모은 그림이 1819년 미술관이 되었습니다. 벨라스케스의 거울과 보스의 정원, 고야의 검은 그림까지, 프라도에서 놓치지 말아야 할 열두 점을 골랐습니다.",
+   "en": "Paintings gathered by the Spanish crown over centuries became a public museum in 1819. From Velázquez's mirror and Bosch's garden to Goya's Black Paintings, twelve works not to miss at the Prado."
+  },
+  "intro": {
+   "ko": "마드리드의 프라도 미술관은 1819년 11월 문을 열었습니다. 스페인 왕가가 수백 년 동안 유럽 곳곳에서 사들이고 궁정 화가에게 주문한 그림이 바탕이 되었기에, 프라도의 걸작에는 대부분 '왕이 누구에게서 어떻게 얻었는가'라는 이야기가 붙어 있습니다. 겨울 마드리드 여행을 준비한다면, 하루를 통째로 비워도 아깝지 않은 곳입니다.\n세 갈래로 걷습니다. 벨라스케스와 티치아노, 엘 그레코, 뒤러, 루벤스로 이어지는 왕실 컬렉션의 얼굴들, 피렌체와 플랑드르에서 건너온 프라 안젤리코·판데르베이던·보스·브뤼헐과 정물화가 클라라 페이터르스, 그리고 근대의 문을 연 고야입니다. 모든 작품은 퍼블릭 도메인이며, 연도·크기·소장 내력은 두 곳 이상의 자료를 대조했습니다. 일부 작품은 대여나 전시실 교체로 자리를 비울 수 있으니 방문 전 공식 사이트에서 확인하시기 바랍니다.",
+   "en": "The Museo del Prado in Madrid opened in November 1819. Its core is the collection of the Spanish kings, bought across Europe over centuries or commissioned from court painters, so almost every masterpiece here comes with a story of how a king acquired it. If you are planning a winter trip to Madrid, it is worth a whole day.\nWe walk three paths: the faces of the royal collection, from Velázquez and Titian to El Greco, Dürer and Rubens; the works that came from Florence and Flanders, by Fra Angelico, Van der Weyden, Bosch and Bruegel, with the still-life painter Clara Peeters; and Goya, who opened the door to modern art. Every work is in the public domain, and dates, sizes and provenance were checked against at least two sources. Some works may be away on loan or moved between galleries, so check the museum's website before you go."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/El%20tres%20de%20mayo%20de%201808%20en%20Madrid.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Anunciaci%C3%B3n%2C%20by%20Fra%20Angelico%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "왕실 컬렉션의 얼굴들",
+     "en": "Faces of the Royal Collection"
+    },
+    "dek": {
+     "ko": "궁정 화가가 그리고 왕이 사들인 초상과 신화. 프라도의 뼈대.",
+     "en": "Portraits and myths painted for the court or bought by kings: the backbone of the Prado."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "시녀들 (라스 메니나스)",
+       "en": "Las Meninas"
+      },
+      "artist": {
+       "ko": "디에고 벨라스케스",
+       "en": "Diego Velázquez"
+      },
+      "year": "1656",
+      "medium": {
+       "ko": "캔버스에 유채, 318×276cm",
+       "en": "Oil on canvas, 318 × 276 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1656",
+       "en": "Museo del Prado, Madrid · 1656"
+      },
+      "why": {
+       "ko": "다섯 살 공주 마르가리타 테레사와 시녀들 곁에서, 큰 캔버스 앞의 벨라스케스가 그림 밖을 바라본다. 뒷벽 거울에는 왕과 왕비가 비친다. 보는 사람이 서 있는 자리가 곧 왕의 자리가 되는 이 구성 때문에, 바로크 화가 루카 조르다노는 이 그림을 '회화의 신학'이라 불렀다.",
+       "en": "Beside the five-year-old Infanta Margaret Theresa and her maids, Velázquez stands at a large canvas and looks out of the picture. In the mirror on the back wall, the king and queen appear. Because the viewer's place becomes the king's place, the Baroque painter Luca Giordano called it the theology of painting."
+      },
+      "pd": true,
+      "commons": "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Las Meninas",
+        "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+       },
+       {
+        "label": "Smarthistory · Diego Velázquez, Las Meninas",
+        "url": "https://smarthistory.org/diego-velazquez-las-meninas"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "뮐베르크의 카를 5세",
+       "en": "Emperor Charles V at Mühlberg"
+      },
+      "artist": {
+       "ko": "티치아노",
+       "en": "Titian"
+      },
+      "year": "1548",
+      "medium": {
+       "ko": "캔버스에 유채, 335×283cm",
+       "en": "Oil on canvas, 335 × 283 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1548",
+       "en": "Museo del Prado, Madrid · 1548"
+      },
+      "why": {
+       "ko": "1547년 뮐베르크 전투에서 개신교 군대를 이긴 황제를, 티치아노가 이듬해 아우크스부르크의 황궁에 머물며 그렸다. 황제의 누이 헝가리 왕비 마리아가 주문했고, 황제는 자신이 어떻게 그려질지 직접 정했다. 말과 마구, 갑옷은 실제 전투에서 쓴 것을 보고 그렸고, 그 갑옷은 지금도 마드리드 왕실 무기고에 남아 있다.",
+       "en": "Titian painted the emperor, victorious over the Protestant armies at Mühlberg in 1547, while staying at the imperial court in Augsburg the following year. It was commissioned by the emperor's sister, Mary of Hungary, with Charles himself deciding how he should appear. The horse, its trappings and the armour were painted from those used in the battle, and the armour still survives in Madrid's Royal Armoury."
+      },
+      "pd": true,
+      "commons": "Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Equestrian Portrait of Charles V",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Charles_V"
+       },
+       {
+        "label": "German History in Documents and Images · Emperor Charles V in 1547–1548",
+        "url": "https://germanhistorydocs.org/from-the-reformations-to-the-thirty-years-war-1500-1648/emperor-charles-v-in-1547-1548"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "가슴에 손을 얹은 기사",
+       "en": "The Nobleman with his Hand on his Chest"
+      },
+      "artist": {
+       "ko": "엘 그레코",
+       "en": "El Greco"
+      },
+      "year": "c. 1580",
+      "medium": {
+       "ko": "캔버스에 유채, 81.8×65.8cm",
+       "en": "Oil on canvas, 81.8 × 65.8 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1580년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1580"
+      },
+      "why": {
+       "ko": "엘 그레코가 톨레도에 자리 잡은 뒤 그린 초기 초상이다. 검은 옷과 흰 주름 깃, 어두운 배경 앞에서 가슴에 얹은 손은 맹세하는 몸짓으로 읽힌다. 모델이 세르반테스라는 설도 있었지만, 프라도는 톨레도 알카사르의 책임자였던 몬테마요르 후작 후안 데 실바일 가능성을 가장 유력하게 본다.",
+       "en": "One of the first portraits El Greco painted after settling in Toledo. Black clothes, a white ruff and a dark ground frame a hand laid on the chest, a gesture read as taking an oath. The sitter was once said to be Cervantes, but the Prado considers the most convincing candidate to be Juan de Silva, Marquis of Montemayor, commander of the Alcázar of Toledo."
+      },
+      "pd": true,
+      "commons": "El caballero de la mano en el pecho, by El Greco, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Nobleman with his Hand on his Chest",
+        "url": "https://en.wikipedia.org/wiki/The_Nobleman_with_his_Hand_on_his_Chest"
+       },
+       {
+        "label": "Museo del Prado · The Nobleman with his Hand on his Chest",
+        "url": "https://www.museodelprado.es/en/the-collection/art-Work/the-nobleman-with-his-hand-on-his-chest/9cb73bdf-66e8-4826-a79c-5de2b15a1da6"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "자화상",
+       "en": "Self-Portrait"
+      },
+      "artist": {
+       "ko": "알브레히트 뒤러",
+       "en": "Albrecht Dürer"
+      },
+      "year": "1498",
+      "medium": {
+       "ko": "패널에 유채, 52×41cm",
+       "en": "Oil on panel, 52 × 41 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1498",
+       "en": "Museo del Prado, Madrid · 1498"
+      },
+      "why": {
+       "ko": "첫 이탈리아 여행에서 돌아온 스물여섯 살의 뒤러가, 장갑 낀 손과 이탈리아풍 옷차림으로 자신을 귀족처럼 그렸다. 자기 재능에 걸맞다고 믿은 신분으로 스스로를 끌어올린 그림이다. 1636년 뉘른베르크시가 영국 찰스 1세에게 선물했고, 1654년 스페인의 펠리페 4세가 사들였다.",
+       "en": "Back from his first journey to Italy, the twenty-six-year-old Dürer painted himself like a nobleman, in gloves and Italian-style dress. He raised himself to the social rank he believed his talent deserved. The city of Nuremberg gave it to Charles I of England in 1636, and Philip IV of Spain acquired it in 1654."
+      },
+      "pd": true,
+      "commons": "Albrecht Dürer's Self-portrait at 26 (1498), Prado Museum (Madrid).jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Self-Portrait (Dürer, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Madrid)"
+       },
+       {
+        "label": "Museo del Prado · Self-portrait (Dürer)",
+        "url": "https://www.museodelprado.es/en/the-collection/art-work/selfportrait/8417d190-eb9d-4c52-9c89-dcdcd0109b5b"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "삼미신",
+       "en": "The Three Graces"
+      },
+      "artist": {
+       "ko": "페테르 파울 루벤스",
+       "en": "Peter Paul Rubens"
+      },
+      "year": "c. 1630–35",
+      "medium": {
+       "ko": "유채, 221×181cm",
+       "en": "Oil, 221 × 181 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1630–1635년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1630–35"
+      },
+      "why": {
+       "ko": "기쁨과 아름다움을 나눠 주는 세 여신이 서로 어깨를 감싸고 둥글게 선 모습이다. 루벤스는 이 그림을 팔지 않고 죽을 때까지 곁에 두었고, 그가 세상을 떠난 뒤 스페인의 펠리페 4세가 사들였다. 살결의 빛과 부드러운 무게를 그린 말년 루벤스의 대표작으로 꼽힌다.",
+       "en": "The three goddesses who bestow joy and beauty stand in a circle, their arms around one another. Rubens kept the painting for himself until his death, after which Philip IV of Spain bought it. It is counted among the finest works of his last years, a study of the glow and soft weight of flesh."
+      },
+      "pd": true,
+      "commons": "The Three Graces, by Peter Paul Rubens, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Three Graces (Rubens, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/The_Three_Graces_(Rubens,_Madrid)"
+       },
+       {
+        "label": "Museo del Prado · The Three Graces",
+        "url": "https://www.museodelprado.es/en/the-collection/art-work/three-graces/145eadd9-0b54-4b2d-affe-09af370b6932"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "피렌체와 플랑드르에서 온 그림",
+     "en": "From Florence and Flanders"
+    },
+    "dek": {
+     "ko": "수도원 제단과 조합 예배당, 그리고 부엌 탁자에서 출발한 다섯 점.",
+     "en": "Five works that began on a convent altar, in a guild chapel and on a kitchen table."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "수태고지",
+       "en": "The Annunciation"
+      },
+      "artist": {
+       "ko": "프라 안젤리코",
+       "en": "Fra Angelico"
+      },
+      "year": "c. 1426",
+      "medium": {
+       "ko": "패널에 템페라",
+       "en": "Tempera on panel"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1426년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1426"
+      },
+      "why": {
+       "ko": "피렌체 근교 피에솔레의 산 도메니코 수도원을 위해 그린 제단화로, 천사 가브리엘이 마리아에게 수태를 알리는 순간 곁에 에덴에서 쫓겨나는 아담과 하와를 함께 놓았다. 1611년 스페인 왕에게 팔려 마드리드로 왔다. 프라도는 2018년부터 1년에 걸쳐 이 그림을 복원해 2019년 다시 공개했다.",
+       "en": "Painted for the convent of San Domenico at Fiesole near Florence, this altarpiece sets Adam and Eve's expulsion from Eden beside the moment Gabriel brings his message to Mary. It was sold to the King of Spain in 1611 and taken to Madrid. The Prado restored it over a year from 2018 and put it back on view in 2019."
+      },
+      "pd": true,
+      "commons": "La Anunciación, by Fra Angelico, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Annunciation (Fra Angelico, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)"
+       },
+       {
+        "label": "Finestre sull'Arte · Restoration of Fra Angelico's Annunciation at the Prado ends after one year",
+        "url": "https://finestresullarte.info/en/museums/spain-restoration-of-beato-angelico-s-annunciation-at-prado-ends-after-one-year"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "십자가에서 내려지심",
+       "en": "The Descent from the Cross"
+      },
+      "artist": {
+       "ko": "로히어르 판데르베이던",
+       "en": "Rogier van der Weyden"
+      },
+      "year": "c. 1435",
+      "medium": {
+       "ko": "패널에 유채, 220×262cm",
+       "en": "Oil on panel, 220 × 262 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1435년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1435"
+      },
+      "why": {
+       "ko": "루뱅의 석궁수 조합이 예배당을 위해 주문한 그림이다. 그리스도의 몸은 석궁처럼 휘었고, 그 곡선을 마리아의 쓰러지는 몸이 그대로 따라 한다. 진주처럼 반짝이는 눈물로 이름난 이 그림은 이후 두 세기 동안 가장 많이 베끼고 응용된 초기 네덜란드 회화로 꼽힌다.",
+       "en": "Commissioned by the crossbowmen's guild of Leuven for their chapel. Christ's body bends like a crossbow, and the fainting Virgin repeats its curve. Famous for its pearl-like painted tears, it is counted the most copied and adapted Netherlandish painting of the following two centuries."
+      },
+      "pd": true,
+      "commons": "El Descendimiento, by Rogier van der Weyden, from Prado in Google Earth.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Descent from the Cross (van der Weyden)",
+        "url": "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)"
+       },
+       {
+        "label": "Smarthistory · Rogier van der Weyden, The Descent from the Cross",
+        "url": "https://smarthistory.org/rogier-van-der-weyden-deposition"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "쾌락의 정원",
+       "en": "The Garden of Earthly Delights"
+      },
+      "artist": {
+       "ko": "히에로니무스 보스",
+       "en": "Hieronymus Bosch"
+      },
+      "year": "c. 1490–1510",
+      "medium": {
+       "ko": "참나무 패널에 유채, 세 폭 제단화, 205.5×384.9cm",
+       "en": "Oil on oak panels, triptych, 205.5 × 384.9 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1490–1510년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1490–1510"
+      },
+      "why": {
+       "ko": "왼쪽의 에덴, 가운데의 벌거벗은 사람들로 가득한 정원, 오른쪽의 지옥이 한 화면으로 이어진다. 날개를 닫으면 창조 셋째 날의 세상이 회색조로 나타난다. 가운데 정원이 쾌락에 대한 경고인지, 잃어버린 낙원인지를 두고 지금도 해석이 갈린다.",
+       "en": "Eden on the left, a garden crowded with naked figures in the centre and Hell on the right run together as one panorama. Close the wings and the world on the third day of Creation appears in grisaille. Whether the central garden is a warning against pleasure or a vision of paradise lost is still debated."
+      },
+      "pd": true,
+      "commons": "The Garden of Earthly Delights by Bosch High Resolution.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Garden of Earthly Delights",
+        "url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+       },
+       {
+        "label": "Museo del Prado · The Garden of Earthly Delights Triptych",
+        "url": "https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "죽음의 승리",
+       "en": "The Triumph of Death"
+      },
+      "artist": {
+       "ko": "피터르 브뤼헐 (아버지)",
+       "en": "Pieter Bruegel the Elder"
+      },
+      "year": "c. 1562",
+      "medium": {
+       "ko": "패널에 유채, 117×162cm",
+       "en": "Oil on panel, 117 × 162 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1562년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1562"
+      },
+      "why": {
+       "ko": "해골 군대가 불타는 잿빛 대지를 휩쓸며 산 사람들을 몰아간다. 농부와 병사, 귀족은 물론 왕과 추기경까지, 죽음은 신분을 가리지 않는다. 죽음 앞의 평등을 한 화면에 펼친 이 그림은 1827년부터 프라도에 있다.",
+       "en": "An army of skeletons sweeps across a scorched grey land, driving the living before it. Peasants, soldiers and nobles, even a king and a cardinal: death makes no distinction of rank. This panorama of equality before death has been in the Prado since 1827."
+      },
+      "pd": true,
+      "commons": "The Triumph of Death by Pieter Bruegel the Elder.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Triumph of Death",
+        "url": "https://en.wikipedia.org/wiki/The_Triumph_of_Death"
+       },
+       {
+        "label": "Museo del Prado · The Triumph of Death (easy-to-read)",
+        "url": "https://www.museodelprado.es/en/easy-to-read/the-triumph-of-death-pieter-bruegel-the-elder/eced99bf-8027-d4ce-47b5-90cd539f5cdb"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "꽃과 금도금 잔, 말린 과일이 있는 정물",
+       "en": "Still Life with Flowers, a Gilt Goblet, Dried Fruit, Sweetmeats, Breadsticks, Wine and a Pewter Pitcher"
+      },
+      "artist": {
+       "ko": "클라라 페이터르스",
+       "en": "Clara Peeters"
+      },
+      "year": "1611",
+      "medium": {
+       "ko": "유채",
+       "en": "Oil"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1611",
+       "en": "Museo del Prado, Madrid · 1611"
+      },
+      "why": {
+       "ko": "안트베르펜 출신의 클라라 페이터르스는 17세기 초 정물화라는 장르가 막 생겨날 때 활동한 몇 안 되는 여성 직업 화가다. 세 점에 1611년이라는 날짜가 적힌 정물 네 점이 스페인 왕실 소장품을 거쳐 프라도에 있다. 2016년 프라도는 개관 이래 처음으로 여성 화가 한 사람의 전시를 열었고, 그 주인공이 페이터르스였다.",
+       "en": "Clara Peeters of Antwerp was one of the few women working as professional painters in the early seventeenth century, just as still life was emerging as a genre. Four of her still lifes, three of them dated 1611, came to the Prado from the Spanish royal collection. In 2016 the Prado held its first ever exhibition devoted to a single woman painter, and it was hers."
+      },
+      "pd": true,
+      "commons": "Clara Peeters - Stilleven met bloemen, vergulde beker, amandelen, gedroogd fruit, snoepjes, koekjes, wijn en een tinnen kan - Prado P1620.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Clara Peeters",
+        "url": "https://en.wikipedia.org/wiki/Clara_Peeters"
+       },
+       {
+        "label": "NPR · In a first, Spain's Prado Museum puts the spotlight on a woman artist (2016)",
+        "url": "https://www.npr.org/sections/parallels/2016/11/30/503129505/in-a-first-spains-prado-museum-puts-the-spotlight-on-a-woman-artist"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "고야, 근대의 문",
+     "en": "Goya, the Door to the Modern"
+    },
+    "dek": {
+     "ko": "전쟁의 밤과 집 안의 어둠. 궁정 화가가 마지막에 그린 것.",
+     "en": "A night of war and darkness at home: what a court painter painted at the end."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "1808년 5월 3일",
+       "en": "The Third of May 1808"
+      },
+      "artist": {
+       "ko": "프란시스코 고야",
+       "en": "Francisco Goya"
+      },
+      "year": "1814",
+      "medium": {
+       "ko": "캔버스에 유채, 268×347cm",
+       "en": "Oil on canvas, 268 × 347 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1814",
+       "en": "Museo del Prado, Madrid · 1814"
+      },
+      "why": {
+       "ko": "나폴레옹 군대가 마드리드 시민을 처형하는 밤, 두 팔을 벌린 흰 셔츠의 남자에게 빛이 쏟아진다. 프랑스군이 물러난 1814년, 고야가 스스로 제안해 임시 정부의 주문을 받았다. 얼굴 없는 총구와 이름 없는 희생자를 마주 세운 이 그림은 전쟁의 공포를 그린 근대 회화의 원형이 됐다.",
+       "en": "On the night Napoleon's troops shoot the citizens of Madrid, light pours onto a man in a white shirt with his arms flung wide. Goya proposed the subject himself and was commissioned by the provisional government in 1814, after the French had gone. Setting faceless rifles against nameless victims, it became the archetypal modern image of the horror of war."
+      },
+      "pd": true,
+      "commons": "El tres de mayo de 1808 en Madrid.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Third of May 1808",
+        "url": "https://en.wikipedia.org/wiki/The_Third_of_May_1808"
+       },
+       {
+        "label": "Fundación Goya en Aragón · El 3 de mayo de 1808",
+        "url": "https://fundaciongoyaenaragon.es/eng/obra/el-tres-de-mayo-de-1808/181"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "자식을 삼키는 사투르누스",
+       "en": "Saturn Devouring His Son"
+      },
+      "artist": {
+       "ko": "프란시스코 고야",
+       "en": "Francisco Goya"
+      },
+      "year": "c. 1820–23",
+      "medium": {
+       "ko": "벽화를 캔버스로 옮김, 143.5×81.4cm",
+       "en": "Mural transferred to canvas, 143.5 × 81.4 cm"
+      },
+      "headline": {
+       "ko": "프라도 미술관, 마드리드 · 1820–1823년 무렵",
+       "en": "Museo del Prado, Madrid · c. 1820–23"
+      },
+      "why": {
+       "ko": "고야가 마드리드 교외의 집 '귀머거리의 집' 벽에 그린 '검은 그림' 14점 가운데 하나로, 식당 벽에 있었다. 주문도 제목도 없이 자기만을 위해 그린 그림이라, 지금의 제목은 그가 죽은 뒤 다른 사람들이 붙였다. 고야 사후 벽에서 떼어 캔버스로 옮겨졌다.",
+       "en": "One of the fourteen Black Paintings Goya made on the walls of his house outside Madrid, the Quinta del Sordo, or Deaf Man's Villa; it hung in the dining room. Painted for himself alone, without commission or title, it was named by others after his death, when it was taken off the wall and transferred to canvas."
+      },
+      "pd": true,
+      "commons": "Francisco de Goya, Saturno devorando a su hijo (1819-1823).jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Saturn Devouring His Son",
+        "url": "https://en.wikipedia.org/wiki/Saturn_Devouring_His_Son"
+       },
+       {
+        "label": "Fundación Goya en Aragón · Saturno devorando a un hijo",
+        "url": "https://fundaciongoyaenaragon.es/eng/obra/saturno-devorando-a-un-hijo/660?print=1"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품은 작가 사후 70년이 지난 퍼블릭 도메인입니다. 이미지는 위키미디어 커먼즈 파일 이름을 커먼즈 검색으로 확인한 것만 썼습니다. 프라도 공식 작품 페이지는 이번 작업 환경에서 자동 열람이 막혀, 연도·크기·내력은 위키백과·스마트히스토리·고야 재단 등 다른 자료와 검색 결과로 대조했습니다. 루벤스 〈삼미신〉의 제작 연대는 위키백과 1630–35년, 커먼즈 1636–38년으로 엇갈려 전자를 따랐습니다. 프라 안젤리코 〈수태고지〉의 크기는 자료마다 달라 적지 않았고, 클라라 페이터르스 정물은 프라도 소장 네 점 가운데 P1620(커먼즈 파일 기준)입니다. 엘 그레코 〈가슴에 손을 얹은 기사〉의 모델은 확정되지 않았습니다. 2026년 12월 16일 기준.",
+   "en": "All works are by artists who died more than seventy years ago. Images use only Commons files whose names were confirmed through a Commons search. The Prado's own collection pages could not be opened automatically from our working environment this time, so dates, sizes and provenance were checked against Wikipedia, Smarthistory, the Fundación Goya en Aragón and other sources and search results. For Rubens's Three Graces, Wikipedia gives 1630–35 and Commons 1636–38; we follow the former. Sources disagree on the size of Fra Angelico's Annunciation, so it is omitted. The Clara Peeters still life is P1620 of the Prado's four (per the Commons file). The sitter of El Greco's Nobleman remains unconfirmed. As of 16 December 2026."
+  }
+ },
+ {
   "id": "auctions-2026-december-london-seoul",
   "asof": "2026.12.14",
   "kicker": {

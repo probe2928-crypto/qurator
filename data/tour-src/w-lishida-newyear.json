@@ -1,0 +1,82 @@
+{
+ "id": "w-lishida-newyear",
+ "segs": [
+  {
+   "ko": "물가 마을의 큰 집으로 손님들이 하나둘 모여듭니다. 명나라 화가 이사달이 1609년에 그린 석호 마을의 설날입니다.",
+   "en": "Guests are making their way, one by one, to a large house by the water. This is New Year's Day in a Village at Stone Lake, painted in 1609 by the Ming dynasty artist Li Shida.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "화첩에 들어 있던 그림으로, 종이에 먹과 옅은 색을 썼습니다. 가로 53센티미터 남짓한 작은 화면이며, 미국 클리블랜드 미술관이 1980년에 소장했습니다.",
+   "en": "It was painted as an album leaf, in ink and light colour on paper, and is a small picture, only about fifty-three centimetres wide. The Cleveland Museum of Art acquired it in 1980. Its scale invites you to lean in close, as if you were turning the pages of the album yourself.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이사달은 중국 강남의 큰 도시 쑤저우 사람입니다. 1574년 과거의 최고 단계인 진사 시험에 급제했고, 인물과 산수, 그리고 시골과 명절의 풍속을 즐겨 그렸습니다.",
+   "en": "Li Shida was a native of Suzhou, the great city of the Jiangnan region. He passed the highest level of the imperial examinations, the jinshi degree, in 1574, and he liked to paint figures, landscapes and scenes of country and festival life.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그림 속 날은 설날 아침입니다. 친척과 벗들이 집안 어른께 새해 인사를 드리러 물길을 따라, 다리를 건너 이 집으로 향합니다.",
+   "en": "The day in the picture is New Year's morning. Relatives and friends are coming to this house, along the waterways and over the bridges, to offer their good wishes to the elders of the family.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "이제 마당을 보십시오. 두 아이가 폭죽에 불을 붙이고 있습니다. 대문 앞에서는 하인들이 징을 쳐서, 손님이 도착했음을 집 안에 알립니다.",
+   "en": "Now look into the courtyard. Two boys are lighting firecrackers. At the main gate, servants beat a gong to announce to the household that guests have arrived.",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.45
+  },
+  {
+   "ko": "집 안으로 눈을 옮겨 보십시오. 주인은 손님에게 데운 술을 대접하고, 새해를 맞아 대문에 붙일 글귀를 씁니다. 좋은 뜻의 문장을 두 줄로 짝지어 문 양쪽에 붙이는 풍습입니다.",
+   "en": "Move your eye inside the house. The hosts offer their guests warm wine and write New Year couplets to hang on the gates. It is the custom of pasting a matched pair of auspicious lines on either side of the door to welcome the year.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.5
+  },
+  {
+   "ko": "나무에 하얗게 핀 꽃도 찾아보십시오. 미술관은 이 흰 벚꽃이 봄이 왔음을 알린다고 설명합니다. 음력 설날은 한 해의 시작이자 봄의 시작이었습니다.",
+   "en": "Look, too, for the white blossom on the trees. The museum explains that these white cherry blossoms announce the spring. The lunar New Year was the beginning of the year and the beginning of spring.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.35
+  },
+  {
+   "ko": "물길과 다리가 얽힌 이런 마을은 중국 동남부 강남 지방의 전형적인 풍경입니다. 쑤저우에서 태어난 화가는 어쩌면 자기 고향을 떠올리며 이 장면을 그렸을지도 모릅니다.",
+   "en": "A village laced with canals and bridges like this one is typical of the Jiangnan region in south-east China. Born in Suzhou, the painter may well have had his own home town in mind when he painted the scene.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "그림 속 사람들은 무언가를 크게 기념하지 않습니다. 인사하고, 술을 나누고, 글을 쓰고, 아이들은 놉니다. 화가는 거창한 의식 대신 명절 아침의 소란과 온기를 담았습니다. 어른과 아이, 주인과 하인이 저마다 제 몫의 설을 맞고 있습니다.",
+   "en": "No one in the picture is celebrating anything grand. They greet one another, share wine, write, and the children play. Instead of solemn ritual, the painter captured the bustle and warmth of a holiday morning. Elders and children, hosts and servants, each are welcoming the year in their own way.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "우리의 설날도 다르지 않습니다. 어른께 세배를 드리고, 함께 음식을 나누고, 새해의 바람을 말로 건넵니다. 사백 년 전 강남의 설날과 오늘 우리의 설날은 같은 마음을 품고 있습니다.",
+   "en": "Korea's New Year is much the same: bowing to the elders, sharing food, and putting the year's hopes into words. Four centuries and a sea apart, a New Year in Jiangnan and a New Year in Korea hold the same feeling.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 폭죽 소리와 징 소리 사이로 사람들이 서로를 향해 걸어갑니다. 올해 첫 인사를 누구에게 건넬지, 오늘 한번 떠올려 보시기 바랍니다.",
+   "en": "Step back and look once more. Between the firecrackers and the gong, people are walking towards one another. Today, think about who you will greet first this year.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
