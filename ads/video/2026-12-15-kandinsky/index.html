@@ -1,0 +1,241 @@
+<!doctype html>
+<!-- QURATOR 특집 「칸딘스키 160년, 추상으로 가는 13점」 9:16 · 연출아 2026-12-15 · 스토리보드 v7(CD 8.2) + 렌더 심사 r1 수정(v8) -->
+<html lang="ko" data-resolution="1080x1920">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"SerifKR";src:url("assets/fonts/serif-kr-semibold-subset.otf") format("opentype");font-weight:600}
+@font-face{font-family:"SerifKRB";src:url("assets/fonts/serif-kr-bold-subset.otf") format("opentype");font-weight:700}
+@font-face{font-family:"PlexKR";src:url("assets/fonts/plex-sans-kr-500-subset.woff2") format("woff2");font-weight:500}
+@font-face{font-family:"PlexMono";src:url("assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--paper:#F3EFE6;--ink:#16140F;--seal:#A8361F;--cap:#F3EDE2}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:"SerifKR",serif;color:var(--ink)}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.mono{font-family:"PlexMono",monospace;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.sans{font-family:"PlexKR",sans-serif;font-weight:500}
+.ko{word-break:keep-all}
+.mask{display:block;overflow:hidden;padding:.06em .02em .16em}
+.mask > span{display:inline-block}
+
+#artWrap{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#art{position:absolute;left:0;top:0;width:3840px;height:2551px;transform-origin:0 0}
+#art img{position:absolute;left:0;top:0;width:100%;height:100%}
+#wallShadow{position:absolute;left:30px;top:1120px;width:1020px;height:60px;border-radius:50%;background:radial-gradient(rgba(22,20,15,.26),rgba(22,20,15,0) 70%)}
+
+/* phone (screen 760x1351 at 160,130 holds a 1080x1920 capture at k=0.703704) */
+#phoneFr{position:absolute;left:146px;top:116px;width:788px;height:1379px;border-radius:80px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1.5px #3a352e,inset 0 0 0 1.5px rgba(255,230,190,.2),0 50px 90px rgba(22,20,15,.32)}
+#scr,#scrTop{position:absolute;left:160px;top:130px;width:760px;height:1351px;border-radius:66px;overflow:hidden}
+#scr{background:#0d0c0a}
+.ui{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:scale(.703704)}
+.imn{position:absolute;font-family:"PlexKR",sans-serif;font-weight:500;font-size:33px;letter-spacing:.08em;color:rgba(243,237,226,.45)}
+.imt{position:absolute;text-align:center;font-family:"PlexKR",sans-serif;font-weight:500;color:var(--cap);text-shadow:0 3px 24px #000;word-break:keep-all}
+.barT{position:absolute;font-family:"PlexKR",sans-serif;font-weight:500;color:rgba(243,237,226,.5);line-height:1.62;white-space:nowrap}
+.prog{position:absolute;height:6px;background:#C4553B;border-radius:3px}
+
+/* hook */
+#tag{position:absolute;left:0;top:190px;width:1080px;text-align:center;color:var(--ink)}
+#tag img{display:block;margin:0 auto;width:217px;height:72px}
+#tag b{display:block;margin-top:18px;font-weight:600;font-size:44px;letter-spacing:-.015em}
+#tag i{display:block;font-style:normal;margin-top:10px;font-size:21px;color:rgba(22,20,15,.55)}
+#plate{position:absolute;left:64px;top:1230px;width:866px;height:240px;background:#FFFDF8;box-shadow:0 0 0 1px rgba(22,20,15,.1),0 14px 40px rgba(22,20,15,.12)}
+#plate b{position:absolute;left:40px;top:40px;font-family:"SerifKRB",serif;font-weight:700;font-size:60px;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;color:var(--ink)}
+#plate i{position:absolute;left:40px;top:122px;font-style:normal;font-size:36px;line-height:1.3;color:rgba(22,20,15,.66);white-space:nowrap}
+#plate i em{font-style:normal;color:var(--ink)}
+.ring{position:absolute;width:420px;height:420px;margin:-210px 0 0 -210px;opacity:0;overflow:visible}
+.ring circle{fill:none;vector-effect:non-scaling-stroke}
+
+/* zones: docent caption over the tour */
+#zgrad{position:absolute;left:0;top:1020px;width:1080px;height:900px;background:linear-gradient(rgba(13,12,10,0),rgba(13,12,10,.5) 22%,rgba(13,12,10,.5) 48%,rgba(13,12,10,.16) 70%,rgba(13,12,10,.16))}
+#zk{position:absolute;left:104px;top:1136px;font-size:31px;color:rgba(243,237,226,.78);white-space:nowrap}
+#zk .mono{font-size:26px;letter-spacing:.16em;margin-right:10px;color:var(--cap)}
+.zt{position:absolute;left:104px;top:1190px;width:860px;font-family:"PlexKR",sans-serif;font-weight:500;font-size:58px;line-height:1.3;letter-spacing:-.01em;color:var(--cap);text-shadow:0 3px 24px rgba(0,0,0,.7);white-space:nowrap}
+#ztrack{position:absolute;left:104px;top:1378px;width:826px;height:4px;border-radius:2px;background:rgba(243,237,226,.2)}
+#zfill{position:absolute;left:104px;top:1378px;width:826px;height:4px;border-radius:2px;background:#C4553B;transform-origin:0 50%}
+#plate2{position:absolute;left:64px;top:1230px;width:866px;height:200px;background:#FFFDF8;box-shadow:0 0 0 1px rgba(22,20,15,.1),0 14px 40px rgba(22,20,15,.12);opacity:0}
+#plate2 b{position:absolute;left:40px;top:40px;font-family:"SerifKRB",serif;font-weight:700;font-size:56px;letter-spacing:-.02em;white-space:nowrap}
+#plate2 i{position:absolute;left:40px;top:128px;font-style:normal;font-size:30px;color:rgba(22,20,15,.6);white-space:nowrap}
+#plate2 i em{font-style:normal;color:var(--ink)}
+#capLab{position:absolute;left:0;top:350px;width:1080px;text-align:center;font-size:22px;color:rgba(22,20,15,.62)}
+
+/* end */
+#lock{position:absolute;left:280px;top:290px;width:520px;height:172.6px}
+#endH{position:absolute;left:0;top:520px;width:1080px;text-align:center;font-weight:600;font-size:86px;line-height:1.2;letter-spacing:-.025em}
+#cta{position:absolute;left:0;top:782px;width:1080px;display:flex;justify-content:center}
+#cta span{display:inline-block;padding:26px 56px 28px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-size:40px;letter-spacing:-.01em}
+#endPhone{position:absolute;left:337px;top:950px;width:406px;height:546px}
+#endPhone .fr{position:absolute;left:0;top:0;width:406px;height:546px;border-radius:50px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1px #3a352e,0 30px 60px rgba(22,20,15,.25)}
+#endPhone .sc{position:absolute;left:13px;top:13px;width:380px;height:520px;border-radius:38px;overflow:hidden;background:#0d0c0a}
+#endPhone .sc img#endImg{position:absolute;left:0;top:0;width:380px;height:563px}
+#endArtBox{position:absolute;left:0.35px;top:110.5px;width:379.3px;height:252px;overflow:hidden}
+#endArt{position:absolute;left:0;top:0;width:379.3px;height:252px}
+#endBtn{position:absolute;left:323.7px;top:348.3px;width:42.2px;height:42.2px}
+#endShadow{position:absolute;left:300px;top:1486px;width:480px;height:22px;border-radius:50%;background:radial-gradient(rgba(22,20,15,.2),rgba(22,20,15,0) 70%)}
+#grain{pointer-events:none;opacity:.04;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.0" data-width="1080" data-height="1920">
+
+  <div id="sWall" style="z-index:1" class="clip full" data-start="0" data-duration="7.0" data-track-index="0" data-motion-blur="off">
+    <div id="wallShadow"></div>
+  </div>
+
+  <!-- the phone: real immerse-mode capture (old caption band, truncated title and counter removed — src/prep.py) -->
+  <div id="sPhone" style="z-index:2" class="clip full" data-start="6.8" data-duration="4.75" data-track-index="1" data-motion-blur="off">
+    <div id="pw" class="full">
+      <div id="phoneFr"></div>
+      <div id="scr"><div class="ui"><img src="assets/img/imm-clean.jpg" alt="" style="position:absolute;left:0;top:0;width:1080px;height:1920px"></div></div>
+    </div>
+  </div>
+
+  <!-- Kandinsky, Composition VII (1913), public domain (QURATOR ad-assets w-kandinsky7). Camera = renderAt(t) -->
+  <div id="sArt" style="z-index:3" class="clip full" data-start="0" data-duration="11.55" data-track-index="2" data-motion-blur="off">
+    <div id="artWrap"><div id="art"><img src="assets/img/k7.jpg" alt=""></div></div>
+  </div>
+
+  <!-- phone overlay above the painting: player bar + caption (app CSS values at 3x) -->
+  <div id="sPhoneTop" style="z-index:4" class="clip full" data-start="6.8" data-duration="4.75" data-track-index="3" data-motion-blur="off">
+    <div id="pwTop" class="full">
+      <div id="scrTop"><div class="ui">
+        <img src="assets/img/bar-full.png" alt="" style="position:absolute;left:0;top:1620px;width:1080px;height:300px">
+        <div class="barT" style="left:228px;top:1662px;font-size:38px;color:#F3EDE2">해설 듣기</div>
+        <div class="barT" style="left:228px;top:1773px;font-size:31px">25 / 30<br>AI 도슨트 음성</div>
+        <div style="position:absolute;left:228px;top:1745px;width:228px;height:6px;border-radius:3px;background:rgba(243,237,226,.16)"></div>
+        <div id="progP" class="prog" style="left:228px;top:1745px;width:150px"></div>
+        <div class="imn" style="left:72px;top:1372px">25 / 30</div>
+        <p class="imt" id="pc1" style="left:36px;top:1462px;width:1008px;font-size:51px;line-height:1.5">칸딘스키는 색이 음악처럼</p>
+        <p class="imt" id="pc2" style="left:36px;top:1462px;width:1008px;font-size:51px;line-height:1.5">마음을 직접 울린다고 믿었습니다.</p>
+      </div></div>
+    </div>
+  </div>
+
+  <div id="hook" style="z-index:6" class="clip full" data-start="0" data-duration="1.8" data-track-index="5">
+    <div id="tag"><img src="assets/img/logo-lockup.svg" alt=""><b class="ko">칸딘스키 탄생 160년</b><i class="mono">1866.12.16 — 2026.12.16</i></div>
+    <svg class="ring" id="ringA" viewBox="0 0 420 420"><circle cx="210" cy="210" r="200" stroke="rgba(0,0,0,.3)" stroke-width="7"/><circle cx="210" cy="210" r="200" stroke="rgba(243,239,230,.9)" stroke-width="5"/></svg>
+    <svg class="ring" id="ringB" viewBox="0 0 420 420"><circle cx="210" cy="210" r="200" stroke="rgba(0,0,0,.3)" stroke-width="7"/><circle cx="210" cy="210" r="200" stroke="rgba(243,239,230,.9)" stroke-width="5"/></svg>
+    <div id="plate"><b class="ko">이 그림, 소리가 들리나요?</b><i class="sans"><em>QURATOR AI 도슨트</em>가<br>이 그림을 읽어 줍니다</i></div>
+  </div>
+
+  <div id="zones" style="z-index:6" class="clip full" data-start="1.6" data-duration="4.75" data-track-index="6">
+    <div id="zgrad"></div>
+    <div id="zk" class="sans"><span class="mono">QURATOR</span>AI 도슨트</div>
+    <p class="zt" id="t1">눈동자 같은 고리가<br>사방으로 튀어 나갑니다.</p>
+    <p class="zt" id="t2">곧고 휘어진 선이 엇갈리며<br>박자를 만들어 냅니다.</p>
+    <p class="zt" id="t3">숨을 고르는 쉼표처럼 느껴집니다.</p>
+    <div id="ztrack"></div><div id="zfill"></div>
+  </div>
+
+  <div id="caps" style="z-index:6" class="clip full" data-start="6.2" data-duration="1.2" data-track-index="7">
+    <div id="capLab" class="mono">Kandinsky · Composition VII · 1913</div>
+    <div id="plate2"><b class="ko">칸딘스키는 색이 음악처럼</b><i class="sans"><em>QURATOR AI 도슨트</em> · 25 / 30</i></div>
+  </div>
+
+  <div id="end" style="z-index:9" class="clip full" data-start="11.2" data-duration="3.8" data-track-index="9">
+    <img id="lock" src="assets/img/logo-lockup.svg" alt="">
+    <div id="endH" class="ko"><span class="mask"><span>칸딘스키 160년,</span></span><span class="mask"><span>추상으로 가는 13점</span></span></div>
+    <div id="cta"><span class="ko">특집 무료로 읽기 <b id="arr" style="display:inline-block;font-weight:600">→</b></span></div>
+    <div id="endShadow"></div>
+    <div id="endPhone"><div class="fr"></div><div class="sc"><img id="endImg" src="assets/img/view-crop.jpg" alt=""><div id="endArtBox"><img id="endArt" src="assets/img/k7.jpg" alt=""></div><img id="endBtn" src="assets/img/view-btn.png" alt=""></div></div>
+  </div>
+
+  <div id="grain" style="z-index:10" class="clip full" data-start="0" data-duration="15.0" data-track-index="10"></div>
+  <audio id="mix" src="assets/audio/kandinsky-mix.wav" data-start="0" data-duration="15.0" data-track-index="11" data-volume="1"></audio>
+</div>
+
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const io=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+const sio=u=>-(Math.cos(Math.PI*u)-1)/2;
+const p4=u=>1-Math.pow(1-u,4);
+
+/* camera key: scale s + image point (cx,cy) under screen centre (540,960). Image 3840x2551. */
+const FULL={s:0.28125, cx:1920, cy:1884.9};                      // whole painting hung at y 430–1147
+const eyeAt=(s,y)=>({s, cx:1580, cy:1330+(960-y)/s});            // the 'eye' (1580,1330) at screen (540,y)
+const PH={s:0.180859, cx:(540-192.4)/0.180859, cy:(960-437.5)/0.180859};   // phone painting box (192.4,437.5) w 694.5
+const K=[
+ {t:0.00, ...FULL, e:null},
+ {t:0.45, ...FULL, e:p4},
+ {t:0.65, ...eyeAt(0.95,760), e:null},
+ {t:0.90, ...eyeAt(0.95,760), e:p4},
+ {t:1.10, ...eyeAt(1.35,760), e:sio},
+ {t:1.60, ...eyeAt(1.40,760), e:io},
+ {t:1.95, s:1.45, cx:1843, cy:459+(960-560)/1.45, e:sio},        // tour (.48,.18)
+ {t:3.50, s:1.47, cx:1858, cy:459+(960-560)/1.47, e:io},
+ {t:3.85, s:1.50, cx:1152, cy:1607+(960-700)/1.50, e:sio},       // tour (.30,.63)
+ {t:5.30, s:1.52, cx:1176, cy:1607+(960-700)/1.52, e:null},
+ {t:5.30, s:1.30, cx:3072, cy:1403+(960-700)/1.30, e:sio},       // tour (.80,.55)
+ {t:6.20, s:1.31, cx:3070, cy:1403+(960-700)/1.31, e:io},
+ {t:6.60, ...FULL, e:null},
+ {t:6.85, ...FULL, e:io},
+ {t:7.55, ...PH, e:sio},
+ {t:8.90, s:0.253203, cx:1728+(540-539.65)/0.253203, cy:1148+(960-668.3)/0.253203, e:null},   // tour (.45,.45) ×1.4
+ {t:9.05, s:0.253203, cx:1728+(540-539.65)/0.253203, cy:1148+(960-668.3)/0.253203, e:sio},
+ {t:10.7, s:0.325546, cx:2112+(540-539.65)/0.325546, cy:1020+(960-668.3)/0.325546, e:null}];  // tour (.55,.40) ×1.8
+function cam(t){
+  for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1]; if(t>=a.t&&t<b.t){ if(!a.e) return a; const u=a.e(seg(t,a.t,b.t));
+    return {s:Math.exp(Math.log(a.s)+(Math.log(b.s)-Math.log(a.s))*u), cx:a.cx+(b.cx-a.cx)*u, cy:a.cy+(b.cy-a.cy)*u};}}
+  return t<K[0].t?K[0]:K[K.length-1];
+}
+const art=document.getElementById("art"), wrap=document.getElementById("artWrap");
+function renderAt(t){
+  const c=cam(t); const tx=540-c.s*c.cx, ty=960-c.s*c.cy;
+  art.style.transform="translate("+tx.toFixed(2)+"px,"+ty.toFixed(2)+"px) scale("+c.s.toFixed(5)+")";
+  wrap.style.clipPath=t>=7.55?"inset(130px 160px 439px 160px round 66px)":"none";
+}
+
+gsap.set("#ringA,#ringB",{left:540,top:760});
+tl.to("#tag",{opacity:0,y:-10,duration:.15,ease:"power2.in"},0.45);
+tl.fromTo("#ringA",{opacity:1,scale:180/400},{opacity:0,scale:288/400,duration:.4,ease:"power2.out"},0.62);
+tl.fromTo("#ringB",{opacity:1,scale:257/400},{opacity:0,scale:411/400,duration:.4,ease:"power2.out"},1.07);
+tl.to("#plate",{opacity:0,y:24,duration:.22,ease:"power3.in"},1.55);
+tl.to("#wallShadow",{opacity:0,duration:.1},0.45);
+tl.to("#wallShadow",{opacity:1,duration:.2},6.45);
+
+tl.set("#t2,#t3",{opacity:0},0);
+tl.fromTo("#zgrad",{opacity:0},{opacity:1,duration:.3,ease:"power2.out"},1.62);
+tl.fromTo("#zk,#ztrack",{opacity:0},{opacity:1,duration:.25},1.8);
+tl.fromTo("#t1",{opacity:0,y:8},{opacity:1,y:0,duration:.25,ease:"power2.out"},1.92);
+tl.to("#t1",{opacity:0,duration:.15},3.5);
+tl.fromTo("#t2",{opacity:0,y:8},{opacity:1,y:0,duration:.25,ease:"power2.out"},3.8);
+tl.set("#t2",{opacity:0},5.3); tl.set("#t3",{opacity:1},5.3);
+tl.fromTo("#zfill",{scaleX:.02},{scaleX:1,duration:4.3,ease:"none"},1.85);
+tl.to("#zgrad,#zk,#ztrack,#zfill,#t3",{opacity:0,duration:.2,ease:"power2.in"},6.15);
+tl.fromTo("#capLab",{opacity:0},{opacity:1,duration:.2},6.4);
+tl.to("#capLab",{opacity:0,duration:.18},6.9);
+tl.fromTo("#plate2",{opacity:0,y:10},{opacity:1,y:0,duration:.22,ease:"power2.out"},6.55);
+tl.to("#plate2",{opacity:0,y:10,duration:.18,ease:"power2.in"},6.95);
+
+tl.fromTo("#pw",{opacity:0},{opacity:1,duration:.3,ease:"power2.out"},7.0);
+tl.fromTo("#pwTop",{opacity:0},{opacity:1,duration:.2,ease:"power2.out"},7.15);
+tl.set("#pc2",{opacity:0},0);
+tl.fromTo("#pc1",{opacity:0,y:4},{opacity:1,y:0,duration:.2},7.15);
+tl.to("#pc1",{opacity:0,duration:.15},8.55);
+tl.fromTo("#pc2",{opacity:0,y:4},{opacity:1,y:0,duration:.2},8.72);
+tl.fromTo("#progP",{width:150},{width:205,duration:4,ease:"none"},7.15);
+
+tl.to("#pw,#pwTop,#artWrap",{opacity:0,scale:.94,duration:.32,ease:"power2.in",transformOrigin:"540px 1100px"},11.15);
+tl.fromTo("#lock",{opacity:0,y:16},{opacity:1,y:0,duration:.5,ease:"expo.out"},11.35);
+tl.fromTo("#endH .mask > span",{yPercent:112},{yPercent:0,duration:.6,ease:"expo.out",stagger:.08},11.42);
+tl.fromTo("#endPhone,#endShadow",{opacity:0,y:120},{opacity:1,y:0,duration:.9,ease:"expo.out"},11.38);
+tl.fromTo("#cta span",{opacity:0,y:14},{opacity:1,y:0,duration:.45,ease:"expo.out"},11.65);
+tl.fromTo("#endArt",{scale:1},{scale:1.05,duration:3.4,ease:"sine.inOut",transformOrigin:"50% 50%"},11.6);
+for(const at of [12.9,14.1]){tl.to("#cta span",{scale:.95,duration:.12,ease:"power2.out"},at);tl.to("#cta span",{scale:1,duration:.3,ease:"power2.out"},at+.12);tl.to("#arr",{x:12,duration:.22,ease:"power2.out"},at+.05);tl.to("#arr",{x:0,duration:.3,ease:"power2.inOut"},at+.27);}
+
+window.addEventListener("hf-seek",e=>renderAt(e.detail.time));
+window.__hf=window.__hf||{}; window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.fonts=Promise.all([document.fonts.load('600 30px SerifKR','칸딘'),document.fonts.load('700 30px SerifKRB','그림'),document.fonts.load('500 20px PlexKR','도슨트'),document.fonts.load('500 20px PlexMono','A')]).then(()=>renderAt(0));
+renderAt(0);
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+tl.seek(0);
+})();
+</script>
+</body>
+</html>
