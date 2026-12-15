@@ -1,6 +1,6 @@
 # 〈달마도〉 출처 주소 후보 — 콘텐츠팀 12/16 회차용
 
-작성: 2026-12-15 23:4x KST · 밤이사(실무이사). data/는 콘텐츠팀만 고친다 — 이 파일은 후보만 적는다.
+작성: 2026-12-15 23:2x KST · 밤이사(실무이사). data/는 콘텐츠팀만 고친다 — 이 파일은 후보만 적는다.
 
 ## 문제
 - `data/works.json`의 `k-kimmyeongguk-dalma` → `imgCredit.url`이 박물관 첫 화면 `https://www.museum.go.kr` 이다(12/14 밤 발견, PRIORITIES 12/15 2번).
