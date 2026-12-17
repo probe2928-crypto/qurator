@@ -1,0 +1,89 @@
+{
+ "id": "w-gonzales-loge",
+ "segs": [
+  {
+   "ko": "붉은 벨벳에 둘러싸인 어두운 극장 박스석에 두 사람이 있습니다. 에바 곤잘레스가 1874년 무렵에 그린 이탈리아 극장의 박스석입니다.",
+   "en": "Two people sit in the half-light of a theatre box, framed in red velvet. This is A Box at the Théâtre des Italiens, painted by Eva Gonzalès around 1874.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로, 높이 약 1미터, 너비 1미터 30센티미터 크기입니다. 지금은 파리의 오르세 미술관에 있습니다.",
+   "en": "It is oil on canvas, about a metre high and one metre thirty wide, and today it belongs to the Musée d'Orsay in Paris.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "곤잘레스는 파리에서 작가이자 언론인의 딸로 태어나 화가 샤를 샤플랭에게 먼저 그림을 배웠습니다. 1869년 화가 알프레드 스테뱅의 소개로 에두아르 마네를 만났고, 마네가 받은 단 한 명의 제자가 되었습니다. 스승의 그림에 모델로 서기도 했습니다.",
+   "en": "Gonzalès grew up in Paris, the daughter of a writer and journalist, and first studied with the painter Charles Chaplin. In 1869 the painter Alfred Stevens introduced her to Édouard Manet, and she became the only pupil Manet ever took on. She also sat for him as a model.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그림 속 여인은 언니의 그림에 자주 모델로 나섰던 동생 잔입니다. 곁에 선 남자는 마네의 판화를 찍던 판화가 앙리 게라르로, 에바는 1879년 그와 결혼합니다.",
+   "en": "The woman in the box is her sister Jeanne, who posed for many of her paintings. The man beside her is Henri Guérard, an engraver who printed Manet's etchings, and the man Eva herself would marry in 1879.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "곤잘레스는 1874년 이 그림을 살롱전에 냈습니다. 화가의 이름을 알릴 수 있는 국가 공식 전시회였지만, 심사위원들은 그림을 받아 주지 않았습니다. 여성의 그림치고 너무 힘차다는 말도 있었고, 스승 마네의 영향을 탓하는 비평도 있었습니다.",
+   "en": "In 1874 she sent the painting to the Salon, the official exhibition where a painter's name could be made, and the jury turned it down. It was reportedly thought too vigorous, too masculine, for a woman's hand, and critics blamed the influence of her teacher, Manet.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그녀는 포기하지 않았습니다. 그림을 다시 손보아 거듭 출품했고, 다섯 해가 지난 1879년 살롱전에서 마침내 전시되었습니다.",
+   "en": "She did not give up. She went back to the canvas to rework it and submitted it again, and five years later, at the Salon of 1879, it was finally accepted and put on show.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이제 여인을 가까이 보십시오. 어두운 박스석 안에서 창백한 얼굴과 옷이 환하게 떠오릅니다. 한 손에는 오페라 안경을 들고, 팔은 박스석 난간에 얹었습니다.",
+   "en": "Now look closely at the woman. Her pale face and dress glow against the darkness of the box. In one hand she holds a pair of opera glasses, and her arm rests on the edge of the box.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.45
+  },
+  {
+   "ko": "이번에는 남자를 보십시오. 그는 몸을 살짝 뒤로 젖힌 채 서 있고, 두 사람의 눈길은 서로 다른 곳을 향합니다. 나란히 있으면서도 마주 보지 않는 거리가 묘한 긴장을 남깁니다.",
+   "en": "Then look at the man. He stands leaning slightly back, and the two of them gaze in different directions. Side by side yet never meeting each other's eyes, they leave a curious distance at the heart of the picture.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.4
+  },
+  {
+   "ko": "마지막으로 아래쪽 구석의 꽃다발과, 왼쪽 가장자리를 따라 드리운 붉은 커튼을 보십시오. 극장의 화려한 장식이 어둠 속 인물들을 감싸고 있습니다.",
+   "en": "Finally, look at the bouquet of flowers in the lower corner, and at the red curtain running down the left edge. The trappings of the theatre wrap around the figures in the gloom.",
+   "x": 0.25,
+   "y": 0.6,
+   "z": 1.3
+  },
+  {
+   "ko": "곤잘레스의 삶은 짧았습니다. 1883년 4월 아들을 낳았고, 며칠 뒤 스승 마네가 세상을 떠났습니다. 그리고 5월 6일, 출산한 지 약 2주 만에 그녀도 색전증으로 숨을 거두었습니다.",
+   "en": "Her life was short. In April 1883 she gave birth to a son, and within days Manet died. Then, on the sixth of May, about two weeks after the birth, she died too, of an embolism.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그 아들 장레몽 게라르가 1927년 이 그림을 국가에 기증했습니다. 그리고 2026년 가을부터 이듬해 1월까지, 파리 프티 팔레가 연 대규모 회고전에서 이 그림은 그녀의 작품 백여 점과 함께 관객을 맞았습니다.",
+   "en": "That son, Jean-Raymond Guérard, gave the painting to the French state in 1927. And from autumn 2026 to January 2027, the Petit Palais in Paris held a major retrospective of her work, almost a hundred pieces, with this painting among them.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 한 번 거절당했지만 끝내 걸린 그림입니다. 오늘 애써 한 일이 바로 인정받지 못하더라도, 한 번 더 손보아 내밀어 보시기 바랍니다.",
+   "en": "Step back and look once more. This is a painting that was turned down and then, in the end, hung on the wall. Today, if something you have worked on is not welcomed at first, give it another touch and offer it again.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "k-yijeong-bamboo",
+ "segs": [
+  {
+   "ko": "비단 위에 먹으로 그린 대나무 몇 줄기가 바람 속에 흔들립니다. 조선 중기의 왕족 화가 탄은 이정이 17세기 초에 그린 대나무 그림으로, 지금은 뉴욕 메트로폴리탄 미술관에 있습니다.",
+   "en": "A few stems of bamboo, painted in ink on silk, sway in a passing breeze. This is Bamboo in the Wind, painted in the early seventeenth century by Yi Jeong, a member of the Joseon royal family known by the art name Taneun. Today it hangs in the Metropolitan Museum of Art in New York.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "세로로 걸어 보는 족자로, 그림 부분은 높이 115.6센티미터, 너비 53.3센티미터입니다. 버크 컬렉션에 있다가 2015년 메리 앤드 잭슨 버크 재단의 기증으로 미술관에 들어왔습니다.",
+   "en": "It is a hanging scroll, and the painted area alone is about 116 centimetres tall and 53 wide. It once belonged to the collector Mary Griggs Burke, and in 2015 the Mary and Jackson Burke Foundation gave it to the museum.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이정은 세종의 넷째 아들 임영대군의 증손자로, 세종에게는 고손자가 됩니다. 시와 글씨와 그림에 모두 뛰어났고, 특히 먹으로 그린 대나무로 이름이 높았습니다. 선조는 그가 족자를 그릴 때마다 크게 칭찬하며 상을 내렸다고 합니다.",
+   "en": "Yi Jeong was a great-great-grandson of King Sejong, the ruler whose reign saw the invention of the Korean alphabet. He was admired for poetry, calligraphy and painting alike, but above all for bamboo painted in ink. King Seonjo is said to have praised and rewarded him for every scroll he painted.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "임진왜란 때 그는 일본군의 칼에 오른팔을 크게 다쳤습니다. 두 해쯤 몸을 추스른 뒤 처음 내놓은 작품이 1594년의 삼청첩입니다. 검은 비단에 금빛 안료로 대나무와 매화, 난초를 그린 화첩으로, 간송미술관이 소장하고 있습니다.",
+   "en": "During the Japanese invasions of the 1590s, a Japanese sword badly wounded his right arm. After about two years of recovery, the first work he produced was the Samcheong Album of 1594, with bamboo, plum blossom and orchids painted in gold on black silk. That album now belongs to the Kansong Art Museum.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "동아시아의 선비들에게 대나무는 곧은 절개를 뜻했습니다. 바람에 휘어도 부러지지 않기 때문입니다. 시련 앞에서도 꺾이지 않는 마음이 대나무에 담겼습니다.",
+   "en": "For scholars across East Asia, bamboo stood for integrity and resilience, because it bends in the wind without breaking. Painting bamboo was a way of picturing a mind that does not snap under hardship.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.2
+  },
+  {
+   "ko": "이제 잎을 가까이 보십시오. 길고 끝이 뾰족한 잎들이 꺾이듯 휘어 있습니다. 글씨를 쓰듯 정확하게 그은 붓질 속에 힘을 주고 빼는 미세한 변화가 그대로 남아 있습니다.",
+   "en": "Now look closely at the leaves. Long and tapered to a sharp point, they bend as if snapped by the wind. Each one is a precise stroke, laid down the way a calligrapher writes, and the small shifts of pressure as the brush pressed and lifted are still there to see.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.5
+  },
+  {
+   "ko": "이번에는 줄기가 겹친 곳을 보십시오. 짙은 먹으로 그린 대나무 뒤로 옅은 먹의 대나무가 겹쳐 있습니다. 먹의 짙고 옅음만으로 앞뒤의 거리가 생겨, 뒤쪽 대나무가 그림자처럼 비쳐 보입니다.",
+   "en": "Then look where the stems overlap. Behind the bamboo in dark ink stands more bamboo in pale ink. With nothing but the contrast between dark and light, Yi Jeong creates a sense of depth, so the stalks at the back seem to show through like shadows.",
+   "x": 0.5,
+   "y": 0.55,
+   "z": 1.4
+  },
+  {
+   "ko": "화면 맨 위에는 그의 왕실 칭호가 전서체로 적혀 있습니다. 함께 적힌 시를 미술관은, 오래된 대나무가 들쭉날쭉 자랐고 가지들이 바람에 함께 들린다는 뜻으로 옮겼습니다. 쓸쓸하고 성긴 모습이 마음을 움직인다는 구절이 이어집니다.",
+   "en": "At the very top, his royal title is written in seal script. The museum translates the accompanying poem as a picture of aged bamboo grown unevenly, whose branches lift together in the breeze. It goes on to say that this desolate, sparse scene is what stirs the heart.",
+   "x": 0.5,
+   "y": 0.12,
+   "z": 1.45
+  },
+  {
+   "ko": "이정의 대나무 가운데 가장 널리 알려진 것은 간송미술관에 있는 풍죽도입니다. 오만 원권 지폐 뒷면에도 어몽룡의 월매도와 함께 이정의 풍죽도가 쓰였습니다. 메트로폴리탄의 이 족자는 바다 건너에 있는 그의 또 다른 바람 속 대나무입니다.",
+   "en": "His most famous bamboo is a different painting, also called Bamboo in the Wind, at the Kansong Art Museum. The back of the Korean fifty-thousand-won note uses Yi Jeong's wind-blown bamboo alongside Eo Mong-ryong's moonlit plum. The Met's scroll is another of his bamboos in the wind, far from home.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "전쟁이 끝난 뒤 그는 충청도 공주로 옮겨 가 만년을 보냈고, 1626년에 세상을 떠났습니다.",
+   "en": "After the war he moved to Gongju, in the Chungcheong region, where he spent his later years, and he died in 1626.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 바람에 몸을 맡기면서도 부러지지 않는 대나무입니다. 겨울 끝자락의 찬바람 속에서, 오늘 하루도 휘어질지언정 꺾이지 않으시기 바랍니다.",
+   "en": "Step back and look at the whole scroll once more. The bamboo gives way to the wind, yet it does not break. As winter's last cold winds blow, may you bend a little today, but never break.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

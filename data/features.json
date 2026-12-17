@@ -1,5 +1,557 @@
 [
  {
+  "id": "overseas-exhibitions-2027-january",
+  "asof": "2026.12.18",
+  "kicker": {
+   "ko": "전시 가이드",
+   "en": "Exhibition Guide"
+  },
+  "title": {
+   "ko": "새해에 떠나는 해외 전시 12",
+   "en": "12 Exhibitions Abroad for the New Year"
+  },
+  "dek": {
+   "ko": "1937년 이후 프랑스에 한 번도 걸리지 않았던 반 고흐의 자화상이 파리로 돌아왔고, 모마는 6층 전체를 브랑쿠시의 아틀리에로 바꿨습니다. 도쿄에서는 테이트의 터너 80여 점이 겨울을 납니다.",
+   "en": "A Van Gogh self-portrait unseen in France since 1937 is back in Paris, and MoMA has turned its entire sixth floor into Brancusi's studio. In Tokyo, more than 80 Turners from Tate see out the winter."
+  },
+  "intro": {
+   "ko": "해외 블록버스터 전시 두 번째 편입니다. 2026년 12월 18일 현재 열려 있거나 1월 중순까지 개막하고, 적어도 1월 하순까지 이어지는 전시만 골랐습니다. 미국과 유럽, 아시아의 주요 미술관에서 열리는 열두 개 전시를 지역별로 묶고, 전시마다 대표작 한 점을 함께 소개합니다. 10월 29일과 11월 23일 해외 전시 특집에서 다룬 전시는 뺐습니다.\n연말연시에는 휴관일과 운영 시간이 평소와 다른 곳이 많습니다. 도쿄 국립서양미술관은 12월 28일부터 1월 1일까지 문을 닫습니다. 오랑주리의 모네전(1월 25일)과 프티 팔레의 에바 곤잘레스전(1월 24일)은 1월 하순에 막을 내리니 서두르는 편이 좋습니다. 떠나기 전에 각 미술관의 공지를 꼭 확인해 주세요.",
+   "en": "This is the second part of our guide to the season's big exhibitions abroad. We picked only shows open on 18 December 2026 or opening by mid-January, and running at least into late January. Twelve exhibitions at major museums in the US, Europe and Asia are grouped by region, each with one key work. Shows covered in our features of 29 October and 23 November are left out.\nMany venues change their hours or close over the holidays; the National Museum of Western Art in Tokyo is closed from 28 December to 1 January. Monet at the Orangerie (to 25 January) and Eva Gonzalès at the Petit Palais (to 24 January) close in late January, so don't leave them too late. Check each venue's own notice before you go."
+  },
+  "cover": [],
+  "sections": [
+   {
+    "title": {
+     "ko": "미국",
+     "en": "United States"
+    },
+    "dek": {
+     "ko": "뉴욕에 전시가 몰렸습니다. 메트로폴리탄 미술관은 오리엔탈리즘과 고대 지중해 세계를, 모마는 브랑쿠시의 아틀리에를 펼쳤습니다.",
+     "en": "New York leads the way: the Met looks at Orientalism and the ancient Mediterranean, while MoMA rebuilds Brancusi's studio."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "바시바주크",
+       "en": "Bashi-Bazouk"
+      },
+      "artist": {
+       "ko": "장레옹 제롬",
+       "en": "Jean-Léon Gérôme"
+      },
+      "year": "1868–69",
+      "medium": {
+       "ko": "캔버스에 유채, 80.6×66cm",
+       "en": "Oil on canvas, 80.6 × 66 cm"
+      },
+      "headline": {
+       "ko": "오리엔탈리즘: 사실과 환상 사이 · 메트로폴리탄 미술관 · 2026.06.12–2027.02.28",
+       "en": "Orientalism: Between Fact and Fantasy · The Metropolitan Museum of Art · 12 Jun 2026 – 28 Feb 2027"
+      },
+      "why": {
+       "ko": "메트가 오리엔탈리즘만을 주제로 연 첫 전시로, 유럽회화부와 이슬람미술부가 처음으로 손을 잡았다. 1798년 나폴레옹의 이집트 원정에서 출발해, 서구 화가들이 실제로 본 동방과 상상한 동방을 회화와 사진, 공예 등 약 180점으로 나란히 놓는다. 제롬의 「바시바주크」 같은 그림 곁에 오스만 화가 오스만 함디 베이의 작품이 함께 걸려, 바라보던 쪽과 그려지던 쪽의 시선을 한자리에서 견줄 수 있다.",
+       "en": "The Met's first exhibition devoted to Orientalism is also the first major collaboration between its European Paintings and Islamic Art departments. Starting from Napoleon's 1798 invasion of Egypt, about 180 objects set the East that Western artists actually saw beside the one they imagined. Paintings such as Gérôme's Bashi-Bazouk hang near rarely seen works by the Ottoman painter Osman Hamdi Bey, so the gaze of the onlooker can be weighed against that of the painted."
+      },
+      "record": {
+       "ko": "메트 최초의 오리엔탈리즘 단독 전시",
+       "en": "The Met's first exhibition dedicated to Orientalism"
+      },
+      "pd": true,
+      "img": "https://images.metmuseum.org/CRDImages/ep/web-large/DP243839.jpg",
+      "sources": [
+       {
+        "label": "The Met (전시 페이지)",
+        "url": "https://www.metmuseum.org/en/exhibitions/orientalism-between-fact-and-fantasy"
+       },
+       {
+        "label": "The Met (보도자료)",
+        "url": "https://www.metmuseum.org/en/press-releases/fact-and-fantasy"
+       },
+       {
+        "label": "Artdaily (2026.6.16)",
+        "url": "https://artdaily.com/v2/News/197051/The-Met-explores-Orientalism-between-fact%2c-fantasy-and-cultural-exchange/"
+       },
+       {
+        "label": "The Met 소장품 (Bashi-Bazouk)",
+        "url": "https://www.metmuseum.org/en/art/collection/search/440723"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "넘버 1, 1950 (라벤더 미스트)",
+       "en": "Number 1, 1950 (Lavender Mist)"
+      },
+      "artist": {
+       "ko": "잭슨 폴록",
+       "en": "Jackson Pollock"
+      },
+      "year": "1950",
+      "medium": {
+       "ko": "회화",
+       "en": "Painting"
+      },
+      "headline": {
+       "ko": "크래스너와 폴록: 과거진행형 · 메트로폴리탄 미술관 · 2026.10.04–2027.01.31",
+       "en": "Krasner and Pollock: Past Continuous · The Metropolitan Museum of Art · 4 Oct 2026 – 31 Jan 2027"
+      },
+      "why": {
+       "ko": "리 크래스너와 잭슨 폴록의 작업을 1930년대부터 생애 끝까지 열두 장에 걸쳐 나란히 따라가는 전시다. 두 사람의 관계가 겹친 15년 남짓만 다룬 이전 전시들과 달리 전 생애를 함께 놓았고, 80곳이 넘는 소장처에서 120점 이상을 모았다. 폴록의 「넘버 1, 1950 (라벤더 미스트)」와 크래스너의 「눈은 첫 번째 원」이 한 전시장에서 서로를 비춘다.",
+       "en": "The show follows Lee Krasner and Jackson Pollock side by side in twelve chapters, from the 1930s to the end of their lives. Earlier exhibitions covered only the roughly fifteen years their lives overlapped; this one spans both careers in full, with more than 120 works from over 80 lenders. Pollock's Number 1, 1950 (Lavender Mist) and Krasner's The Eye is the First Circle answer each other in the same rooms."
+      },
+      "record": {
+       "ko": "메트에서 열리는 두 작가의 첫 전시이자, 뉴욕에서 20여 년 만의 대규모 소개",
+       "en": "The first exhibition at The Met for either artist, and their first major New York presentation in more than 20 years"
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "The Met (보도자료)",
+        "url": "https://www.metmuseum.org/en/press-releases/krasner-pollock-past-continuous"
+       },
+       {
+        "label": "The Met (전시 목록)",
+        "url": "https://metmuseum.org/de/exhibitions"
+       },
+       {
+        "label": "The Art Newspaper (2026.11.9)",
+        "url": "https://www.theartnewspaper.com/2026/11/09/big-review-krasner-and-pollock-past-continuous"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "공간 속의 새",
+       "en": "Bird in Space"
+      },
+      "artist": {
+       "ko": "콘스탄틴 브랑쿠시",
+       "en": "Constantin Brancusi"
+      },
+      "year": "1928",
+      "medium": {
+       "ko": "조각",
+       "en": "Sculpture"
+      },
+      "headline": {
+       "ko": "브랑쿠시: 예술가와 그의 아틀리에 · 뉴욕 현대미술관(MoMA) · 2026.10.25–2027.02.27",
+       "en": "Brancusi: The Artist and His Studio · The Museum of Modern Art, New York · 25 Oct 2026 – 27 Feb 2027"
+      },
+      "why": {
+       "ko": "브랑쿠시가 살고 작업하고 작품을 늘어놓던 파리 아틀리에를 모마 6층 전체에 되살렸다. 퐁피두 센터의 아틀리에 브랑쿠시가 리노베이션으로 문을 닫은 덕분에, 좀처럼 밖으로 나오지 않던 조각과 그가 직접 찍은 사진, 공구와 가구까지 210점이 뉴욕으로 건너왔다. 「공간 속의 새」(1928)를 비롯한 대표작을 작업 도구와 함께 보면, 작품과 공간을 한 덩어리로 생각했던 조각가의 방식이 드러난다.",
+       "en": "MoMA has recreated the Paris studio where Brancusi lived, worked and arranged his sculptures across its entire sixth floor. With the Centre Pompidou's Atelier Brancusi closed for renovation, 210 objects, including rarely lent sculptures, his own photographs, tools and furniture, have travelled to New York. Seeing Bird in Space (1928) and other key works next to his tools shows how he thought of sculpture and space as a single whole."
+      },
+      "record": {
+       "ko": "1995년 이후 첫 대규모 브랑쿠시 미술관 회고전(기획자 앤 엄랜드)",
+       "en": "The first major museum retrospective of Brancusi since 1995, according to curator Anne Umland"
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "MoMA (전시 목록)",
+        "url": "https://www.moma.org/calendar/exhibitions"
+       },
+       {
+        "label": "MoMA (전시 페이지)",
+        "url": "https://production-gcp.moma.org/calendar/exhibitions/5910"
+       },
+       {
+        "label": "Galerie (2026.10.21)",
+        "url": "https://galeriemagazine.com/rarely-loaned-brancusi-sculptures-head-to-moma-for-massive-show/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "헬리오스의 솥을 타고 바다를 건너는 헤라클레스 (술잔)",
+       "en": "Kylix with Herakles Crossing the Sea in Helios' Cauldron"
+      },
+      "artist": {
+       "ko": "작가 미상 (아테네 적색상 도기)",
+       "en": "Unknown (Attic red-figure)"
+      },
+      "year": "기원전 480년 · 480 BCE",
+      "medium": {
+       "ko": "테라코타 킬릭스(술잔), 바티칸 박물관 그레고리오 에트루리아 박물관 소장",
+       "en": "Terracotta kylix (drinking cup), Museo Gregoriano Etrusco, Vatican Museums"
+      },
+      "headline": {
+       "ko": "포도줏빛 바다를 건너: 고대 그리스 너머의 미술과 정체성 · 메트로폴리탄 미술관 · 2026.12.20–2027.04.11 (곧 개막)",
+       "en": "Across Wine-Dark Seas: Art and Identity beyond Ancient Greece · The Metropolitan Museum of Art · 20 Dec 2026 – 11 Apr 2027 (opening soon)"
+      },
+      "why": {
+       "ko": "기원전 8세기부터 5세기 초까지 그리스인이 서아시아와 이집트, 이탈리아, 흑해 연안의 이웃들과 어떻게 섞이고 부딪쳤는지를 여섯 개 장으로 짚는다. 11개국 29개 기관이 빌려준 유물을 포함해 180점 이상이 나온다. 헤라클레스가 태양신 헬리오스의 솥을 타고 바다를 건너는 장면을 그린 바티칸의 술잔은 전시 제목처럼 바다 건너의 세계를 상징하며, 우젠토에서 나온 청동 제우스상은 이번에 처음 미국에 온다.",
+       "en": "Six sections trace how Greeks mixed and clashed with neighbours in West Asia, Egypt, Italy and around the Black Sea from the eighth to the early fifth century BCE. More than 180 objects are on view, including loans from 29 lenders in 11 countries. A Vatican cup showing Herakles crossing the sea in the cauldron of the sun god Helios captures the show's theme, and a bronze Zeus from Ugento is shown in the United States for the first time."
+      },
+      "record": {
+       "ko": "우젠토 청동 제우스상 미국 첫 공개",
+       "en": "The bronze Zeus from Ugento is exhibited in the US for the first time"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "The Met (보도자료)",
+        "url": "https://www.metmuseum.org/en/press-releases/across-wine-dark-seas"
+       },
+       {
+        "label": "The Met (전시 목록)",
+        "url": "https://metmuseum.org/de/exhibitions"
+       },
+       {
+        "label": "Greek City Times (2026.12.13)",
+        "url": "https://greekcitytimes.com/2026/12/13/met-across-wine-dark-seas-greek-exhibition/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "유럽",
+     "en": "Europe"
+    },
+    "dek": {
+     "ko": "파리는 모네 서거 100주년과 한 수집가의 귀환으로 분주합니다. 빈에서는 피카소와 베이컨이 맞붙고, 런던 테이트는 예술 사진의 출발점과 블룸즈버리를 다시 봅니다.",
+     "en": "Paris marks the centenary of Monet's death and the return of a great collector. Vienna pits Picasso against Bacon, while Tate revisits the beginnings of art photography and the Bloomsbury painters."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "붕대 감은 귀와 파이프가 있는 자화상",
+       "en": "Self-Portrait with Bandaged Ear and Pipe"
+      },
+      "artist": {
+       "ko": "빈센트 반 고흐",
+       "en": "Vincent van Gogh"
+      },
+      "year": "1889",
+      "medium": {
+       "ko": "캔버스에 유채, 개인 소장 (「붕대를 감고 파이프를 문 자화상」)",
+       "en": "Oil on canvas, private collection (Self-Portrait with Bandaged Ear and Pipe)"
+      },
+      "headline": {
+       "ko": "귀스타브 파예, 수집가이자 창작자 · 퐁다시옹 루이 비통 · 2026.10.09–2027.03.08",
+       "en": "Gustave Fayet: Collector – Creator · Fondation Louis Vuitton, Paris · 9 Oct 2026 – 8 Mar 2027"
+      },
+      "why": {
+       "ko": "반 고흐와 고갱, 르동을 일찍 알아본 수집가이자 장식미술가였던 귀스타브 파예(1865–1925)를 처음으로 본격 조명한다. 1925년 그가 세상을 떠난 뒤 흩어진 소장품이 한 세기 만에 다시 모였고, 파예 자신의 도자기와 디자인도 함께 나온다. 1937년 이후 프랑스에 걸린 적 없는 반 고흐의 자화상, 그리고 프랑스에서 처음 한자리에 모인 고갱의 「황색 그리스도」 연작 세 점이 전시의 중심이다.",
+       "en": "This is the first comprehensive exhibition on Gustave Fayet (1865–1925), a collector and decorative artist who backed Van Gogh, Gauguin and Redon early on. His collection, dispersed after his death, is reunited for the first time in a century and shown alongside his own ceramics and designs. At its heart are a Van Gogh self-portrait not shown in France since 1937 and three Gauguin works around The Yellow Christ, brought together in France for the first time."
+      },
+      "record": {
+       "ko": "반 고흐 자화상 1937년 이후 프랑스 첫 전시",
+       "en": "The Van Gogh self-portrait is shown in France for the first time since 1937"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "LVMH (2026.9.10)",
+        "url": "https://www.lvmh.com/en/news-lvmh/fondation-louis-vuitton-celebrates-gustave-fayet-in-a-landmark-exhibition"
+       },
+       {
+        "label": "e-flux (Fondation Louis Vuitton 공지)",
+        "url": "https://www.e-flux.com/announcements/6788103/gustave-fayetcollector-artist-designer"
+       },
+       {
+        "label": "Sortir à Paris",
+        "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/346700-gustave-fayet-a-la-fondation-louis-vuitton-van-gogh-gauguin-et-redon-dans-une-exposition-evenement"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수련 대장식화",
+       "en": "The Water Lilies Murals"
+      },
+      "artist": {
+       "ko": "클로드 모네",
+       "en": "Claude Monet"
+      },
+      "year": "1914–1926",
+      "medium": {
+       "ko": "캔버스에 유채, 대형 패널 8점, 오랑주리 미술관",
+       "en": "Oil on canvas, eight large panels, Musée de l'Orangerie"
+      },
+      "headline": {
+       "ko": "모네, 시간을 그리다 · 오랑주리 미술관 · 2026.09.30–2027.01.25",
+       "en": "Monet: Painting Time · Musée de l'Orangerie, Paris · 30 Sep 2026 – 25 Jan 2027"
+      },
+      "why": {
+       "ko": "1926년 12월 5일 지베르니에서 세상을 떠난 모네의 서거 100주년을 맞아, 그의 그림과 시간의 관계를 40점 가까운 회화로 풀어낸다. 인상주의 시기의 빠른 순간 포착에서 「건초더미」「포플러」「루앙 대성당」 같은 연작을 거쳐, 지속 자체를 화면에 담으려 한 「수련」에 이른다. 대형 「수련」 장식화가 영구 설치된 오랑주리에서 열린다는 점이 이 전시를 특별하게 만든다.",
+       "en": "Marking the centenary of Monet's death at Giverny on 5 December 1926, nearly forty paintings explore how his work dealt with time. The route runs from the fleeting moments of his Impressionist years through series such as the Haystacks, Poplars and Rouen Cathedral to the Water Lilies, which try to hold duration itself. Staging it at the Orangerie, home to his great Water Lilies murals, gives the show its special charge."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Musée d'Orsay·Orangerie 보도자료",
+        "url": "https://c2rmf.fr/media/document/dp-centenaire-monet-orsay"
+       },
+       {
+        "label": "Paris.fr",
+        "url": "https://www.paris.fr/evenements/monet-peindre-le-temps-116716"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "이저벨 로스손의 세 습작",
+       "en": "Three Studies of Isabel Rawsthorne"
+      },
+      "artist": {
+       "ko": "프랜시스 베이컨",
+       "en": "Francis Bacon"
+      },
+      "year": "1967",
+      "medium": {
+       "ko": "회화, 베를린 신국립미술관 소장 (「이저벨 로스손을 위한 세 개의 습작」)",
+       "en": "Painting, Neue Nationalgalerie, Berlin (Three Studies of Isabel Rawsthorne)"
+      },
+      "headline": {
+       "ko": "피카소–베이컨: 인간이라는 감각 · 알베르티나 미술관 · 2026.09.18–2027.01.31",
+       "en": "Picasso – Bacon: What It Feels Like to Be Human · Albertina Museum, Vienna · 18 Sep 2026 – 31 Jan 2027"
+      },
+      "why": {
+       "ko": "20세기 구상회화의 두 거장을 약 70점의 대표작으로 맞세운 전시다. 베이컨은 피카소를 보고 화가가 되기로 마음먹었고 훗날 그를 넘어서고자 했다. 두 사람 모두 인체를 일그러뜨려 고통과 욕망, 연약함을 드러냈으며, 십자가 처형과 비명, 투우와 누드 같은 주제를 함께 공유한다. 개관 250주년을 맞은 알베르티나의 가을 대표 전시다.",
+       "en": "About 70 major works set the two giants of 20th-century figurative painting face to face. Bacon decided to paint after seeing Picasso and later wanted to outdo him. Both distorted the human body to lay bare pain, desire and vulnerability, and they share subjects such as crucifixions, screams, bullfights and nudes. It is the Albertina's major autumn show in its 250th anniversary year."
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "Albertina",
+        "url": "https://www.albertina.at/en/exhibitions/picasso-bacon/"
+       },
+       {
+        "label": "Albertina (250주년)",
+        "url": "https://albertina.at/en/exhibitions/250-years-albertina/"
+       },
+       {
+        "label": "DailyArt Magazine",
+        "url": "https://www.dailyartmagazine.com/must-see-exhibitions-fall-2026/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "이탈리아 극장의 박스석",
+       "en": "A Box at the Théâtre des Italiens"
+      },
+      "artist": {
+       "ko": "에바 곤잘레스",
+       "en": "Eva Gonzalès"
+      },
+      "year": "1874",
+      "medium": {
+       "ko": "캔버스에 유채, 오르세 미술관 소장 (「이탈리앵 극장의 특별석」)",
+       "en": "Oil on canvas, Musée d'Orsay (A Box at the Théâtre des Italiens)"
+      },
+      "headline": {
+       "ko": "에바 곤잘레스: 자유로운 예술가의 여정 · 프티 팔레 · 2026.09.15–2027.01.24",
+       "en": "Eva Gonzalès: A Free-Spirited Artist · Petit Palais, Paris · 15 Sep 2026 – 24 Jan 2027"
+      },
+      "why": {
+       "ko": "마네의 유일한 제자였던 에바 곤잘레스의 첫 대규모 회고전이다. 1883년 젊은 나이에 세상을 떠난 그는 메리 커샛, 베르트 모리조와 같은 시대를 살았지만 지금까지 프랑스 안팎에서 큰 회고전을 가진 적이 없다. 회화와 파스텔, 판화 100점 가까이가 나오며, 오르세 미술관의 「이탈리아 극장의 박스석」과 마네가 그린 그의 초상이 함께 걸린다.",
+       "en": "This is the first large retrospective of Eva Gonzalès, Manet's only pupil. A contemporary of Mary Cassatt and Berthe Morisot who died young in 1883, she had never had a major retrospective in France or abroad. Nearly 100 paintings, pastels and prints include A Box at the Théâtre des Italiens from the Musée d'Orsay, shown with Manet's portrait of her."
+      },
+      "record": {
+       "ko": "작가의 첫 대규모 회고전",
+       "en": "The artist's first major retrospective"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Petit Palais",
+        "url": "https://www.petitpalais.paris.fr/en/node/3992"
+       },
+       {
+        "label": "Sortir à Paris",
+        "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/346872-eva-gonzales-exhibition-at-the-petit-palais-the-first-major-retrospective-arrives"
+       },
+       {
+        "label": "DailyArt Magazine",
+        "url": "https://www.dailyartmagazine.com/must-see-exhibitions-fall-2026/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "노퍽의 보트 작업장",
+       "en": "A Norfolk Boat-Yard"
+      },
+      "artist": {
+       "ko": "피터 헨리 에머슨",
+       "en": "Peter Henry Emerson"
+      },
+      "year": "1886",
+      "medium": {
+       "ko": "사진 (「노퍽의 보트 조선소」)",
+       "en": "Photograph (A Norfolk Boat-Yard)"
+      },
+      "headline": {
+       "ko": "빛과 마법: 예술 사진의 탄생 · 테이트 모던 · 2026.10.14–2027.02.21",
+       "en": "Light & Magic: The Birth of Art Photography · Tate Modern, London · 14 Oct 2026 – 21 Feb 2027"
+      },
+      "why": {
+       "ko": "사진을 회화 같은 예술로 인정받게 하려 했던 픽토리얼리즘을 1880년대부터 1960년대까지 세계적인 운동으로 다시 읽는 전시다. 유럽과 남북아메리카, 아시아, 오세아니아의 작가 80여 명이 남긴 희귀 빈티지 프린트 약 200점이 나온다. 픽토리얼리즘을 모더니즘의 낡은 전 단계가 아니라 나란히 달린 흐름으로 보자는 관점이 핵심이며, 실제로 작동하는 암실도 전시장에 마련됐다.",
+       "en": "The show recasts Pictorialism, the drive to have photography accepted as fine art, as a global movement from the 1880s to the 1960s. Around 200 rare vintage prints by more than 80 artists from Europe, the Americas, Asia and Australia are on view. Its central argument is that Pictorialism ran parallel to Modernism rather than being its old-fashioned precursor, and a working darkroom is part of the display."
+      },
+      "record": {
+       "ko": "픽토리얼리즘을 세계적 사진 운동으로 다룬 첫 대규모 전시(테이트)",
+       "en": "Billed by Tate as the first major exhibition to explore Pictorialism as a global movement"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Tate (보도자료)",
+        "url": "https://www.tate.org.uk/press/press-releases/light--magic-the-birth-of-art-photography"
+       },
+       {
+        "label": "The Art Newspaper (2026.10.16)",
+        "url": "https://www.theartnewspaper.com/2026/10/16/tate-modern-exhibitions-explores-pictorialism-and-the-birth-of-soft-focus-photography"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "스터드랜드 해변",
+       "en": "Studland Beach"
+      },
+      "artist": {
+       "ko": "버네사 벨",
+       "en": "Vanessa Bell"
+      },
+      "year": "c. 1912",
+      "medium": {
+       "ko": "회화 (「스터들랜드 해변」)",
+       "en": "Painting (Studland Beach)"
+      },
+      "headline": {
+       "ko": "버네사 벨과 덩컨 그랜트: 블룸즈버리의 안쪽 · 테이트 브리튼 · 2026.11.12–2027.04.11",
+       "en": "Vanessa Bell & Duncan Grant: Inside Bloomsbury · Tate Britain, London · 12 Nov 2026 – 11 Apr 2027"
+      },
+      "why": {
+       "ko": "블룸즈버리 그룹의 두 화가가 반세기 동안 이어 온 삶과 작업을 300점이 넘는 작품으로 따라간다. 후기인상주의와 영국 초기 추상에서 출발해 오메가 공방의 가구와 도자, 직물을 거쳐 후기의 자연주의 회화까지 아우른다. 보존 공사 중인 찰스턴 하우스의 작업실이 테이트 브리튼 안에 처음으로 재현되었고, 오랫동안 감춰져 있던 그랜트의 남성 누드도 함께 소개된다.",
+       "en": "More than 300 works follow the five-decade partnership of two Bloomsbury painters, from post-Impressionism and some of Britain's earliest abstraction through Omega Workshops furniture, ceramics and textiles to their later naturalistic painting. Their Charleston studio, under conservation, is restaged at Tate Britain for the first time, and long-hidden male nudes by Grant are also shown."
+      },
+      "record": {
+       "ko": "두 작가의 관계와 예술 궤적을 함께 다룬 첫 대규모 전시(테이트)",
+       "en": "Billed by Tate as the first major exhibition to chart the pair's relationship and artistic trajectory"
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "Tate (보도자료)",
+        "url": "https://www.tate.org.uk/press/press-releases/vanessa-bell--duncan-grant-inside-bloomsbury-open"
+       },
+       {
+        "label": "The Art Newspaper (2026.11.10)",
+        "url": "https://www.theartnewspaper.com/2026/11/10/tate-britain-to-spotlight-bloomsbury-artists-vanessa-bell-and-duncan-grant-for-the-first-time-since-1999"
+       },
+       {
+        "label": "DailyArt Magazine",
+        "url": "https://www.dailyartmagazine.com/must-see-exhibitions-fall-2026/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "아시아",
+     "en": "Asia"
+    },
+    "dek": {
+     "ko": "도쿄에서는 테이트의 터너가, 홍콩에서는 기메 박물관의 불교 미술이 겨울을 함께합니다.",
+     "en": "Tate's Turners spend the winter in Tokyo, and Buddhist art from the Musée Guimet in Hong Kong."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "만세! 포경선 에레보스호, 또 한 마리!",
+       "en": "Hurrah! for the Whaler Erebus! Another Fish!"
+      },
+      "artist": {
+       "ko": "조지프 맬러드 윌리엄 터너",
+       "en": "Joseph Mallord William Turner"
+      },
+      "year": "1846",
+      "medium": {
+       "ko": "캔버스에 유채, 테이트 소장 (「만세! 포경선 에레보스호, 또 한 마리!」)",
+       "en": "Oil on canvas, Tate (Hurrah! for the Whaler Erebus! Another Fish!)"
+      },
+      "headline": {
+       "ko": "테이트 미술관 터너전: 숭고의 회화, 현대미술과의 대화 · 도쿄 국립서양미술관 · 2026.10.24–2027.02.21",
+       "en": "Turner: Painting the Sublime, in Dialogue with Contemporary Art · National Museum of Western Art, Tokyo · 24 Oct 2026 – 21 Feb 2027"
+      },
+      "why": {
+       "ko": "세계에서 가장 많은 터너 작품을 가진 테이트에서 유화와 수채화 80여 점이 도쿄로 왔다. 빛과 대기, 바다와 증기를 그려 숭고의 경험을 화면에 옮긴 터너의 작업을 주제별로 묶고, 올라퍼 엘리아슨과 오톨리스 그룹 같은 현대 작가의 작품과 마주 세워 기후 위기와 노예무역, 식민주의의 질문으로 이어 간다. 말년의 포경 연작 가운데 한 점인 「만세! 포경선 에레보스호, 또 한 마리!」가 대표 이미지다.",
+       "en": "More than 80 oils and watercolours have come to Tokyo from Tate, which holds the world's largest Turner collection. Grouped by theme, Turner's renderings of light, atmosphere, sea and steam, and the experience of the sublime they convey, are set against works by contemporary artists such as Olafur Eliasson and The Otolith Group, opening onto questions of climate change, the slave trade and colonialism. One of his late whaling pictures, Hurrah! for the Whaler Erebus! Another Fish!, is the show's signature image."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "National Museum of Western Art",
+        "url": "https://www.nmwa.go.jp/en/exhibitions/2026turner.html"
+       },
+       {
+        "label": "Tokyo Art Beat",
+        "url": "https://www.tokyoartbeat.com/en/events/-/Turner-Painting-the-Sublime-in-Dialogue-with-Contemporary-Art/DD-504118/2026-10-24"
+       },
+       {
+        "label": "美術手帖 (2026.3.30)",
+        "url": "https://bijutsutecho.com/magazine/news/exhibition/32325"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "금동반가사유상 (백제)",
+       "en": "Gilt-Bronze Pensive Bodhisattva (Baekje)"
+      },
+      "artist": {
+       "ko": "작가 미상 (백제)",
+       "en": "Unknown (Baekje kingdom)"
+      },
+      "year": "6세기 후반 · Late 6th century",
+      "medium": {
+       "ko": "금동 (금동반가사유상)",
+       "en": "Gilt bronze (pensive bodhisattva)"
+      },
+      "headline": {
+       "ko": "운광만리: 실크로드의 문화 교류와 불교 미술 · 홍콩고궁박물관 8번 전시실 · 2026.12.11–2027.05.05",
+       "en": "Cultural Exchange and Buddhist Art along the Silk Roads · Hong Kong Palace Museum, Gallery 8 · 11 Dec 2026 – 5 May 2027"
+      },
+      "why": {
+       "ko": "쿠샨 왕조 시기 간다라에서 꽃핀 불교 미술이 실크로드를 따라 중국과 한국, 일본, 동남아시아로 퍼져 간 1~10세기의 여정을 약 150점으로 따라간다. 이 가운데 100점 이상을 파리 기메 국립아시아미술관이 빌려주었고, 우즈베키스탄 국립역사박물관의 유물도 함께 나온다. 간다라 조각에서 북제의 반가사유상, 백제의 금동반가사유상과 고려의 천수관음까지 이어지는 흐름 속에서 한국 불교 미술의 자리를 확인할 수 있다.",
+       "en": "Some 150 works trace how Buddhist art, which flourished in Gandhara under the Kushan dynasty, spread along the Silk Roads to China, Korea, Japan and Southeast Asia between the first and tenth centuries. More than 100 of them are lent by the Guimet in Paris, with further loans from the State Museum of History of Uzbekistan. From Gandharan sculpture to a Northern Qi pensive bodhisattva, a Baekje gilt-bronze pensive bodhisattva and a Goryeo thousand-armed Avalokiteshvara, the route shows where Korean Buddhist art sits in the larger story."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Hong Kong Palace Museum",
+        "url": "https://www.hkpm.org.hk/en/exhibition/gs-charity-foundation-presents-cultural-exchange-and-buddhist-art-along-the-silk-roads"
+       },
+       {
+        "label": "HK01 (2026.12.10)",
+        "url": "https://global.hk01.com/社会新闻/60420587/西九故宫丝绸之路展明起开放-展出150件文物-细述佛教艺术流变"
+       },
+       {
+        "label": "China Daily HK (2026.12.10)",
+        "url": "https://www.chinadailyhk.com/article/644073"
+       },
+       {
+        "label": "SCMP (2026.12.11)",
+        "url": "https://www.scmp.com/lifestyle/arts/article/3377735/5-must-see-ancient-buddhist-art-pieces-hong-kong-palace-museums-new-exhibition"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 전시의 제목과 장소, 개막·폐막일은 미술관 공식 페이지나 공식 보도자료와 언론·전시 정보 매체 한 곳 이상을 대조해 확인했습니다(2026년 12월 18일 기준). 자료끼리 날짜가 엇갈리면 미술관 공식 발표를 따랐습니다. 에바 곤잘레스전 폐막일은 한 매체가 1월 27일로 적었지만 프티 팔레 공식 페이지의 1월 24일을, 홍콩고궁박물관 실크로드전은 사전 발표의 잠정 일정 대신 개막 뒤 공식 페이지와 현지 보도가 일치하는 날짜를 실었습니다. 퐁다시옹 루이 비통과 오랑주리는 기관 페이지 대신 모회사·운영 기관의 공식 발표와 언론으로 확인했습니다. 오랑주리 항목의 대표작은 미술관에 상설 설치된 수련 대장식화입니다. 공식 한국어 제목이 없는 전시명과 작품명은 QURATOR가 옮겼습니다. 출품작은 기간 중 바뀔 수 있고, 이미지는 실제 전시 중인 작품과 다를 수 있습니다. 저작권 보호 기간 안의 작품은 이미지 없이 소개했습니다.",
+   "en": "Every exhibition title, venue and opening and closing date was checked against the museum's own page or press release and at least one press or listings source (as of 18 December 2026). Where sources disagreed, we followed the museum. For Eva Gonzalès, one outlet gives 27 January but the Petit Palais says 24 January; for the Hong Kong Palace Museum's Silk Roads show we use the dates on the official page and in reports after opening rather than the provisional ones announced earlier. For the Fondation Louis Vuitton and the Orangerie, dates come from the parent or operating body's official announcements and the press rather than the venues' own pages. The key work for the Orangerie is its permanently installed Water Lilies murals. Where no official Korean title exists, the translation is QURATOR's. Works on show may change during a run, and images may differ from what is on display. Works still in copyright are shown without images."
+  }
+ },
+ {
   "id": "prado-twelve",
   "asof": "2026.12.16",
   "kicker": {
