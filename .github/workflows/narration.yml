@@ -52,7 +52,8 @@ jobs:
           key: kokoro-hf-v1
       - name: Install TTS
         run: |
-          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          # torch 2.16.0(2026-12-17)에서 torch.jit.script 제거 → curated_transformers(spaCy) import 실패. 2.15.x 고정
+          pip install --quiet "torch==2.15.0" --index-url https://download.pytorch.org/whl/cpu
           pip install --quiet "kokoro>=0.9.4" soundfile numpy
           # spaCy powers Kokoro's English G2P; this pinned set is verified to load on ubuntu-latest (compat test 2026-10-26)
           pip install --quiet "spacy==3.8.2" "thinc==8.3.4" "preshed==3.0.9" "cymem==2.0.10"
