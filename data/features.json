@@ -1,5 +1,493 @@
 [
  {
+  "id": "italian-renaissance-twelve",
+  "asof": "2026.12.21",
+  "kicker": {
+   "ko": "미술사 입문",
+   "en": "Art History Primer"
+  },
+  "title": {
+   "ko": "이탈리아 르네상스 입문, 마사초에서 티치아노까지 12점",
+   "en": "The Italian Renaissance in Twelve Works, from Masaccio to Titian"
+  },
+  "dek": {
+   "ko": "벽에 창을 낸 듯한 원근법에서 시작해 시스티나 천장과 아테네 학당을 지나, 목이 길어진 성모에 이르기까지. 한 세기 남짓 동안 이탈리아의 화가들이 그림의 규칙을 다시 썼습니다.",
+   "en": "From perspective that seems to open a window in the wall, through the Sistine ceiling and the School of Athens, to a Madonna with an impossibly long neck: in little more than a century, Italian painters rewrote the rules of painting."
+  },
+  "intro": {
+   "ko": "르네상스는 '다시 태어남'이라는 뜻으로, 고대 그리스·로마의 학문과 예술을 되살리려 한 15~16세기 유럽의 흐름을 가리킵니다. 마침 피렌체에서는 우피치 미술관이 팔라초 피티 1층에서 로렌초 데 메디치의 궁을 방마다 되살린 '마니피코 1492'를 2027년 3월 1일까지 열고 있습니다. 런던과 파리, 피렌체로 흩어졌던 우첼로의 '산 로마노 전투' 세 폭이 거의 두 세기 만에 한자리에 모였습니다.\n세 갈래로 걷습니다. 원근법과 단축법으로 그림 속에 진짜 공간과 몸을 세운 15세기, 레오나르도와 미켈란젤로, 라파엘로가 정점을 찍은 뒤 그 균형이 다시 흔들리기 시작한 16세기 초, 그리고 빛과 색으로 다른 길을 연 베네치아입니다. 벽화와 제단화 여러 점은 지금도 처음 그려진 자리에 있어, 그 건물에 가야만 볼 수 있습니다.",
+   "en": "Renaissance means rebirth: the name given to the movement in fifteenth- and sixteenth-century Europe that set out to revive the learning and art of ancient Greece and Rome. In Florence right now, the Uffizi Galleries' exhibition Magnifico 1492, on the ground floor of Palazzo Pitti until 1 March 2027, rebuilds Lorenzo de' Medici's palace room by room, and reunites the three panels of Uccello's Battle of San Romano, split between London, Paris and Florence, for the first time in almost two centuries.\nWe walk in three parts: the fifteenth century, when perspective and foreshortening gave painting real space and real bodies; the early sixteenth century, when Leonardo, Michelangelo and Raphael reached a summit and the balance they built began to shift; and Venice, which found another way through light and colour. Several of these murals and altarpieces are still where they were first painted, so you have to visit the building to see them."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Botticelli-primavera.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/%22The%20School%20of%20Athens%22%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Tizian%20041.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "15세기, 공간과 몸을 세우다",
+     "en": "The Fifteenth Century: Building Space and Bodies"
+    },
+    "dek": {
+     "ko": "피렌체와 북이탈리아의 화가들이 원근법과 단축법으로 평평한 벽과 판자 위에 깊이를 만들었습니다.",
+     "en": "Painters in Florence and northern Italy used perspective and foreshortening to carve depth into flat walls and panels."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "성 삼위일체",
+       "en": "The Holy Trinity"
+      },
+      "artist": {
+       "ko": "마사초",
+       "en": "Masaccio"
+      },
+      "year": "c. 1426–28",
+      "medium": {
+       "ko": "프레스코, 667×317cm",
+       "en": "Fresco, 667 × 317 cm"
+      },
+      "headline": {
+       "ko": "산타 마리아 노벨라 성당, 피렌체 · 1426–28년 무렵",
+       "en": "Santa Maria Novella, Florence · c. 1426–28"
+      },
+      "why": {
+       "ko": "성당 벽에 그린 그림인데, 벽 너머로 둥근 천장의 예배당이 하나 더 열린 것처럼 보인다. 모든 선이 한 점으로 모이는 선원근법을 큰 화면에 본격적으로 쓴 첫 그림 가운데 하나로 꼽힌다. 마사초는 이 그림을 그린 뒤 1428년, 서른도 되기 전에 세상을 떠났다.",
+       "en": "Painted straight onto a church wall, it seems to open a vaulted chapel behind the plaster. It is often cited as one of the first monumental paintings built on linear perspective, with every line drawn towards a single point. Masaccio died in 1428, before he turned thirty, soon after finishing it."
+      },
+      "pd": true,
+      "commons": "Masaccio, trinità.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Holy Trinity (Masaccio)",
+        "url": "https://en.wikipedia.org/wiki/Holy_Trinity_(Masaccio)"
+       },
+       {
+        "label": "Smarthistory · Masaccio, Holy Trinity",
+        "url": "https://smarthistory.org/?p=1532"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "그리스도의 채찍질",
+       "en": "The Flagellation of Christ"
+      },
+      "artist": {
+       "ko": "피에로 델라 프란체스카",
+       "en": "Piero della Francesca"
+      },
+      "year": "c. 1455–70",
+      "medium": {
+       "ko": "패널에 템페라",
+       "en": "Tempera on panel"
+      },
+      "headline": {
+       "ko": "마르케 국립미술관, 우르비노 · 1455–70년 무렵",
+       "en": "Galleria Nazionale delle Marche, Urbino · c. 1455–70"
+      },
+      "why": {
+       "ko": "오른쪽 앞에는 세 남자가 서 있고, 왼쪽 깊숙한 기둥 회랑에서 그리스도가 채찍질을 당한다. 정작 주제는 작게 뒤로 물러나 있어, 앞의 세 사람이 누구인지를 두고 지금도 학설이 엇갈린다. 미술사학자 케네스 클라크는 이 그림을 세상에서 가장 위대한 작은 그림이라 불렀다.",
+       "en": "Three men stand in the right foreground while, deep in a colonnaded hall at left, Christ is scourged. Because the subject is pushed small into the distance, scholars still disagree about who the three men are. The art historian Kenneth Clark called it \"the greatest small painting in the world\"."
+      },
+      "pd": true,
+      "commons": "Piero della Francesca - Flagelación de Cristo, 1468-1470 (Galleria Nazionale delle Marche, Urbino).png",
+      "sources": [
+       {
+        "label": "Wikipedia · Flagellation of Christ (Piero della Francesca)",
+        "url": "https://en.wikipedia.org/wiki/Flagellation_of_Christ_(Piero_della_Francesca)"
+       },
+       {
+        "label": "Smarthistory · Piero della Francesca, Flagellation of Christ",
+        "url": "https://smarthistory.org/?p=1542"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "죽은 그리스도에 대한 애도",
+       "en": "The Lamentation over the Dead Christ"
+      },
+      "artist": {
+       "ko": "안드레아 만테냐",
+       "en": "Andrea Mantegna"
+      },
+      "year": "c. 1480",
+      "medium": {
+       "ko": "캔버스에 템페라, 68×81cm",
+       "en": "Tempera on canvas, 68 × 81 cm"
+      },
+      "headline": {
+       "ko": "브레라 미술관, 밀라노 · 1480년 무렵",
+       "en": "Pinacoteca di Brera, Milan · c. 1480"
+      },
+      "why": {
+       "ko": "대리석 판 위에 누운 그리스도를 발끝 쪽에서 바라본, 극단적인 단축법의 그림이다. 곁에서는 성모와 사도 요한, 막달라 마리아가 운다. 보는 사람을 시신 바로 앞에 세워, 원근법을 장식이 아닌 감정의 도구로 썼다.",
+       "en": "Christ lies on a marble slab, seen from his feet in radical foreshortening, while the Virgin, Saint John and Mary Magdalene weep beside him. By placing the viewer right at the foot of the body, Mantegna turned perspective from a display of skill into an instrument of feeling."
+      },
+      "pd": true,
+      "commons": "The dead Christ and three mourners, by Andrea Mantegna.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Lamentation of Christ (Mantegna)",
+        "url": "https://en.wikipedia.org/wiki/Lamentation_of_Christ_(Mantegna)"
+       },
+       {
+        "label": "Finestre sull’Arte · Mantegna’s Dead Christ",
+        "url": "https://www.finestresullarte.info/en/works-and-artists/mantegna-s-dead-christ-a-masterpiece-at-the-brera-art-gallery"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "봄 (프리마베라)",
+       "en": "Primavera"
+      },
+      "artist": {
+       "ko": "산드로 보티첼리",
+       "en": "Sandro Botticelli"
+      },
+      "year": "1470s–1480s",
+      "medium": {
+       "ko": "패널에 템페라, 202×314cm",
+       "en": "Tempera on panel, 202 × 314 cm"
+      },
+      "headline": {
+       "ko": "우피치 미술관, 피렌체 · 1470년대 말–1480년대 초",
+       "en": "Uffizi, Florence · late 1470s–early 1480s"
+      },
+      "why": {
+       "ko": "꽃 핀 정원에 고대 신화의 신들이 모였는데, 이들을 한데 묶는 이야기는 아직 찾지 못했다. 고대 신화를 이렇게 큰 화면에 그린 것은 고대 이후 거의 처음이었다. 우피치는 2026년 6월 보티첼리 전시실을 새로 꾸며 이 그림을 비너스의 탄생과 마주 보게 걸고, 밀폐 진열장에 넣어 앞을 가리던 큰 유리벽을 없앴다.",
+       "en": "Figures from classical myth gather in a flowering garden, yet no single story has ever been found that brings them together. Mythological painting on this scale had scarcely been seen since antiquity. In June 2026 the Uffizi rehung its Botticelli rooms so that Primavera now faces The Birth of Venus, in airtight cases that replaced the large protective glass screens."
+      },
+      "pd": true,
+      "commons": "Botticelli-primavera.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · Primavera (Botticelli)",
+        "url": "https://en.wikipedia.org/wiki/Primavera_(Botticelli)"
+       },
+       {
+        "label": "Uffizi · The new Botticelli Rooms (2026.6.16)",
+        "url": "https://www.uffizi.it/en/news/the-new-permanent-installation-of-the-botticelli-rooms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "전성기, 그리고 흔들리는 균형",
+     "en": "The High Renaissance, and the Balance Unsettled"
+    },
+    "dek": {
+     "ko": "밀라노와 로마에서 세 거장이 정점을 찍었고, 그 뒤를 이은 화가들은 일부러 비율과 무게를 흔들었습니다.",
+     "en": "Three masters reached a peak in Milan and Rome; the painters who followed deliberately stretched proportion and loosened gravity."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "최후의 만찬",
+       "en": "The Last Supper"
+      },
+      "artist": {
+       "ko": "레오나르도 다빈치",
+       "en": "Leonardo da Vinci"
+      },
+      "year": "c. 1495–98",
+      "medium": {
+       "ko": "벽 회반죽 위 젯소에 템페라 등, 460×880cm",
+       "en": "Tempera on gesso, pitch and mastic on plaster, 460 × 880 cm"
+      },
+      "headline": {
+       "ko": "산타 마리아 델레 그라치에 수도원 식당, 밀라노 · 1495–98년 무렵",
+       "en": "Refectory of Santa Maria delle Grazie, Milan · c. 1495–98"
+      },
+      "why": {
+       "ko": "너희 중 하나가 나를 배반하리라는 말이 떨어진 직후, 열두 제자가 술렁이는 순간이다. 밀라노 공작 루도비코 스포르차가 주문했다. 고쳐 그리기 쉽도록 프레스코 대신 실험적인 재료를 써서 일찍부터 손상됐고, 마지막 대규모 복원은 1999년에 끝났다.",
+       "en": "It captures the moment just after Jesus announces that one of the twelve will betray him, and the apostles recoil in turn. Ludovico Sforza, Duke of Milan, commissioned it. Leonardo used experimental materials instead of true fresco so he could keep revising, and the wall began to decay early; the last major restoration was completed in 1999."
+      },
+      "pd": true,
+      "commons": "The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Last Supper (Leonardo)",
+        "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+       },
+       {
+        "label": "Cenacolo Vinciano (official)",
+        "url": "https://cenacolovinciano.org/en/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "아담의 창조",
+       "en": "The Creation of Adam"
+      },
+      "artist": {
+       "ko": "미켈란젤로",
+       "en": "Michelangelo"
+      },
+      "year": "c. 1512",
+      "medium": {
+       "ko": "프레스코, 280×570cm",
+       "en": "Fresco, 280 × 570 cm"
+      },
+      "headline": {
+       "ko": "시스티나 예배당, 바티칸 · 1508–12년 천장화 가운데",
+       "en": "Sistine Chapel, Vatican City · from the ceiling of 1508–12"
+      },
+      "why": {
+       "ko": "교황 율리오 2세가 맡긴 시스티나 예배당 천장화 가운데, 창세기 장면의 네 번째 칸이다. 하느님과 아담의 손가락이 닿을 듯 말 듯 떨어져 있는 이 장면은 서양 미술에서 가장 많이 복제되고 패러디된 그림 가운데 하나가 됐다.",
+       "en": "One of the Genesis scenes on the Sistine Chapel ceiling commissioned by Pope Julius II, it is the fourth panel in the sequence. The fingers of God and Adam, almost but not quite touching, have become one of the most reproduced and parodied images in Western art."
+      },
+      "pd": true,
+      "commons": "Michelangelo - Creation of Adam (cropped).jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Creation of Adam",
+        "url": "https://en.wikipedia.org/wiki/The_Creation_of_Adam"
+       },
+       {
+        "label": "World History Encyclopedia · Michelangelo’s Sistine Chapel Ceiling",
+        "url": "https://www.worldhistory.org/article/1607/michelangelos-sistine-chapel-ceiling/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "아테네 학당",
+       "en": "The School of Athens"
+      },
+      "artist": {
+       "ko": "라파엘로",
+       "en": "Raphael"
+      },
+      "year": "1509–11",
+      "medium": {
+       "ko": "프레스코, 500×770cm",
+       "en": "Fresco, 500 × 770 cm"
+      },
+      "headline": {
+       "ko": "서명의 방, 바티칸 사도궁 · 1509–11",
+       "en": "Stanza della Segnatura, Apostolic Palace, Vatican · 1509–11"
+      },
+      "why": {
+       "ko": "가운데서 플라톤은 손가락으로 하늘을 가리키고, 곁의 아리스토텔레스는 윤리학 책을 들었다. 바티칸 미술관은 대리석에 기대 글을 쓰는 헤라클레이토스를 미켈란젤로의 초상으로, 오른쪽 끝 검은 모자의 인물을 라파엘로 자신으로 본다. 그 무렵 미켈란젤로는 바로 옆 시스티나 예배당 천장을 그리고 있었다.",
+       "en": "At the centre Plato points upwards, beside Aristotle holding his Ethics. The Vatican Museums identify Heraclitus, leaning on a marble block as he writes, as a portrait of Michelangelo, and the figure in a black beret at far right as Raphael himself. At that very time Michelangelo was painting the Sistine ceiling next door."
+      },
+      "pd": true,
+      "commons": "\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+      "sources": [
+       {
+        "label": "Musei Vaticani · School of Athens",
+        "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html"
+       },
+       {
+        "label": "Wikipedia · The School of Athens",
+        "url": "https://en.wikipedia.org/wiki/The_School_of_Athens"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "십자가에서 내려지심",
+       "en": "The Deposition from the Cross"
+      },
+      "artist": {
+       "ko": "야코포 폰토르모",
+       "en": "Jacopo Pontormo"
+      },
+      "year": "c. 1525–28",
+      "medium": {
+       "ko": "패널, 313×192cm",
+       "en": "Panel, 313 × 192 cm"
+      },
+      "headline": {
+       "ko": "산타 펠리치타 성당 카포니 예배당, 피렌체 · 1525–28년 무렵",
+       "en": "Capponi Chapel, Santa Felicita, Florence · c. 1525–28"
+      },
+      "why": {
+       "ko": "제목과 달리 십자가도 풍경도 보이지 않는다. 분홍과 하늘색, 산뜻한 노랑 옷의 인물들이 발끝으로 선 채 창백한 그리스도를 받쳐 들고, 화면은 무게 없이 맴돈다. 전성기 르네상스의 안정된 균형을 일부러 흔든 매너리즘의 대표작으로, 지금도 처음 걸린 예배당 제단 위에 있다.",
+       "en": "Despite its title, there is no cross and no landscape. Figures in pink, sky blue and acid yellow balance on tiptoe as they carry the pale Christ, and the whole picture seems to float free of gravity. A masterpiece of early Mannerism that deliberately unsettles High Renaissance balance, it still hangs above the altar it was made for."
+      },
+      "pd": true,
+      "commons": "Jacopo Pontormo - Kreuzabnahme Christi.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Deposition from the Cross (Pontormo)",
+        "url": "https://en.wikipedia.org/wiki/The_Deposition_from_the_Cross_(Pontormo)"
+       },
+       {
+        "label": "TheCollector · The Deposition from the Cross",
+        "url": "https://www.thecollector.com/gallery/the-deposition-from-the-cross-pontormo/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "목이 긴 성모",
+       "en": "Madonna with the Long Neck"
+      },
+      "artist": {
+       "ko": "파르미자니노",
+       "en": "Parmigianino"
+      },
+      "year": "1534–40",
+      "medium": {
+       "ko": "패널에 유채, 216.5×132.5cm",
+       "en": "Oil on panel, 216.5 × 132.5 cm"
+      },
+      "headline": {
+       "ko": "우피치 미술관, 피렌체 · 1534–40",
+       "en": "Uffizi, Florence · 1534–40"
+      },
+      "why": {
+       "ko": "1534년 파르마의 한 성당 제단화로 주문받아 다섯 달 안에 끝내기로 했지만, 1540년 화가가 세상을 떠날 때까지 미완성으로 남았다. 길게 늘인 성모의 목은 곁의 기둥과, 그대의 목은 기둥 같다는 성모 찬가를 떠올리게 한다. 오른쪽 아래 성 프란체스코는 발 하나만 그려진 채다.",
+       "en": "Commissioned in 1534 for a church in Parma, it was promised within five months yet was still unfinished when the painter died in 1540. The Virgin's elongated neck echoes the column beside her and the Marian hymn \"your neck is like a column\". At lower right, Saint Francis was never painted beyond a single foot."
+      },
+      "pd": true,
+      "commons": "Parmigianino - Madonna and Child with Angels, known as the Madonna with the Long Neck.jpg",
+      "sources": [
+       {
+        "label": "Uffizi · Madonna with the long neck",
+        "url": "https://www.uffizi.it/en/artworks/parmigianino-madonna-long-neck"
+       },
+       {
+        "label": "Wikipedia · Madonna with the Long Neck",
+        "url": "https://en.wikipedia.org/wiki/Madonna_with_the_Long_Neck"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "베네치아, 빛과 색의 길",
+     "en": "Venice: The Way of Light and Colour"
+    },
+    "dek": {
+     "ko": "물의 도시 베네치아에서는 선보다 빛과 색, 풍경과 대기가 그림을 이끌었습니다.",
+     "en": "In the city on the water, light and colour, landscape and atmosphere led the way more than line."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "사막의 성 프란체스코",
+       "en": "St. Francis in the Desert"
+      },
+      "artist": {
+       "ko": "조반니 벨리니",
+       "en": "Giovanni Bellini"
+      },
+      "year": "c. 1475–80",
+      "medium": {
+       "ko": "패널에 유채, 124.6×142cm",
+       "en": "Oil on panel, 124.6 × 142 cm"
+      },
+      "headline": {
+       "ko": "프릭 컬렉션, 뉴욕 · 1475–80년 무렵",
+       "en": "The Frick Collection, New York · c. 1475–80"
+      },
+      "why": {
+       "ko": "넓은 풍경 속에 성 프란체스코가 홀로 서서 빛을 맞는다. 성인보다 바위와 나무, 먼 마을과 하늘이 화면을 훨씬 더 많이 차지한다. 1851년 런던 내셔널 갤러리가 사기를 거절했고 경매에서도 팔리지 않았지만, 1915년 헨리 클레이 프릭이 17만 달러에 사들였다.",
+       "en": "Saint Francis stands alone in a wide landscape, bathed in light; rocks, trees, a distant town and sky take up far more of the panel than the saint. In 1851 the National Gallery in London declined to buy it and it failed to sell at auction, but in 1915 Henry Clay Frick bought it for $170,000."
+      },
+      "pd": true,
+      "commons": "Giovanni Bellini - Saint Francis in the Desert - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "The Frick Collection · Mapping Provenance",
+        "url": "https://frick.org/blogs/curatorial/mapping_provenance_bellinis_st_francis_desert"
+       },
+       {
+        "label": "Wikipedia · Saint Francis in Ecstasy (Bellini)",
+        "url": "https://en.wikipedia.org/wiki/Saint_Francis_in_Ecstasy_(Bellini)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "폭풍우",
+       "en": "The Tempest"
+      },
+      "artist": {
+       "ko": "조르조네",
+       "en": "Giorgione"
+      },
+      "year": "c. 1506–08",
+      "medium": {
+       "ko": "캔버스에 유채, 83×73cm",
+       "en": "Oil on canvas, 83 × 73 cm"
+      },
+      "headline": {
+       "ko": "아카데미아 미술관, 베네치아 · 1506–08년 무렵",
+       "en": "Gallerie dell'Accademia, Venice · c. 1506–08"
+      },
+      "why": {
+       "ko": "번개가 치는 하늘 아래, 왼쪽에는 지팡이를 든 젊은 남자가, 오른쪽에는 아기에게 젖을 먹이는 여인이 있다. 베네치아 귀족 가브리엘레 벤드라민이 주문한 그림인데, 무엇을 그렸는지는 지금도 풀리지 않았다. 이야기보다 풍경과 날씨가 화면을 이끄는 그림이다.",
+       "en": "Under a sky split by lightning, a young man with a staff stands at left and a woman nursing a child sits at right. The Venetian nobleman Gabriele Vendramin commissioned it, yet what it depicts remains unresolved. Here landscape and weather, rather than a story, lead the picture."
+      },
+      "pd": true,
+      "commons": "Giorgione - Das Gewitter.jpg",
+      "sources": [
+       {
+        "label": "Wikipedia · The Tempest (Giorgione)",
+        "url": "https://en.wikipedia.org/wiki/The_Tempest_(Giorgione)"
+       },
+       {
+        "label": "Smarthistory · Giorgione, The Tempest",
+        "url": "https://smarthistory.org/giorgione-the-tempest"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "성모 승천 (아순타)",
+       "en": "Assumption of the Virgin (Assunta)"
+      },
+      "artist": {
+       "ko": "티치아노",
+       "en": "Titian"
+      },
+      "year": "1516–18",
+      "medium": {
+       "ko": "패널에 유채, 690×360cm",
+       "en": "Oil on panel, 690 × 360 cm"
+      },
+      "headline": {
+       "ko": "산타 마리아 글로리오사 데이 프라리 성당, 베네치아 · 1516–18",
+       "en": "Santa Maria Gloriosa dei Frari, Venice · 1516–18"
+      },
+      "why": {
+       "ko": "높이가 7미터 가까운 베네치아에서 가장 큰 제단화로, 지금도 처음 설계된 주제단에 있다. 붉은 옷의 성모가 구름을 타고 오르고, 아래에서는 사도들이 크게 몸짓한다. 1518년 5월 19일 공개됐을 때는 그 대담함에 놀란 사람들의 혹평을 들었지만, 곧 티치아노를 미켈란젤로·라파엘로와 겨루는 베네치아 제일의 화가로 올려놓았다.",
+       "en": "Nearly seven metres tall, it is the largest altarpiece in Venice and still stands on the high altar it was designed for. The Virgin in red rises on clouds while the apostles below gesture in astonishment. Its boldness drew harsh criticism when it was unveiled on 19 May 1518, but it soon established Titian as Venice's leading painter, a rival to Michelangelo and Raphael."
+      },
+      "pd": true,
+      "commons": "Tizian 041.jpg",
+      "sources": [
+       {
+        "label": "Save Venice · The Assunta Explained",
+        "url": "https://assunta.savevenice.org/en/temporary"
+       },
+       {
+        "label": "Wikipedia · Assumption of the Virgin (Titian)",
+        "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Virgin_(Titian)"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품의 연도·재료·크기·소장처는 소장처 자료와 백과사전·교재 등 두 곳 이상을 대조했습니다(2026년 12월 21일 기준). 자료마다 연대가 다른 작품(피에로 델라 프란체스카의 채찍질, 보티첼리의 봄)은 범위로 적었고, 크기가 자료마다 엇갈린 피에로의 그림은 크기를 싣지 않았습니다. 폰토르모의 제단화는 재료를 템페라로 적은 자료와 유채로 적은 자료가 있어 '패널'로만 적었습니다. '마니피코 1492' 전시 정보는 미술 매체 두 곳(디 아트 뉴스페이퍼, 피네스트레 술라르테)으로 확인했습니다. 공식 한국어 제목이 없는 작품명은 QURATOR가 옮겼습니다. 이미지는 모두 퍼블릭 도메인 작품의 위키미디어 커먼즈 파일입니다.",
+   "en": "Every date, medium, size and location was checked against at least two sources, including the holding institution and encyclopedias or teaching resources (as of 21 December 2026). Where sources disagree on dating (Piero's Flagellation, Botticelli's Primavera) we give a range, and we omit dimensions for the Piero, where sources differ. Pontormo's altarpiece is described in some sources as tempera and in others as oil, so we list it simply as a panel. Details of Magnifico 1492 were confirmed in two art publications (The Art Newspaper and Finestre sull'Arte). Where no official Korean title exists, the translation is QURATOR's. All images are Wikimedia Commons files of public-domain works."
+  }
+ },
+ {
   "id": "overseas-exhibitions-2027-january",
   "asof": "2026.12.18",
   "kicker": {

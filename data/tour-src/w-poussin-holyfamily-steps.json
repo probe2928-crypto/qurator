@@ -1,0 +1,89 @@
+{
+ "id": "w-poussin-holyfamily-steps",
+ "segs": [
+  {
+   "ko": "고전 건축의 계단 위에 성모와 아기 예수, 그리고 성인들이 모여 있습니다. 니콜라 푸생이 1648년에 그린 계단 위의 성가족입니다.",
+   "en": "On the steps of a classical building sit the Virgin, the Christ Child and a group of saints. This is The Holy Family on the Steps, painted by Nicolas Poussin in 1648.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로, 높이 73센티미터, 너비 1미터 6센티미터쯤 됩니다. 미국 클리블랜드 미술관이 1981년에 사들였습니다.",
+   "en": "It is oil on canvas, about seventy-three centimetres high and just over a metre wide. The Cleveland Museum of Art in the United States acquired it in 1981.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "푸생은 프랑스에서 태어났지만 일생의 대부분을 로마에서 보냈습니다. 고대의 조각과 건축을 공부하며, 절제되고 질서 있는 그림을 평생 추구했습니다.",
+   "en": "Poussin was born in France but spent most of his working life in Rome. He studied ancient sculpture and architecture there, and all his life he pursued a painting of restraint and order.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.1
+  },
+  {
+   "ko": "이제 가운데 성모를 보십시오. 아기 예수를 무릎에 안고 세상에 내보입니다. 성모의 머리가 꼭짓점이 되어, 인물들이 커다란 삼각형을 이룹니다.",
+   "en": "Now look at the Virgin in the centre. She holds the Christ Child on her lap and presents him to the world. Her head forms the peak of a great triangle that gathers the whole group together.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.4
+  },
+  {
+   "ko": "왼쪽을 보십시오. 몸을 앞으로 기울인 엘리사벳은 아기가 맞게 될 죽음을 내다봅니다. 그 아들인 아기 세례 요한은 예수에게 사과를 내밉니다. 에덴동산에서 인류가 은총을 잃은 일을 떠올리게 하는 사과입니다.",
+   "en": "Look to the left. Saint Elizabeth leans forward, foreseeing the death that awaits the child. Her son, the infant John the Baptist, holds out an apple to Jesus, a reminder of humanity's fall from grace in the Garden of Eden.",
+   "x": 0.3,
+   "y": 0.55,
+   "z": 1.5
+  },
+  {
+   "ko": "이번에는 오른쪽의 요셉입니다. 손에 컴퍼스를 들었습니다. 목수라는 그의 직업을 뜻하면서, 세상을 지은 하느님 아버지를 상징하기도 합니다.",
+   "en": "Then look at Joseph on the right. He holds a compass. It points to his trade as a carpenter, and it is also a symbol of God the Father, the maker of the world.",
+   "x": 0.75,
+   "y": 0.55,
+   "z": 1.5
+  },
+  {
+   "ko": "성모의 옷을 보십시오. 짙은 파랑과 붉은색이 화면 한가운데서 가장 또렷하게 빛납니다. 둘레의 인물들과 건물은 차분한 색으로 물러나, 눈길이 자연스럽게 가운데로 모입니다.",
+   "en": "Look at the Virgin's clothes. The deep blue and the red of her robes are the brightest, clearest colours in the picture. The figures and architecture around her settle into quieter tones, so your eye is drawn naturally back to the centre, to the mother and her child.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.35
+  },
+  {
+   "ko": "푸생은 이 구도를 아주 꼼꼼하게 다듬었습니다. 작은 밀랍 인형들을 구멍 뚫린 상자 안에 세워 두고 빛이 어떻게 떨어지는지 살폈다고 합니다. 맑은 원색과 단순한 형태, 기하학적인 배치가 그렇게 태어났습니다.",
+   "en": "Poussin worked out this composition with great deliberation. He is said to have set small wax figures inside a box pierced with holes, to study how the light would fall on them. The clear primary colours, simple forms and geometric order of the picture grew out of that patient method.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "이 그림에는 쌍둥이가 있습니다. 워싱턴 내셔널 갤러리에 거의 같은 그림이 한 점 더 있는데, 오랫동안 그쪽이 푸생의 원작으로 여겨졌습니다. 인기가 높았던 만큼 여러 점의 복제본이 만들어졌기 때문입니다.",
+   "en": "This painting has a twin. The National Gallery of Art in Washington owns an almost identical picture, and for many years that one was thought to be Poussin's original. The composition was so admired that several copies were made.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "클리블랜드가 이 그림을 사들인 뒤 엑스선 사진을 비롯한 조사와 비교 연구가 이어졌습니다. 지금은 워싱턴의 미술관도 자기 그림을 작가 미상의 작품으로 분류합니다.",
+   "en": "After Cleveland bought its picture, X-ray studies and close comparisons of the two versions followed. Today the Washington museum itself catalogues its copy as the work of an anonymous artist.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "1999년 겨울, 클리블랜드 미술관은 이 그림 한 점을 위한 전시를 열었습니다. 밑그림과 비슷한 주제의 그림들과 함께, 워싱턴의 쌍둥이 그림을 빌려 와 나란히 걸었습니다. 관람객은 두 그림을 한자리에서 견주어 볼 수 있었습니다.",
+   "en": "In the winter of 1999, the Cleveland Museum of Art mounted an exhibition devoted to this single painting. Alongside preparatory drawings and related works, it borrowed the Washington copy and hung the two side by side, so that visitors could compare them for themselves and judge the difference with their own eyes.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 계단과 기둥이 만든 고요한 무대 위에 한 가족의 기쁨과 앞날의 슬픔이 함께 놓여 있습니다. 오늘 하루, 서두르지 말고 한 계단씩 차곡차곡 올라가 보시기 바랍니다.",
+   "en": "Step back and look once more. On this quiet stage of steps and columns, a family's joy and the sorrow to come sit side by side. Today, don't rush; climb your own steps one at a time.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "w-cezanne-sainte-victoire",
+ "segs": [
+  {
+   "ko": "회색빛 바위산이 풍경 위로 우뚝 솟아 있습니다. 폴 세잔이 1904년 무렵에 그린 생트빅투아르산입니다.",
+   "en": "A grey limestone peak rises over the landscape. This is Mount Sainte-Victoire, painted by Paul Cézanne around 1904.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로, 높이 72센티미터, 너비 92센티미터쯤입니다. 1958년 수집가 레너드 해나 주니어의 유증으로 미국 클리블랜드 미술관에 들어왔습니다.",
+   "en": "It is oil on canvas, about seventy-two centimetres high and ninety-two wide. It came to the Cleveland Museum of Art in 1958 as a bequest from the collector Leonard C. Hanna Jr.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "생트빅투아르산은 세잔의 고향인 남프랑스 엑상프로방스 가까이에 있는 석회암 산입니다. 1878년 세잔은 친구 에밀 졸라에게 보낸 편지에서 이 산을 아름다운 모티프라고 불렀습니다.",
+   "en": "Mont Sainte-Victoire is a limestone mountain near Aix-en-Provence in southern France, the town where Cézanne was born. In 1878, in a letter to his friend Émile Zola, he called it a beautiful motif.",
+   "x": 0.5,
+   "y": 0.35,
+   "z": 1.15
+  },
+  {
+   "ko": "그 뒤 세잔은 이 산을 그리고 또 그렸습니다. 클리블랜드 미술관에 따르면 유화로 서른여섯 점, 수채화로 마흔다섯 점입니다. 특히 생애 마지막 스무 해 동안 이 산에 매달렸습니다.",
+   "en": "From then on he painted it again and again. According to the Cleveland Museum of Art, there are thirty-six oil paintings and forty-five watercolours of the mountain, most from the last twenty years of his life.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.1
+  },
+  {
+   "ko": "이 그림은 상상으로 그린 것이 아닙니다. 세잔은 엑스에서 동쪽으로 산을 향해 가는 작은 길가에 이젤을 세웠습니다. 그가 좋아하던 자리로, 우산처럼 퍼진 소나무 두 그루 너머로 산이 우뚝 보였습니다.",
+   "en": "This view was not imagined. Cézanne set up his easel at the edge of a small road leading east from Aix towards the mountain. It was one of his favourite spots, where two umbrella pines framed the peak towering beyond.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이제 왼쪽을 보십시오. 소나무 가지 하나가 화면 왼쪽에서 뻗어 나와 하늘을 가로지릅니다.",
+   "en": "Now look to the left. A pine branch reaches out from the left edge of the canvas and stretches across the sky.",
+   "x": 0.2,
+   "y": 0.25,
+   "z": 1.45
+  },
+  {
+   "ko": "그 가지의 기울기를 따라가 보십시오. 산의 비탈과 같은 각도로 기울어 있습니다. 가까운 나무와 먼 산이 한 줄기 선으로 이어집니다.",
+   "en": "Follow the angle of that branch. It tilts at the same angle as the mountain's slope, so the nearby tree and the distant peak are joined in a single line.",
+   "x": 0.55,
+   "y": 0.3,
+   "z": 1.35
+  },
+  {
+   "ko": "산 아래쪽 풍경을 보십시오. 짧은 붓질로 놓은 색 조각들이 차곡차곡 쌓여 있습니다. 세잔은 눈앞의 풍경을 그대로 옮기기보다, 그 아래 놓인 단단한 구조를 찾으려 했습니다.",
+   "en": "Look at the landscape below the mountain. It is built from short strokes, each patch of colour laid beside the next. Rather than copying what was in front of him, Cézanne was searching for the firm structure beneath it.",
+   "x": 0.5,
+   "y": 0.7,
+   "z": 1.4
+  },
+  {
+   "ko": "세잔이 파리에서 처음 개인전을 연 것은 1895년, 쉰여섯 살 때였습니다. 크게 주목받지는 못했지만, 젊은 화가들에게는 깊은 인상을 남겼습니다.",
+   "en": "Cézanne had his first solo exhibition in Paris only in 1895, when he was fifty-six. It drew little general attention at the time, but it made a lasting impression on younger artists, and his reputation among them grew steadily over the following years.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "1902년, 세잔은 엑스 북쪽 언덕에 작업실을 지었습니다. 말년의 생트빅투아르는 대부분 이 무렵부터 그려졌고, 붓질은 더 굵어지고 색은 더 짙어졌습니다. 훗날 이 그림들이 입체주의에 길을 열었다는 평가도 있지만, 반론도 있습니다.",
+   "en": "In 1902 he built a studio on a hill just north of Aix, and most of his late views of the mountain date from then on, with bolder brushstrokes and more saturated colour. Some critics later saw these pictures as opening the way to Cubism, though others question that story.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "1906년 가을, 세잔은 들에서 그림을 그리다 폭풍우를 맞았고, 며칠 뒤 세상을 떠났습니다. 마지막까지 붓을 놓지 않은 셈입니다.",
+   "en": "In the autumn of 1906 Cézanne was caught in a storm while painting outdoors, and he died a few days later. He kept working right to the end.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 같은 산을 여든 번 넘게 그리면서도, 세잔은 매번 새로운 것을 보았습니다. 오늘 하루, 늘 보던 풍경을 처음 보듯 바라보시기 바랍니다.",
+   "en": "Step back and look once more. He painted the same mountain more than eighty times, and each time he saw something new. Today, look at a view you know well as if you were seeing it for the first time.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

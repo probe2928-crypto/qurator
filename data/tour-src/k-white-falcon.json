@@ -1,0 +1,82 @@
+{
+ "id": "k-white-falcon",
+ "segs": [
+  {
+   "ko": "세로로 긴 비단 화폭에 흰 매 한 마리가 그려져 있습니다. 조선 16세기에 그려진 족자 그림, 흰 매입니다.",
+   "en": "A single white falcon fills a tall, narrow length of silk. This is White Falcon, a hanging scroll painted in sixteenth-century Joseon Korea.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "비단에 먹과 색으로 그렸고, 족자 전체의 높이는 86센티미터, 너비는 43센티미터쯤입니다. 미국 클리블랜드 미술관이 2026년에 사들여 지금 한국실에 걸려 있습니다.",
+   "en": "It is painted in ink and colour on silk, and the whole scroll is about eighty-six centimetres high and forty-three wide. The Cleveland Museum of Art in the United States bought it in 2026, and it now hangs in the museum's Korean gallery.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "그림 속 글씨는 이 새를 완산부원군의 흰 매라고 부릅니다. 미술관은 완산부원군을 조선 초의 무신 이천우로 봅니다.",
+   "en": "The inscription calls the bird Prince Wansan's White Falcon. The museum identifies Prince Wansan as Yi Cheonwoo, a military official of the early Joseon dynasty.",
+   "x": 0.5,
+   "y": 0.35,
+   "z": 1.2
+  },
+  {
+   "ko": "이천우는 태조 이성계의 맏형 이원계의 아들, 곧 태조의 조카입니다. 젊어서부터 활쏘기와 말타기에 뛰어났고, 이성계 휘하에서 여러 번 왜구를 물리쳐 공을 세웠습니다.",
+   "en": "Yi Cheonwoo was the son of King Taejo's eldest brother, which made him a nephew of the dynasty's founder. Skilled with the bow and on horseback from a young age, he served under Yi Seonggye and fought off pirate raids again and again.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.15
+  },
+  {
+   "ko": "1398년 제1차 왕자의 난 때는 이방원을 도와 공신이 되었고, 1414년 완산부원군에 봉해졌습니다. 그리고 1417년에 세상을 떠났습니다.",
+   "en": "In the strife among the princes in 1398 he sided with Yi Bangwon, the future King Taejong, and was named a meritorious subject. In 1414 he received the title of Prince Wansan, and he died in 1417.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.1
+  },
+  {
+   "ko": "그런데 미술관은 이 그림을 1500년대 작품으로 봅니다. 이름의 주인공이 세상을 떠나고 한 세기쯤 지난 뒤입니다. 왜 그의 이름이 붙었는지는 미술관 설명에도 아직 밝혀져 있지 않습니다.",
+   "en": "Yet the museum dates the painting to the 1500s, roughly a century after the man named in it had died. Why his name was attached to this bird is a question the museum's own description leaves open.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이제 매를 가까이 보십시오. 깃털 한 올 한 올을 아주 세밀한 붓질로 차곡차곡 쌓아 올렸습니다. 새를 그리는 데 가장 많은 공을 들였습니다.",
+   "en": "Now look closely at the falcon. Its plumage has been built up feather by feather with extremely fine, controlled brushwork. This is where the painter spent the most care.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.6
+  },
+  {
+   "ko": "이번에는 매를 둘러싼 초목을 보십시오. 이쪽은 붓글씨를 쓰듯 거침없는 선으로 단숨에 그었습니다. 미술관은 이렇게 새와 식물의 붓질을 일부러 달리한 것이 16세기 중엽에서 17세기 초 조선 화조화의 특징이라고 설명합니다.",
+   "en": "Then look at the plants around the bird. These are swept in with free, rapid lines, as if written with a calligraphy brush. The museum explains that this deliberate contrast, a carefully managed bird set among expressive plants, is a hallmark of Korean bird-and-flower painting from the mid-1500s to the early 1600s.",
+   "x": 0.5,
+   "y": 0.7,
+   "z": 1.35
+  },
+  {
+   "ko": "매는 우리 땅과 인연이 깊은 새입니다. 고려 때는 매를 기르는 관청인 응방을 두었고, 원나라는 고려에 좋은 매를 바치게 했습니다. 해동청이라는 이름도 그렇게 널리 알려졌습니다.",
+   "en": "Falcons have a long history on the Korean peninsula. The Goryeo court kept an office for raising hunting hawks, and the Mongol Yuan court demanded fine Korean falcons as tribute. That is how the name haedongcheong, the blue falcon of the land east of the sea, became famous.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "옛 동아시아에서 흰 매는 곧은 성품을 지닌 사람을 상징했습니다. 그래서 왕은 공을 세운 신하에게 매 그림을 내리기도 했습니다. 조선 후기 궁중에서 새해마다 나누어 준 세화 가운데에도 매 그림이 있었습니다.",
+   "en": "In premodern East Asia the white falcon was a symbol of a person of moral integrity, so kings would present falcon paintings to meritorious officials. Even in the late Joseon period, the new year paintings handed out by the court included falcons.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.2
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 흰 매 한 마리가 오백 년 가까운 시간을 건너 바다 건너 미술관에 와 있습니다. 오늘 하루, 매처럼 곧게 자기 자리를 지켜 보시기 바랍니다.",
+   "en": "Step back and look once more. This white falcon has crossed nearly five hundred years, and an ocean, to reach a museum wall. Today, hold your own place as steadily as this falcon holds its perch.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

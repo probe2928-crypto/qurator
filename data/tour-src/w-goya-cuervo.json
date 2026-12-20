@@ -1,0 +1,82 @@
+{
+ "id": "w-goya-cuervo",
+ "segs": [
+  {
+   "ko": "한 남자가 의자에 앉아 탁자 위에 손을 얹고 있습니다. 프란시스코 고야가 1819년에 그린 돈 후안 안토니오 쿠에르보의 초상입니다.",
+   "en": "A man sits in an armchair, his hands resting on a table. This is the Portrait of Don Juan Antonio Cuervo, painted by Francisco de Goya in 1819.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로, 높이 1미터 20센티미터, 너비 87센티미터입니다. 1943년부터 미국 클리블랜드 미술관에 있습니다.",
+   "en": "It is oil on canvas, one metre twenty high and eighty-seven centimetres wide, and it has belonged to the Cleveland Museum of Art since 1943.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "쿠에르보는 신고전주의 건축가였습니다. 마드리드 산 페르난도 왕립 아카데미에서 공부했고, 훗날 그 원장이 되었습니다. 스페인의 화가와 건축가를 길러 내던 공식 기관입니다.",
+   "en": "Cuervo was a Neoclassical architect. He trained at the Royal Academy of San Fernando in Madrid, the official school for Spain's artists and architects, and later became its director.",
+   "x": 0.5,
+   "y": 0.4,
+   "z": 1.1
+  },
+  {
+   "ko": "고야는 그를 원장의 모습으로 그렸습니다. 금빛 수를 놓은 아카데미 제복이 그 자리를 말해 줍니다.",
+   "en": "Goya painted him in that role. His uniform, embroidered in gold at the collar and cuffs, marks him as a member of the academy.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.3
+  },
+  {
+   "ko": "이제 그의 손을 보십시오. 한 손에 컴퍼스를 들었고, 탁자 위에는 건물 도면이 펼쳐져 있습니다. 미술관은 이것을 그가 맡았던 마드리드 산티아고 성당 개축 도면으로 설명합니다.",
+   "en": "Now look at his hands. One holds a compass, and on the table lie the plans for a building. The museum identifies them as his design for the renovation of the Church of Santiago in Madrid.",
+   "x": 0.5,
+   "y": 0.7,
+   "z": 1.45
+  },
+  {
+   "ko": "얼굴을 가까이 보십시오. 배경은 어둡고 단순한데, 살짝 부은 듯한 얼굴은 꾸밈없이 사실적으로 그렸습니다. 공식 초상이지만 위엄보다 한 사람의 생김새가 먼저 눈에 들어옵니다.",
+   "en": "Look closely at his face. The background is dark and plain, and the slightly puffy features are painted with frank realism. This is an official portrait, yet what strikes you first is not rank but a real person's face.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 1.6
+  },
+  {
+   "ko": "왼쪽 아래 글씨를 보십시오. 왕립 아카데미 원장 돈 후안 안토니오 쿠에르보, 그의 친구 고야가, 1819년이라고 적혀 있습니다. 고야는 쿠에르보의 조카로 역시 건축가였던 티부르시오 페레스 쿠에르보의 초상도 그렸습니다.",
+   "en": "Look at the lower left. The inscription names Don Juan Antonio Cuervo, director of the Royal Academy, and says the portrait is by his friend Goya, in 1819. Goya also painted Cuervo's nephew, Tiburcio Pérez Cuervo, another architect.",
+   "x": 0.2,
+   "y": 0.8,
+   "z": 1.5
+  },
+  {
+   "ko": "1819년은 고야에게 갈림길이었습니다. 그해 2월, 일흔을 넘긴 고야는 마드리드 교외의 시골집을 샀습니다. 이전 주인의 귀가 들리지 않아 귀먹은 이의 별장이라 불리던 집입니다. 고야 자신도 1792년 병을 앓은 뒤 청력을 잃었습니다.",
+   "en": "The year 1819 was a turning point for Goya. That February, already past seventy, he bought a country house outside Madrid. It was known as the House of the Deaf Man after a previous owner, though Goya himself had lost his hearing after an illness in 1792.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "고야는 곧 궁정 생활에서 물러나 그 집으로 들어갔고, 벽에 열네 점의 어두운 그림을 그렸습니다. 이른바 검은 그림입니다. 고야 재단은 이 초상을 그의 마지막 공식 초상으로 꼽습니다.",
+   "en": "Soon he withdrew from life at court into that house and covered its walls with fourteen dark murals, the so-called Black Paintings. The Goya Foundation counts this portrait as his last official one.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "이 초상은 먼 길을 돌아왔습니다. 마드리드의 수집가에게 있다가 파리의 화상 뒤랑뤼엘의 손을 거쳤고, 미국 뉴욕을 지나 1943년 클리블랜드 미술관에 들어왔습니다.",
+   "en": "The portrait travelled a long way to reach the museum. It belonged to a collector in Madrid, passed through the hands of the Paris dealer Durand-Ruel, and crossed the Atlantic to New York before it finally entered the Cleveland Museum of Art in 1943, where it still hangs today.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 어둠으로 들어가기 직전의 고야가 친구의 얼굴만은 담담하고 정직하게 남겼습니다. 오늘 하루, 가까운 사람의 얼굴을 한 번 더 찬찬히 바라보시기 바랍니다.",
+   "en": "Step back and look once more. On the eve of his retreat into darkness, Goya recorded a friend's face calmly and honestly. Today, take a moment to look again, carefully, at the face of someone close to you.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
