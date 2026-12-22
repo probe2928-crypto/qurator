@@ -1,0 +1,82 @@
+{
+ "id": "k-kimjinwoo-bamboo",
+ "segs": [
+  {
+   "ko": "열 폭 병풍 가득 대나무 숲이 펼쳐져 있습니다. 거센 바람에 잎들이 모두 한쪽으로 쏠렸습니다. 일주 김진우가 1934년에 그린 바람 속의 대나무입니다.",
+   "en": "Across ten panels stretches a grove of bamboo, every leaf swept one way by a fierce wind. This is Bamboos in Wind, painted in 1934 by the Korean artist Kim Jin-woo, who signed himself Ilju.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "종이에 먹으로 그렸고, 한 폭의 높이는 1미터 29센티미터 남짓입니다. 2022년 미국 클리블랜드 미술관의 소장품이 되었습니다.",
+   "en": "It is ink on paper, and each panel stands almost one metre thirty high. The Cleveland Museum of Art acquired the screen in 2022.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "김진우는 1883년에 태어났습니다. 의병장 유인석의 제자였고, 서화가 김규진이 연 서화연구회에서 그림을 배워 1918년에 과정을 마쳤습니다. 사군자 가운데서도 특히 대나무를 잘 그렸습니다.",
+   "en": "Kim was born in 1883. He studied under Yu In-seok, a leader of the righteous armies that fought Japanese encroachment, and trained in painting at a calligraphy and painting society founded by Kim Gyu-jin, finishing in 1918. Of all the classic scholarly subjects, bamboo was the one he painted best.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "1919년, 그는 중국으로 건너갔습니다. 대한민국 임시정부 의정원에서 강원도 대표 의원을 지냈습니다. 1921년 귀국해 독립운동을 이어 가다 붙잡혀, 3년 동안 옥살이를 했습니다.",
+   "en": "In 1919 he went to China, where he served as a delegate for Gangwon Province in the legislative assembly of the Korean Provisional Government. He returned home in 1921 to carry on the independence struggle, was arrested, and served three years in prison.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.2
+  },
+  {
+   "ko": "이제 줄기를 보십시오. 곧게 뻗은 줄기가 창끝처럼 위로 솟습니다. 미술관은 이 줄기를 쇠창에, 날카로운 잎을 칼날에 견줍니다.",
+   "en": "Now look at the stems. They shoot upward, straight and hard, like the shafts of spears. The museum compares them to iron spears, and the sharp leaves to knives.",
+   "x": 0.45,
+   "y": 0.5,
+   "z": 1.6
+  },
+  {
+   "ko": "잎을 따라가 보십시오. 붓을 눌렀다가 빠르게 뺀 끝이 날이 선 듯 뾰족합니다. 감옥에서 나온 뒤 그의 대나무는 이렇게 창칼 같은 기세를 띠기 시작했습니다. 그는 감옥에서 그림을 스스로 깨쳤다고 말했습니다.",
+   "en": "Follow the leaves. Each stroke is pressed down and then pulled away fast, leaving a tip as sharp as a blade. It was after his release from prison that his bamboo took on this spear-and-sword energy, and Kim himself said that he had taught himself to paint in prison.",
+   "x": 0.6,
+   "y": 0.35,
+   "z": 1.8
+  },
+  {
+   "ko": "맨 왼쪽 폭의 글씨를 찾아보십시오. 1934년, 금강산인이 대숲의 집이라는 화실에서 그렸다는 뜻입니다. 금강산인은 그가 즐겨 쓴 또 다른 호입니다.",
+   "en": "Find the inscription on the far-left panel. It says the screen was painted in 1934 by the Diamond Mountain Man at his Studio of the Bamboo Forest. Diamond Mountain Man, after Korea's famous Geumgang Mountains, was another of his art names.",
+   "x": 0.06,
+   "y": 0.4,
+   "z": 2.2
+  },
+  {
+   "ko": "폭마다 도장이 두 개씩 찍혀 있습니다. 하나는 진우의 도장이고, 하나는 금강산인이라는 도장입니다. 여덟째 폭에는 맑은 바람 속 오백 칸 집의 금강산인이라는 글귀도 있습니다.",
+   "en": "Every panel carries two seals, one reading Jinwoo's seal and the other Diamond Mountain Man. On the eighth panel another line describes the Diamond Mountain Man at home in a house of five hundred rooms amid a clear wind.",
+   "x": 0.3,
+   "y": 0.82,
+   "z": 2.0
+  },
+  {
+   "ko": "미술관에 따르면 그의 그림은 독립운동 자금을 마련하는 데에도 큰 몫을 했습니다. 이 병풍은 그려진 무렵 함흥에서 한 집안에 팔렸고, 그 후손을 거쳐 미국 오하이오에서 미술관으로 왔습니다.",
+   "en": "According to the museum, his prolific output was a major part of the effort to raise funds for resistance and independence activities. This screen was sold by the artist in Hamhung to a Korean family soon after it was made, and passed down to a descendant in Ohio, who sold it to the museum.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "해방 뒤 한국전쟁이 일어난 1950년, 김진우는 서대문형무소에 갇혀 있다가 세상을 떠났습니다. 2005년 나라는 그에게 건국훈장 애족장을 추서했습니다.",
+   "en": "Korea was liberated in 1945, but in 1950, during the Korean War, Kim died while held in Seodaemun Prison in Seoul. In 2005 the Korean government posthumously awarded him the Order of Merit for National Foundation.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 바람은 거세지만 대나무는 한 그루도 꺾이지 않았습니다. 오늘 하루, 쉽게 꺾이지 않는 마음 하나를 품어 보시기 바랍니다.",
+   "en": "Step back and look once more. The wind is fierce, yet not a single stalk has snapped. Today, carry with you one conviction that will not bend so easily, whatever wind is blowing.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

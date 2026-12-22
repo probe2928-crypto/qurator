@@ -1,5 +1,422 @@
 [
  {
+  "id": "sunrise-in-paintings-10",
+  "asof": "2026.12.23",
+  "kicker": {
+   "ko": "계절·테마",
+   "en": "Season & Theme"
+  },
+  "title": {
+   "ko": "새해 첫 해를 기다리며, 해돋이를 그린 명화 10점",
+   "en": "Waiting for the First Sun: Ten Paintings of Sunrise"
+  },
+  "dek": {
+   "ko": "안개를 뚫고 오르는 해, 산마루에 걸린 새벽, 이름 하나로 미술 운동을 낳은 항구의 아침까지. 화가들이 하루의 첫 빛을 붙잡은 그림 열 점을 모았습니다.",
+   "en": "A sun breaking through sea mist, dawn caught on a mountain ridge, and a harbour morning whose title gave a whole movement its name: ten pictures in which painters tried to hold on to the first light of the day."
+  },
+  "intro": {
+   "ko": "해돋이는 그리기 가장 어려운 장면 가운데 하나입니다. 빛은 몇 분 사이에 색을 바꾸고, 해를 똑바로 보면 정작 풍경이 보이지 않습니다. 그래서 화가마다 붙잡은 것이 다릅니다. 누구는 안개에 번지는 빛을, 누구는 산과 바다 위에서 깨어나는 공간을, 누구는 해 자체를 그렸습니다.\n세 갈래로 걷습니다. 17세기 클로드에서 19세기 초 낭만주의까지, 해돋이로 이상과 신앙과 야생을 그린 그림들. 터너의 말년에서 모네와 뭉크까지, 빛 자체가 주인공이 된 그림들. 그리고 붉은 새벽의 후지산과 조선 왕의 자리 뒤에 뜬 해입니다. 한 해의 첫 해를 보러 가기 전에, 먼저 그림 속 해돋이를 만나 보시기 바랍니다.",
+   "en": "Sunrise is one of the hardest things to paint. The light changes colour within minutes, and if you look straight at the sun you lose the landscape. So every painter holds on to something different: light spreading through mist, a space waking up over mountains or sea, or the sun itself.\nWe walk in three parts: from Claude in the seventeenth century to early Romanticism, when sunrise carried ideals, faith and wilderness; from Turner's late work to Monet and Munch, when light itself became the subject; and East Asia, with Fuji blushing at dawn and the sun that stood behind the Joseon throne. Before you go out to see the first sunrise of the year, meet these ones first."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%2C%20Morgen%20im%20Riesengebirge.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Katsushika%20Hokusai%20-%20Fine%20Wind%2C%20Clear%20Morning%20%28Gaif%C5%AB%20kaisei%29%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard%20Munch%20-%20The%20Sun%20%281911%29.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "이상과 신앙과 야생의 새벽",
+     "en": "Dawn as Ideal, Faith and Wilderness"
+    },
+    "dek": {
+     "ko": "17세기 로마의 클로드부터 19세기 초 독일과 미국의 낭만주의까지, 해돋이는 이야기와 믿음을 실어 나르는 빛이었습니다.",
+     "en": "From Claude in seventeenth-century Rome to early nineteenth-century Romantics in Germany and America, the rising sun carried stories and beliefs."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "시바 여왕의 출항이 있는 항구",
+       "en": "Seaport with the Embarkation of the Queen of Sheba"
+      },
+      "artist": {
+       "ko": "클로드 로랭",
+       "en": "Claude"
+      },
+      "year": "1648",
+      "medium": {
+       "ko": "캔버스에 유채, 149.1×196.7cm",
+       "en": "Oil on canvas, 149.1 × 196.7 cm"
+      },
+      "headline": {
+       "ko": "내셔널 갤러리, 런던 · 1648",
+       "en": "The National Gallery, London · 1648"
+      },
+      "why": {
+       "ko": "솔로몬 왕을 만나러 떠나는 시바 여왕이 붉은 옷을 입고 오른쪽 계단을 내려온다. 성경 속 여왕은 낙타를 타고 사막을 건넜지만, 클로드는 그녀를 바다로 떠나보내고 화면 전체를 갓 떠오른 해의 부드러운 빛으로 채웠다. 1824년 내셔널 갤러리가 처음 사들인 그림들 가운데 하나다.",
+       "en": "Dressed in red, the Queen of Sheba descends the steps on the right, setting out to visit King Solomon. In the Bible she crosses the desert by camel; Claude sends her by sea, and bathes the whole harbour in the soft light of a sun just risen. It was among the first paintings bought for the National Gallery, in 1824."
+      },
+      "pd": true,
+      "commons": "Claude Lorrain 008.jpg",
+      "sources": [
+       {
+        "label": "The National Gallery · Seaport with the Embarkation of the Queen of Sheba",
+        "url": "https://www.nationalgallery.org.uk/paintings/claude-seaport-with-the-embarkation-of-the-queen-of-sheba"
+       },
+       {
+        "label": "Wikipedia · The Embarkation of the Queen of Sheba",
+        "url": "https://en.wikipedia.org/wiki/The_Embarkation_of_the_Queen_of_Sheba"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "안개를 뚫고 떠오르는 해",
+       "en": "Sun Rising through Vapour"
+      },
+      "artist": {
+       "ko": "J. M. W. 터너",
+       "en": "J. M. W. Turner"
+      },
+      "year": "c. 1807",
+      "medium": {
+       "ko": "캔버스에 유채, 134×179.5cm",
+       "en": "Oil on canvas, 134 × 179.5 cm"
+      },
+      "headline": {
+       "ko": "내셔널 갤러리, 런던 · 1807년 무렵",
+       "en": "The National Gallery, London · c. 1807"
+      },
+      "why": {
+       "ko": "썰물 때의 이른 아침, 어부들이 모래톱에 올라앉은 배에서 고기를 내린다. 아직 바다 안개를 걷어 내지 못한 옅은 해가 거울 같은 물에 비친다. 터너는 이 그림을 팔았다가 1827년 경매에서 더 비싼 값에 되샀고, 유언으로 내셔널 갤러리의 클로드 '항구' 곁에 걸어 달라고 남겼다.",
+       "en": "At low tide in the early morning, fishermen unload their catch from a boat stranded on the shore, while a pale sun, not yet strong enough to burn off the sea mist, is mirrored in the glassy water. Turner sold the picture, bought it back at auction in 1827 for more than he had been paid, and left it to the National Gallery on condition that it hang beside Claude's Seaport."
+      },
+      "pd": true,
+      "commons": "Joseph Mallord William Turner 049.jpg",
+      "sources": [
+       {
+        "label": "The National Gallery · Sun Rising through Vapour (NG479)",
+        "url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-sun-rising-through-vapour"
+       },
+       {
+        "label": "Wikipedia · Sun Rising through Vapour",
+        "url": "https://en.wikipedia.org/wiki/Sun_Rising_through_Vapour"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "리젠게비르게의 아침",
+       "en": "Morning on the Riesengebirge"
+      },
+      "artist": {
+       "ko": "카스파어 다비트 프리드리히",
+       "en": "Caspar David Friedrich"
+      },
+      "year": "1810–11",
+      "medium": {
+       "ko": "캔버스에 유채, 108×170cm",
+       "en": "Oil on canvas, 108 × 170 cm"
+      },
+      "headline": {
+       "ko": "프로이센 궁전·정원 재단(SPSG), 베를린 샤를로텐부르크 궁 신관 · 1810–11",
+       "en": "Prussian Palaces and Gardens Foundation (SPSG), New Pavilion, Charlottenburg Palace, Berlin · 1810–11"
+      },
+      "why": {
+       "ko": "1810년 리젠게비르게 산맥을 걸으며 바위를 스케치한 프리드리히는, 해가 떠오르는 산마루 위 십자가를 향해 한 여인이 남자를 이끌어 올리는 장면을 그렸다. 겹겹이 물러나는 안개 낀 능선 위에 신앙의 우의를 얹은 그림으로, 1811년 프로이센 왕 프리드리히 빌헬름 3세가 사들였다.",
+       "en": "After walking the Riesengebirge in 1810 and sketching its rocks, Friedrich painted dawn breaking over layered, misty ridges, with a woman helping a man up towards a cross on the summit: a landscape carrying a religious allegory. King Frederick William III of Prussia bought it in 1811."
+      },
+      "pd": true,
+      "commons": "Caspar David Friedrich, Morgen im Riesengebirge.jpg",
+      "sources": [
+       {
+        "label": "SPSG · 250 years of Caspar David Friedrich",
+        "url": "https://www.spsg.de/en/aktuelles/online-ausstellungen/250-years-of-caspar-david-friedrich"
+       },
+       {
+        "label": "Wikipedia · Morning on the Riesengebirge",
+        "url": "https://en.wikipedia.org/wiki/Morning_on_the_Riesengebirge"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "캐츠킬의 해돋이",
+       "en": "Sunrise in the Catskills"
+      },
+      "artist": {
+       "ko": "토머스 콜",
+       "en": "Thomas Cole"
+      },
+      "year": "1826",
+      "medium": {
+       "ko": "캔버스에 유채, 64.8×90.1cm",
+       "en": "Oil on canvas, 64.8 × 90.1 cm"
+      },
+      "headline": {
+       "ko": "내셔널 갤러리 오브 아트, 워싱턴 D.C. · 1826",
+       "en": "National Gallery of Art, Washington · 1826"
+      },
+      "why": {
+       "ko": "볼티모어의 수집가 로버트 길모어의 주문으로 그려 1826년 크리스마스에 볼티모어로 전해졌다. 높은 산마루에서 안개 찬 골짜기 너머로 해가 고개를 내미는 순간을, 쓰러진 나무와 바위만 있는 사람 없는 땅과 함께 담았다. 미술관은 이를 콜의 첫 본격적인 야생 풍경화이자 미국 풍경화의 전환점으로 본다.",
+       "en": "Commissioned by the Baltimore collector Robert Gilmor Jr., it was delivered to him on Christmas Day 1826. From a high ridge, the sun peeps over mountains above valleys full of mist, framed by fallen trees and rock with no trace of people. The museum calls it Cole's first fully realised wilderness painting and a pivotal work for American landscape art."
+      },
+      "pd": true,
+      "commons": "Thomas Cole, Sunrise in the Catskills, 1826, NGA 71025.jpg",
+      "sources": [
+       {
+        "label": "National Gallery of Art · Sunrise in the Catskills",
+        "url": "https://www.nga.gov/artworks/71025-sunrise-catskills"
+       },
+       {
+        "label": "Google Arts & Culture · Sunrise in the Catskills",
+        "url": "https://artsandculture.google.com/asset/sunrise-in-the-catskills-thomas-cole/jwFP6s7sKQEXDg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "빛이 주인공이 되다",
+     "en": "When Light Became the Subject"
+    },
+    "dek": {
+     "ko": "터너의 말년부터 모네와 뭉크까지, 화가들은 해돋이의 형태보다 빛과 공기 자체를 그리기 시작했습니다.",
+     "en": "From late Turner to Monet and Munch, painters began to paint light and air rather than the shapes of a sunrise."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "푸른 리기산, 해돋이",
+       "en": "The Blue Rigi, Sunrise"
+      },
+      "artist": {
+       "ko": "J. M. W. 터너",
+       "en": "J. M. W. Turner"
+      },
+      "year": "1842",
+      "medium": {
+       "ko": "종이에 수채, 29.7×45cm",
+       "en": "Watercolour on paper, 29.7 × 45 cm"
+      },
+      "headline": {
+       "ko": "테이트 브리튼, 런던 · 1842",
+       "en": "Tate Britain, London · 1842"
+      },
+      "why": {
+       "ko": "루체른 호수 너머 스위스 리기산을 하루 중 다른 시간에 그린 세 점의 완성 수채화 가운데, 해가 막 어둠을 밀어내기 직전의 푸른 새벽을 담은 그림이다. 해외 반출 위기를 맞자 2007년 테이트와 아트펀드가 모금에 나섰고, 시민들도 붓질 한 칸씩을 사는 방식으로 힘을 보태 495만 파운드에 테이트 소장품이 되었다.",
+       "en": "One of three finished watercolours showing Mount Rigi across Lake Lucerne at different times of day, this one catches the blue moment just before the sun begins to chase away the dark. When it faced export in 2007, Tate and the Art Fund launched an appeal in which members of the public could 'buy' a brushstroke, and the £4.95 million picture stayed in Britain."
+      },
+      "pd": true,
+      "commons": "Blue Rigi painting.jpg",
+      "sources": [
+       {
+        "label": "Tate · J.M.W. Turner: Three Rigis (press release)",
+        "url": "https://www.tate.org.uk/press/press-releases/jmw-turners-three-great-rigi-watercolours"
+       },
+       {
+        "label": "Art Fund · The Blue Rigi, Sunrise",
+        "url": "https://www.artfund.org/our-purpose/art-funded-by-you/the-blue-rigi-sunrise"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "노럼 성, 해돋이",
+       "en": "Norham Castle, Sunrise"
+      },
+      "artist": {
+       "ko": "J. M. W. 터너",
+       "en": "J. M. W. Turner"
+      },
+      "year": "c. 1845",
+      "medium": {
+       "ko": "캔버스에 유채, 90.8×121.9cm",
+       "en": "Oil on canvas, 90.8 × 121.9 cm"
+      },
+      "headline": {
+       "ko": "테이트 브리튼, 런던 · 1845년 무렵",
+       "en": "Tate Britain, London · c. 1845"
+      },
+      "why": {
+       "ko": "잉글랜드와 스코틀랜드의 경계인 트위드강 위 노럼 성을 새벽빛 속에 거의 녹여 버린 그림이다. 터너는 1797년 이곳을 처음 찾아 그린 뒤 평생 여러 번 되돌아왔고, 이 성을 그리며 화가의 길이 열렸다고 말했다. 말년에 완성하지 않은 채 남긴 이 그림은 1856년 터너 유증으로 나라에 들어왔다.",
+       "en": "Norham Castle, above the River Tweed on the border between England and Scotland, all but dissolves in the light of dawn. Turner first visited and drew the castle in 1797, returned to it again and again, and once said that painting it had started him on his career. Left unfinished late in his life, the canvas came to the nation with the Turner Bequest in 1856."
+      },
+      "pd": true,
+      "commons": "Joseph Mallord William Turner - Norham Castle, Sunrise - WGA23182.jpg",
+      "sources": [
+       {
+        "label": "Tate · Norham Castle, Sunrise (N01981)",
+        "url": "https://www.tate.org.uk/art/artworks/N01981"
+       },
+       {
+        "label": "Wikipedia · Norham Castle, Sunrise",
+        "url": "https://en.wikipedia.org/wiki/Norham_Castle,_Sunrise"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "인상, 해돋이",
+       "en": "Impression, Sunrise"
+      },
+      "artist": {
+       "ko": "클로드 모네",
+       "en": "Claude Monet"
+      },
+      "year": "1872",
+      "medium": {
+       "ko": "캔버스에 유채, 50×65cm",
+       "en": "Oil on canvas, 50 × 65 cm"
+      },
+      "headline": {
+       "ko": "마르모탕 모네 미술관, 파리 · 1872",
+       "en": "Musée Marmottan Monet, Paris · 1872"
+      },
+      "why": {
+       "ko": "1872년 11월 무렵 고향 르아브르의 호텔 창가에서 가을 새벽의 항구를 몇 시간 만에 그렸다. 노 젓는 배와 주황빛 해, 물에 비친 그림자는 마지막에 더해졌다. 1874년 첫 전시에서 붙인 제목 '인상'을 비평가가 비꼬아 쓰면서 '인상주의'라는 이름이 생겼다.",
+       "en": "Around November 1872 Monet painted the harbour of his home town, Le Havre, at an autumn dawn from his hotel window, in just a few hours; the rowing boats, the orange sun and its reflection were added last. At the first group show in 1874 a critic mocked its title, and the name Impressionism was born."
+      },
+      "pd": true,
+      "commons": "Claude Monet, Impression, soleil levant.jpg",
+      "sources": [
+       {
+        "label": "Musée Marmottan Monet · Impression, soleil levant",
+        "url": "https://www.marmottan.fr/en/notice/4014/"
+       },
+       {
+        "label": "Wikipedia · Impression, Sunrise",
+        "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "태양",
+       "en": "The Sun"
+      },
+      "artist": {
+       "ko": "에드바르 뭉크",
+       "en": "Edvard Munch"
+      },
+      "year": "1911",
+      "medium": {
+       "ko": "캔버스에 유채, 455×780cm",
+       "en": "Oil on canvas, 455 × 780 cm"
+      },
+      "headline": {
+       "ko": "오슬로 대학교 대강당(아울라), 오슬로 · 1911",
+       "en": "University Aula, University of Oslo · 1911"
+      },
+      "why": {
+       "ko": "남노르웨이 섬들 위로 솟는 태양이 화면 밖까지 빛줄기를 뻗는다. 크라게뢰의 야외 작업실에서 실물 크기 시안을 그렸던 뭉크는 1911년 대학 강당 벽화 공모에서 거절당하자 곧바로 이 마지막 판을 새로 그렸다. 여론이 돌아서 1916년 열한 점의 그림이 강당에 걸렸다. 지금도 처음 그려진 자리에 걸린 유일한 뭉크 그림들이다.",
+       "en": "A sun rising over a southern Norwegian archipelago throws its rays out to the canvases on either side. Munch had worked on full-size drafts in his outdoor studio at Kragerø; when the university turned down his designs for its new festival hall in 1911, he at once began this final version. Public opinion swung his way, and in 1916 all eleven paintings were hung in the Aula. They are the only Munch paintings still in the place they were made for."
+      },
+      "pd": true,
+      "commons": "Edvard Munch - The Sun (1911).jpg",
+      "sources": [
+       {
+        "label": "University of Oslo · The Sun",
+        "url": "https://www.uio.no/english/about/culture/art/aula/the-sun.html"
+       },
+       {
+        "label": "eMunch · The Aula Decorations",
+        "url": "https://www.emunch.no/commentEnglish.xhtml?id=co-eng2"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "동쪽의 해",
+     "en": "The Sun in the East"
+    },
+    "dek": {
+     "ko": "일본의 판화와 조선의 궁중 병풍에서, 해는 풍경이자 상징이었습니다.",
+     "en": "In a Japanese print and a Joseon palace screen, the sun is both landscape and symbol."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "개풍쾌청(붉은 후지)",
+       "en": "Fine Wind, Clear Morning (Red Fuji)"
+      },
+      "artist": {
+       "ko": "가쓰시카 호쿠사이",
+       "en": "Katsushika Hokusai"
+      },
+      "year": "c. 1830–32",
+      "medium": {
+       "ko": "목판화, 종이에 먹과 채색, 25.4×37.8cm",
+       "en": "Woodblock print; ink and colour on paper, 25.4 × 37.8 cm"
+      },
+      "headline": {
+       "ko": "'후가쿠 36경' 연작 · 메트로폴리탄 미술관 등 · 1830–32년 무렵",
+       "en": "Thirty-six Views of Mount Fuji · The Metropolitan Museum of Art and others · c. 1830–32"
+      },
+      "why": {
+       "ko": "후지산은 초가을 새벽에 붉게 물든다고 한다. 호쿠사이는 사람 하나 없이 붉은 산과 흰 구름 무늬, 산자락의 작은 초록 삼각형 나무들만으로 그 순간을 판화에 새겼다. 여러 장이 찍혀 세계 여러 미술관에 남아 있다.",
+       "en": "Mount Fuji is said to blush red at dawn in early autumn. Hokusai captured the moment in a print with no people at all: a red mountain, a pattern of white clouds and trees reduced to tiny green triangles at its foot. Many impressions survive in museums around the world."
+      },
+      "pd": true,
+      "commons": "Katsushika Hokusai - Fine Wind, Clear Morning (Gaifū kaisei) - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "The Met · South Wind, Clear Sky (Red Fuji)",
+        "url": "https://www.metmuseum.org/art/collection/search/55736"
+       },
+       {
+        "label": "Wikipedia · Fine Wind, Clear Morning",
+        "url": "https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "창덕궁 인정전 일월오봉도 병풍",
+       "en": "Screen of the Sun, Moon and Five Peaks from Injeongjeon, Changdeokgung"
+      },
+      "artist": {
+       "ko": "조선 궁중 화원",
+       "en": "Joseon court painters"
+      },
+      "year": "조선 · Joseon dynasty",
+      "medium": {
+       "ko": "병풍, 247.7×438.2cm",
+       "en": "Folding screen, 247.7 × 438.2 cm"
+      },
+      "headline": {
+       "ko": "국립고궁박물관, 서울 · 조선",
+       "en": "National Palace Museum of Korea, Seoul · Joseon dynasty"
+      },
+      "why": {
+       "ko": "다섯 봉우리 위로 해와 달이 함께 뜨고, 소나무와 폭포, 물결이 좌우로 짝을 이룬다. 조선 궁궐 정전의 어좌 뒤에 놓여 왕의 존재를 나타낸 그림으로, 학자들은 그 뿌리를 왕의 덕을 '날마다 떠오르는 해'에 빗댄 시경의 시에서 찾기도 한다. 창덕궁 인정전에 있던 이 병풍은 6년의 보존 처리를 마치고 2025년 11월 박물관 궁중서화실에서 처음 공개되었다.",
+       "en": "The sun and the moon hang together above five peaks, with pines, waterfalls and waves arranged in mirror image. Set behind the throne in the main hall of every Joseon palace, the screen stood for the king himself; some scholars trace it to a poem in the Book of Songs that likens a ruler's virtue to the sun rising every morning. This screen from Injeongjeon Hall went on show for the first time in the museum's court painting gallery in November 2025, after six years of conservation."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 일월오봉도",
+        "url": "https://encykorea.aks.ac.kr/Article/E0047296"
+       },
+       {
+        "label": "연합뉴스(다음) · 국립고궁박물관, 창덕궁 일월오봉도 공개 (2025.11.10)",
+        "url": "https://v.daum.net/v/20251110090230772"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품의 연도·재료·크기·소장처는 소장처 자료와 백과사전·언론 등 두 곳 이상을 대조했습니다(2026년 12월 23일 기준). 모네 〈인상, 해돋이〉의 크기는 자료마다 달라(위키백과 48×63cm) 마르모탕 모네 미술관 표기를 따랐습니다. 터너 〈안개를 뚫고 떠오르는 해〉는 내셔널 갤러리가 '1807년 이전', 위키백과가 1807년으로 적어 '1807년 무렵'으로 표기했습니다. 호쿠사이의 판화는 같은 판으로 여러 장이 찍혀 대표 소장처로 메트로폴리탄 미술관을 적었습니다. 일월오봉도 병풍은 제작 연대가 확인되지 않아 '조선'으로만 적었고, 커먼즈에서 이 병풍만 찍은 파일을 확인하지 못해 글 카드로 보여 드립니다. 공식 한국어 제목이 없는 작품명은 QURATOR가 옮겼습니다. 나머지 이미지는 모두 퍼블릭 도메인 작품의 위키미디어 커먼즈 파일입니다.",
+   "en": "Every date, medium, size and location was checked against at least two sources, including the holding institution and encyclopedias or news reports (as of 23 December 2026). Sources differ on the size of Monet's Impression, Sunrise (Wikipedia gives 48 × 63 cm); we follow the Musée Marmottan Monet. Turner's Sun Rising through Vapour is dated 'before 1807' by the National Gallery and 1807 by Wikipedia, so we give c. 1807. Hokusai's print survives in many impressions; we name The Met as one representative collection. The Injeongjeon screen is undated, so we give only 'Joseon dynasty', and as we could not confirm a Commons file of this screen alone it appears as a text card. Where no official Korean title exists, the translation is QURATOR's. All other images are Wikimedia Commons files of public-domain works."
+  }
+ },
+ {
   "id": "italian-renaissance-twelve",
   "asof": "2026.12.21",
   "kicker": {
