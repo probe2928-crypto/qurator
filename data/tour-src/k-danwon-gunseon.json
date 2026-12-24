@@ -1,0 +1,82 @@
+{
+ "id": "k-danwon-gunseon",
+ "segs": [
+  {
+   "ko": "산도, 하늘도, 땅도 없습니다. 빈 종이 위를 사람들이 줄지어 걸어갑니다. 조선 후기의 화가 김홍도가 그린 군선도, 곧 신선들의 무리를 그린 그림입니다.",
+   "en": "There are no mountains, no sky and no ground. Across bare paper, a line of figures walks on. This is Gunseondo, a gathering of immortals, painted by the late Joseon master Kim Hong-do.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "종이에 먹과 옅은 색으로 그렸고, 높이는 132.8센티미터, 길이는 5미터 75센티미터가 넘습니다. 원래는 여덟 폭을 하나로 이어 붙인 병풍이었지만, 지금은 세 개의 족자로 나뉘어 있습니다.",
+   "en": "It is painted in ink and light colour on paper, 132.8 centimetres high and more than five and a half metres long. It was first mounted as a continuous eight-panel folding screen; today it is divided into three hanging scrolls.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "그림 끝 아래쪽에는 병신년 봄에 그렸다는 글과 김홍도의 자인 사능이 적혀 있고, 그 아래에 김홍도인과 사능이라는 두 도장이 찍혀 있습니다. 병신년은 1776년, 김홍도가 서른한 살 되던 해입니다.",
+   "en": "Near the bottom, at the end of the composition, he wrote that it was painted in the spring of the byeongsin year, with his courtesy name Saneung, and added two seals reading Kim Hong-do and Saneung. The byeongsin year was 1776, when Kim was thirty-one.",
+   "x": 0.5,
+   "y": 0.78,
+   "z": 1.6
+  },
+  {
+   "ko": "신선들은 모두 왼쪽을 향해 걸어갑니다. 열 명, 여섯 명, 세 명씩 세 무리로 모두 열아홉 명입니다. 이들은 서쪽 곤륜산의 여신 서왕모가 여는 잔치에 가기 위해 약수라는 강을 건너는 중이라고 풀이됩니다.",
+   "en": "Every figure moves to the left, in three groups of ten, six and three: nineteen in all. They are usually read as crossing the Weak Water on their way to the banquet held by the Queen Mother of the West in the Kunlun mountains.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "오른쪽, 행렬의 맨 뒤를 보십시오. 외뿔소를 탄 노인은 노자로 여겨집니다. 그 곁에는 두건을 쓴 종리권과 붓을 든 문창이 함께 걷는 것으로 보입니다.",
+   "en": "Look to the right, at the rear of the procession. The old man riding an ox with a single horn is thought to be Laozi. Beside him seem to walk Zhongli Quan in his headcloth and Wenchang holding a brush.",
+   "x": 0.82,
+   "y": 0.5,
+   "z": 1.8
+  },
+  {
+   "ko": "가운데 무리로 옮겨 가 보십시오. 흰 당나귀를 거꾸로 탄 장과로, 딱따기를 치는 조국구, 복숭아를 든 동방삭 같은 신선들이 보입니다. 다만 백과사전은 신선 하나하나의 이름을 단정할 수는 없다고 덧붙입니다.",
+   "en": "Move on to the middle group. Here we seem to find Zhang Guolao riding his white donkey backwards, Cao Guojiu striking his clappers, and Dongfang Shuo holding a peach. Even so, the encyclopedia adds that no single name can be fixed for certain.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.8
+  },
+  {
+   "ko": "맨 앞, 왼쪽에는 연꽃 가지를 든 하선고와 꽃바구니를 멘 마고가 행렬을 이끄는 것으로 보입니다. 왼쪽으로 갈수록 사람 수가 줄어, 행렬이 화면 밖으로 빠져나가는 듯한 느낌을 줍니다.",
+   "en": "At the front, on the left, He Xiangu with her lotus stem and Magu with her flower basket appear to lead the way. The groups grow smaller towards the left, so the procession seems to be slipping out of the picture.",
+   "x": 0.2,
+   "y": 0.5,
+   "z": 1.8
+  },
+  {
+   "ko": "이제 선을 보십시오. 옷 주름은 굵고 빠른 붓질로 단숨에 그었고, 꺾이는 곳마다 힘이 실려 있습니다. 옷은 주로 옅은 푸른빛, 얼굴은 짙은 갈색이고, 호리병과 꽃, 복숭아에만 연분홍을 살짝 얹었습니다.",
+   "en": "Now look at the line. The folds of the robes are drawn with bold, rapid strokes, with force wherever they turn. The robes are mostly pale blue and the faces dark brown, and only the gourds, the flowers, the donkey's saddle and the peach are touched with a little pale pink.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 2.2
+  },
+  {
+   "ko": "김홍도는 배경을 모두 지웠습니다. 구름도 물결도 없이 인물만 남기니, 보는 사람의 눈은 오로지 몸짓과 표정을 따라가게 됩니다. 신선들이 서로 돌아보고 이야기하는 모습에서 씨름과 서당을 그린 풍속화가의 눈길이 느껴집니다.",
+   "en": "Kim left out the background entirely. With no clouds and no waves, only the figures remain, and our eyes follow nothing but their gestures and faces. In the way the immortals turn to one another and talk, we can sense the same eye that later painted wrestlers and village schoolrooms.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.3
+  },
+  {
+   "ko": "훗날 조희룡은 김홍도가 특히 신선을 잘 그렸다고 적었습니다. 이 그림은 1971년 국보로 지정되었고, 지금은 서울의 삼성미술관 리움에 있습니다.",
+   "en": "The later writer Jo Hui-ryong recorded that Kim was especially good at painting immortals. This work was designated a National Treasure in 1971 and is now in the Leeum Museum of Art in Seoul.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 아무것도 없는 종이 위에서 열아홉 신선이 이백오십 년째 잔치를 향해 걷고 있습니다. 오늘, 가고 싶은 곳을 향해 한 걸음 내디뎌 보시기 바랍니다.",
+   "en": "Step back and look again. On empty paper, nineteen immortals have been walking towards their banquet for two hundred and fifty years. Today, take one step towards somewhere you have been wanting to go.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

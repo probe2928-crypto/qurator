@@ -1,0 +1,75 @@
+{
+ "id": "w-sargent-madamex",
+ "segs": [
+  {
+   "ko": "검은 드레스를 입은 여인이 탁자를 짚고 서서, 얼굴을 옆으로 돌렸습니다. 우리를 보지 않습니다. 미국 화가 존 싱어 사전트의 마담 X입니다.",
+   "en": "A woman in a black gown stands with one hand on a table, her face turned away to the side. She does not look at us. This is Madame X, by the American painter John Singer Sargent.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "캔버스에 유채로 그렸고, 높이가 2미터 8센티미터를 넘는 실물보다 큰 그림입니다. 1883년에서 1884년 사이에 그렸고, 1916년부터 뉴욕 메트로폴리탄 미술관에 있습니다.",
+   "en": "It is oil on canvas and more than two metres high, a larger-than-life portrait. It was painted in 1883 and 1884, and has belonged to The Metropolitan Museum of Art in New York since 1916.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "모델은 비르지니 아멜리 아베뇨 고트로입니다. 1859년 미국 루이지애나에서 태어나 파리로 건너왔고, 프랑스 은행가 피에르 고트로와 결혼했습니다. 미술관은 사전트가 이 그림에서 그녀의 남다른 멋을 한껏 강조했다고 봅니다.",
+   "en": "The sitter was Virginie Amélie Avegno Gautreau. Born in Louisiana in 1859, she moved to Paris and married the French banker Pierre Gautreau. The museum notes that Sargent set out to emphasise her singular style.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "얼굴로 다가가 보십시오. 사전트는 오뚝한 코와 턱선이 가장 잘 드러나도록 옆얼굴을 그렸습니다. 피부는 거의 분을 바른 듯 창백하게 빛나, 검은 드레스와 날카롭게 맞섭니다.",
+   "en": "Move in close to her face. Sargent painted her in profile, to show off the line of her nose and chin. Her skin has an almost powdered pallor that stands out sharply against the black gown.",
+   "x": 0.55,
+   "y": 0.2,
+   "z": 2.4
+  },
+  {
+   "ko": "이제 어깨를 보십시오. 드레스를 받치는 가는 금빛 끈이 어깨 위에 단단히 걸려 있습니다. 그런데 처음에는 그렇지 않았습니다. 사전트는 원래 오른쪽 어깨끈이 흘러내린 모습으로 그렸습니다.",
+   "en": "Now look at her shoulders. Thin jewelled straps hold up the gown, set firmly in place. But it was not always so: Sargent first painted the right strap slipping down off her shoulder.",
+   "x": 0.42,
+   "y": 0.3,
+   "z": 2.0
+  },
+  {
+   "ko": "1884년 파리 살롱에 이 그림이 걸리자 소동이 일었습니다. 그림은 칭찬보다 조롱을 더 많이 받았고, 이름 대신 별표로 가린 제목도 소용이 없었습니다. 고트로와 어머니는 그림을 전시에서 내려 달라고 요청했지만, 사전트는 거절했습니다.",
+   "en": "When the portrait was hung at the Paris Salon of 1884 it caused an uproar, a real scandal. It drew more ridicule than praise, and a title that hid her name behind asterisks did not help. Gautreau and her mother asked for it to be taken down; Sargent refused.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "살롱이 끝난 뒤, 사전트는 흘러내린 끈을 어깨 위로 고쳐 그렸습니다. 같은 자세를 그린 미완성 그림 한 점이 런던 테이트에 남아 있는데, 그 그림에서는 어깨끈이 끝내 정해지지 않은 채입니다.",
+   "en": "After the Salon closed, Sargent repainted the strap up on her shoulder. An unfinished version of the same pose survives at Tate in London, and in it the position of the right strap was never resolved.",
+   "x": 0.42,
+   "y": 0.3,
+   "z": 1.6
+  },
+  {
+   "ko": "이 소동은 사전트가 파리를 떠나 런던으로 옮겨 평생 그곳에 머무른 데에도 영향을 주었을 것으로 여겨집니다. 그는 런던에서 초상화가로 큰 성공을 거두었지만, 이 그림만은 팔지 않고 작업실에 걸어 두었습니다.",
+   "en": "The uproar may well have played a part in Sargent's decision to leave Paris for London, where he stayed for the rest of his life. He became hugely successful there as a portrait painter, but this picture he kept, hanging in his studio.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "그리고 서른 해가 넘게 흐른 1916년 1월, 사전트는 미술관에 편지를 썼습니다. 아마 내가 그린 것 중 최고일 것이라고. 고트로는 한 해 전에 세상을 떠났고, 사전트는 그녀의 이름을 쓰지 말아 달라고 부탁했습니다. 그래서 그림의 이름이 마담 X가 되었습니다.",
+   "en": "More than thirty years later, in January 1916, Sargent wrote to the museum: I suppose it is the best thing I have done. Gautreau had died the year before, and he asked that her name not be used. And so the painting became Madame X.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 검은 드레스와 하얀 피부, 돌린 얼굴. 한때 화가를 파리에서 떠나게 한 그림이 지금은 미술관에서 가장 사랑받는 초상화 가운데 하나입니다. 오늘, 남의 시선보다 내 마음이 먼저인 선택을 하나 해 보시기 바랍니다.",
+   "en": "Step back and look again: the black gown, the white skin, the turned profile. The picture that once helped drive its painter out of Paris is now one of the museum's best-loved portraits. Today, make one choice that puts your own judgement before other people's eyes.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

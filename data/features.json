@@ -1,5 +1,459 @@
 [
  {
+  "id": "blake-200-eleven",
+  "asof": "2026.12.25",
+  "kicker": {
+   "ko": "한 작가 깊이 읽기",
+   "en": "Artist in Depth"
+  },
+  "title": {
+   "ko": "서거 200주년을 앞두고, 윌리엄 블레이크 11점",
+   "en": "Before the Bicentenary: William Blake in Eleven Works"
+  },
+  "dek": {
+   "ko": "시인이자 판화가, 그리고 환영을 본 화가. 2027년 8월 12일이면 블레이크가 세상을 떠난 지 꼭 200년입니다. 손으로 칠한 시집부터 침대에서 칠한 마지막 한 장까지, 그의 그림 열한 점을 따라갑니다.",
+   "en": "Poet, printmaker and painter of visions. On 12 August 2027 it will be exactly two hundred years since William Blake died. From hand-coloured books of poems to the last sheet he coloured in bed, we follow him through eleven works."
+  },
+  "intro": {
+   "ko": "윌리엄 블레이크는 1757년 11월 28일 런던에서 태어나 1827년 8월 12일 런던에서 세상을 떠났습니다. 평생 판화 기술자로 생계를 꾸렸고, 1809년 형의 집에서 연 단 한 번의 개인전은 혹평 한 편만 남겼습니다. 그는 런던 번힐 필즈의 공동묘지에 묻혔고, 웨스트민스터 사원에 흉상이 놓인 것은 1957년의 일입니다. 영국 블레이크 협회는 서거 200주년인 2027년을 맞아 세계 곳곳의 전시와 행사를 #Blake200으로 모으고 있습니다.\n세 갈래로 걷습니다. 시와 그림을 한 판에 새기고 손으로 칠한 판화가 블레이크, 성경과 환영을 그리며 홀로 섰던 화가 블레이크, 그리고 욥과 단테에 매달린 마지막 몇 해입니다. 열한 점 가운데 여덟 점이 테이트에 있고, 그중 다섯 점은 1939년과 1948년 수집가 W. 그레이엄 로버트슨이 기증한 것입니다. 살아서는 외면받았던 화가가 어떻게 지금의 블레이크가 되었는지, 그림으로 따라가 보시기 바랍니다.",
+   "en": "William Blake was born in London on 28 November 1757 and died there on 12 August 1827. He earned his living as a commercial engraver all his life, and his one solo exhibition, held in his brother's house in 1809, brought a single, scathing review. He was buried at Bunhill Fields in London; his bust only arrived in Westminster Abbey in 1957. For the bicentenary of his death in 2027, the Blake Society is gathering exhibitions and events around the world under #Blake200.\nWe walk in three parts: Blake the printmaker, who etched poems and pictures on one plate and coloured them by hand; Blake the painter of scripture and visions, who stood alone; and the last years, given to Job and to Dante. Eight of the eleven works are at the Tate; five of those were given by the collector W. Graham Robertson in 1939 and 1948. Follow the pictures to see how a painter ignored in his lifetime became the Blake we know."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Newton-WilliamBlake.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20The%20Ghost%20of%20a%20Flea%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20-%20Nebuchadnezzar%20%28Tate%20Britain%29.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/William%20Blake%20%281757-1827%29%20-%20The%20Spiritual%20Form%20of%20Nelson%20Guiding%20Leviathan%20-%20N03006%20-%20Tate.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "찍고, 칠한 그림",
+     "en": "Printed, then Painted"
+    },
+    "dek": {
+     "ko": "블레이크는 시와 그림을 한 판에 새겨 찍고 한 장씩 손으로 칠했습니다. 1795년에는 같은 방법으로 큰 채색 판화 열두 점을 만들었습니다.",
+     "en": "Blake etched poems and pictures on one plate and coloured every sheet by hand. In 1795 he used the same method for twelve large colour prints."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "호랑이 (『순수와 경험의 노래』 중)",
+       "en": "The Tyger (Songs of Innocence and of Experience)"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1794 (printed c. 1825)",
+      "medium": {
+       "ko": "볼록 부식 동판, 수채·금박 채색, 15.7×14.1cm",
+       "en": "Relief etching with watercolour and shell gold, 15.7 × 14.1 cm"
+      },
+      "headline": {
+       "ko": "메트로폴리탄 미술관, 뉴욕 · 1794년 작, 1825년 무렵 인쇄",
+       "en": "The Metropolitan Museum of Art, New York · 1794, printed c. 1825"
+      },
+      "why": {
+       "ko": "블레이크는 시와 그림을 한 동판에 함께 새겨 찍고, 한 장씩 손으로 색을 입혔다. 그래서 같은 시도 판본마다 색이 다르다. 그가 찍은 『순수와 경험의 노래』 합본은 스물네 부뿐이고, 이 장은 1825년 무렵 젊은 화가 에드워드 캘버트를 위해 만든 판본에서 나왔다. 1917년 메트로폴리탄 미술관 판화부가 처음 사들인 작품이기도 하다.",
+       "en": "Blake etched words and images together on a single copper plate, printed them, and coloured each sheet by hand, so the same poem looks different in every copy. He made only twenty-four copies of the combined Songs of Innocence and of Experience; this sheet comes from one prepared around 1825 for the young painter Edward Calvert. In 1917 it was the first purchase of The Met's new Department of Prints."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "The Met · Songs of Experience: The Tyger (17.10.42)",
+        "url": "https://www.metmuseum.org/art/collection/search/347983"
+       },
+       {
+        "label": "The Morgan Library & Museum · The Tyger, Copy K",
+        "url": "https://www.themorgan.org/collection/William-Blakes-World/201"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "뉴턴",
+       "en": "Newton"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1795–c. 1805",
+      "medium": {
+       "ko": "채색 판화, 잉크·수채, 46×60cm",
+       "en": "Colour print, ink and watercolour on paper, 46 × 60 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1795–1805년 무렵",
+       "en": "Tate, London · 1795–c. 1805"
+      },
+      "why": {
+       "ko": "바위에 걸터앉은 벌거벗은 뉴턴이 컴퍼스로 종이 위에 도형을 그린다. 등 뒤의 바위는 색과 무늬로 살아 움직이는데, 그는 눈앞의 도형에만 몰두해 있다. 흔히 상상력 없는 과학적 이성은 모자라다는 블레이크의 생각을 담은 그림으로 읽힌다. 1795년에 시작한 대형 채색 판화 열두 점 가운데 하나다.",
+       "en": "Naked on a rock, Newton bends over a diagram with a pair of compasses. The rock behind him teems with colour and texture, yet he sees only the figure on the page. It is usually read as Blake's view that scientific reason is not enough without imagination. It belongs to a set of twelve large colour prints that Blake began in 1795."
+      },
+      "pd": true,
+      "commons": "Newton-WilliamBlake.jpg",
+      "sources": [
+       {
+        "label": "Tate · Newton (N05058)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-newton-n05058"
+       },
+       {
+        "label": "Eclectic Light · Tyger's eye 5: The large prints, 1795",
+        "url": "https://eclecticlight.co/2016/11/26/tygers-eye-the-paintings-of-william-blake-5-the-large-prints-1795/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "느부갓네살",
+       "en": "Nebuchadnezzar"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1795–c. 1805",
+      "medium": {
+       "ko": "채색 판화, 잉크·수채, 54.3×72.5cm",
+       "en": "Colour print, ink and watercolour on paper, 54.3 × 72.5 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1795–1805년 무렵",
+       "en": "Tate, London · 1795–c. 1805"
+      },
+      "why": {
+       "ko": "구약 다니엘서에서 교만한 바빌론 왕은 들짐승처럼 풀을 먹는 벌을 받는다. 블레이크는 네 발로 기는 왕을 그렸다. 손톱은 짐승의 발톱이 되어 가고, 크게 뜬 눈만 사람의 것으로 남았다. 『뉴턴』과 짝을 이루듯 같은 해의 판화 연작에 속하며, 1939년 W. 그레이엄 로버트슨이 두 점을 함께 테이트에 기증했다.",
+       "en": "In the Book of Daniel, the proud king of Babylon is driven out to eat grass like the beasts. Blake shows him crawling on all fours, his nails turning into claws; only his staring eyes are still human. It belongs to the same series of colour prints as Newton, and W. Graham Robertson gave both to the Tate in 1939."
+      },
+      "pd": true,
+      "commons": "William Blake - Nebuchadnezzar (Tate Britain).jpg",
+      "sources": [
+       {
+        "label": "Tate · Nebuchadnezzar (N05059)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-nebuchadnezzar-n05059"
+       },
+       {
+        "label": "Eclectic Light · Tyger's eye 5: The large prints, 1795",
+        "url": "https://eclecticlight.co/2016/11/26/tygers-eye-the-paintings-of-william-blake-5-the-large-prints-1795/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "아담을 창조하는 엘로힘",
+       "en": "Elohim Creating Adam"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1795–c. 1805",
+      "medium": {
+       "ko": "채색 판화, 잉크·수채, 43.1×53.6cm",
+       "en": "Colour print, ink and watercolour on paper, 43.1 × 53.6 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1795–1805년 무렵",
+       "en": "Tate, London · 1795–c. 1805"
+      },
+      "why": {
+       "ko": "날개 달린 신이 땅에 누운 아담 위로 몸을 숙인다. 창세기의 창조 장면이지만, 기쁨보다 고통이 앞선다. 아담의 다리에는 뱀이 아닌 커다란 벌레가 감겨 있다. 블레이크에게 육체를 입는 일은 축복이기보다 무거운 짐이었다. 이 장면은 지금 남아 있는 인쇄본이 이 한 장뿐이다.",
+       "en": "A winged god bends low over Adam, who lies stretched on the ground. The scene comes from Genesis, but pain outweighs joy: around Adam's leg coils a great worm, not a serpent. For Blake, taking on a body was more burden than blessing. This is the only surviving impression of the design."
+      },
+      "pd": true,
+      "commons": "William Blake - Elohim Creating Adam - WGA2219.jpg",
+      "sources": [
+       {
+        "label": "Tate · Elohim Creating Adam (N05055)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-elohim-creating-adam-n05055"
+       },
+       {
+        "label": "Eclectic Light · Tyger's eye 5: The large prints, 1795",
+        "url": "https://eclecticlight.co/2016/11/26/tygers-eye-the-paintings-of-william-blake-5-the-large-prints-1795/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "연민",
+       "en": "Pity"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "c. 1795",
+      "medium": {
+       "ko": "채색 판화, 잉크·수채, 42.5×53.9cm",
+       "en": "Colour print, ink and watercolour on paper, 42.5 × 53.9 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1795년 무렵",
+       "en": "Tate, London · c. 1795"
+      },
+      "why": {
+       "ko": "『맥베스』에서 맥베스는 '연민'이 갓난아기처럼, 하늘의 천사가 바람을 타고 오듯 퍼질 것이라 말한다. 블레이크는 이 비유를 글자 그대로 그렸다. 보이지 않는 말을 눈에 보이는 장면으로 바꾼 것이다. 누운 여인 위로 말을 탄 천사가 갓난아기를 받아 든다. 메트로폴리탄 미술관에도 다른 인쇄본이 있지만, 테이트 본이 유일하게 완성된 판본으로 꼽히기도 한다.",
+       "en": "In Macbeth, Macbeth imagines pity like a naked new-born babe and heaven's cherubim riding the winds. Blake painted the simile literally, turning words that cannot be seen into a scene that can: above a woman lying still, an angel on horseback catches up a new-born child. Another impression is at The Met, but the Tate's is sometimes described as the only finished one."
+      },
+      "pd": true,
+      "commons": "Pity by William Blake 1795.jpg",
+      "sources": [
+       {
+        "label": "Tate · Pity (N05062)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-pity-n05062"
+       },
+       {
+        "label": "Wikipedia · Pity (William Blake)",
+        "url": "https://en.wikipedia.org/wiki/Pity_(William_Blake)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "성경과 환영, 홀로 선 화가",
+     "en": "Scripture, Visions, and a Painter Alone"
+    },
+    "dek": {
+     "ko": "후원자 몇 사람을 빼면 알아주는 이가 없던 시절, 블레이크는 요한계시록의 용과 영웅의 '영적 형상', 그리고 눈앞에 나타난 유령을 그렸습니다.",
+     "en": "With few admirers beyond a handful of patrons, Blake painted the dragon of Revelation, the 'spiritual forms' of heroes, and the ghosts that appeared before him."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "거대한 붉은 용과 태양을 입은 여인",
+       "en": "The Great Red Dragon and the Woman Clothed with the Sun"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "c. 1803–05",
+      "medium": {
+       "ko": "종이에 검은 잉크·수채, 43.7×34.8cm",
+       "en": "Black ink and watercolour on paper, 43.7 × 34.8 cm"
+      },
+      "headline": {
+       "ko": "브루클린 미술관, 뉴욕 · 1803–05년 무렵",
+       "en": "Brooklyn Museum, New York · c. 1803–05"
+      },
+      "why": {
+       "ko": "요한계시록 12장, 해를 옷으로 입은 여인 앞에 일곱 머리의 붉은 용이 날개를 펼친다. 블레이크가 그린 용 그림 네 점 가운데 용의 등이 화면을 꽉 채운 것은 이 한 점뿐이라, 우리는 괴물의 뒤에서 여인을 내려다보게 된다. 미술관에 따르면 이 구도는 블레이크가 1791년 헨리 푸젤리의 그림을 책 삽화로 새기면서 익힌 것에서 빌려 왔다.",
+       "en": "In Revelation 12, a seven-headed red dragon spreads its wings before a woman clothed with the sun. Of Blake's four dragon pictures this is the only one in which the beast's back fills the sheet, so we look down on the woman from behind the monster. According to the museum, the composition borrows from a book illustration after Henry Fuseli that Blake engraved in 1791."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Brooklyn Museum · The Great Red Dragon and the Woman Clothed with the Sun (15.368)",
+        "url": "https://www.brooklynmuseum.org/objects/4368"
+       },
+       {
+        "label": "Wikipedia · The Great Red Dragon paintings",
+        "url": "https://en.wikipedia.com/wiki/The_Great_Red_Dragon_Paintings"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "리바이어던을 이끄는 넬슨의 영적 형상",
+       "en": "The Spiritual Form of Nelson Guiding Leviathan"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "c. 1805–09",
+      "medium": {
+       "ko": "캔버스에 템페라, 76.2×62.5cm",
+       "en": "Tempera on canvas, 76.2 × 62.5 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1805–09년 무렵",
+       "en": "Tate, London · c. 1805–09"
+      },
+      "why": {
+       "ko": "트라팔가르 해전의 영웅 넬슨이 후광을 두르고 서 있고, 그 둘레를 거대한 바다 괴물이 감아 돈다. 괴물의 몸에는 세상의 민족들이 휘감겨 있다. 1809년 블레이크는 소호의 형 집에서 단 열여섯 점으로 처음이자 마지막 개인전을 열었고 이 그림도 걸었다. 신문 리뷰는 『이그재미너』의 한 편뿐이었고, 그마저 혹평이었다.",
+       "en": "Nelson, the hero of Trafalgar, stands haloed while a vast sea monster coils around him, the nations of the earth caught in its folds. Blake showed it in 1809 in his first and only solo exhibition: just sixteen works, hung in his brother's house in Soho. It drew a single published review, by Robert Hunt in The Examiner, and a savage one."
+      },
+      "pd": true,
+      "commons": "William Blake (1757-1827) - The Spiritual Form of Nelson Guiding Leviathan - N03006 - Tate.jpg",
+      "sources": [
+       {
+        "label": "Tate · The Spiritual Form of Nelson Guiding Leviathan (N03006)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-the-spiritual-form-of-nelson-guiding-leviathan-n03006"
+       },
+       {
+        "label": "Smarthistory · Blake, The spiritual form of Nelson guiding Leviathan",
+        "url": "https://smarthistory.org/blake-the-spiritual-form-of-nelson-guiding-leviathan"
+       },
+       {
+        "label": "Tate Papers 14 · William Blake's 1809 Exhibition",
+        "url": "https://tate.org.uk/research/tate-papers/14/william-blake-1809-exhibition"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "벼룩의 유령",
+       "en": "The Ghost of a Flea"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "c. 1819–20",
+      "medium": {
+       "ko": "마호가니 판에 템페라·금, 21.4×16.2cm",
+       "en": "Tempera and gold on mahogany, 21.4 × 16.2 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1819–20년 무렵",
+       "en": "Tate, London · c. 1819–20"
+      },
+      "why": {
+       "ko": "무대 커튼 사이로 근육질의 괴물이 혀를 날름거리며 걸어 나온다. 손에는 피를 담을 그릇을 들었다. 블레이크는 친구인 화가 존 발리 앞에서 환영으로 본 인물들을 그리곤 했는데, 이 '벼룩의 유령'이 그중 가장 유명하다. 손바닥만 한 그림이지만 금을 섞어 반짝이는 별하늘까지 공들여 칠했다. 1948년 로버트슨이 테이트에 기증했다.",
+       "en": "Between stage curtains a muscular monster strides out, tongue flicking, a bowl for blood in his hands. Blake used to draw the figures of his visions in front of his friend, the painter John Varley, and this 'ghost of a flea' is the most famous of them. The panel is barely larger than a hand, yet even the starry sky is worked in gold. Robertson gave it to the Tate in 1948."
+      },
+      "pd": true,
+      "commons": "William Blake - The Ghost of a Flea - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Tate · The Ghost of a Flea (N05889)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-the-ghost-of-a-flea-n05889"
+       },
+       {
+        "label": "Wikipedia · The Ghost of a Flea",
+        "url": "https://en.wikipedia.org/wiki/The_Ghost_of_a_Flea"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "마지막 몇 해: 욥과 단테",
+     "en": "The Last Years: Job and Dante"
+    },
+    "dek": {
+     "ko": "1820년대, 블레이크는 욥기와 단테 『신곡』에 매달렸고, 세상을 떠나기 며칠 전까지 붓을 놓지 않았습니다.",
+     "en": "In the 1820s Blake gave himself to the Book of Job and Dante's Divine Comedy, and kept painting until a few days before his death."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "욥에게 종기를 내리는 사탄",
+       "en": "Satan Smiting Job with Sore Boils"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "c. 1826",
+      "medium": {
+       "ko": "마호가니 판에 펜·잉크·템페라, 32.6×43.2cm",
+       "en": "Pen and ink and tempera on mahogany, 32.6 × 43.2 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1826년 무렵",
+       "en": "Tate, London · c. 1826"
+      },
+      "why": {
+       "ko": "쓰러진 욥 위에 사탄이 두 발을 벌리고 서서, 한 손으로 그의 몸에 종기를 쏟아붓는다. 발치에서는 아내가 엎드려 운다. 블레이크는 말년에 욥기를 판화 연작으로 펴냈고, 이 그림은 그 가운데 한 장면을 다시 그린 템페라다. 1918년 아트펀드를 통해 테이트에 들어왔다.",
+       "en": "Satan stands astride the fallen Job, pouring boils onto his body from one hand while Job's wife weeps at his feet. In his last years Blake published a series of engravings on the Book of Job, and this tempera returns to one of its scenes. It entered the Tate through the Art Fund in 1918."
+      },
+      "pd": true,
+      "commons": "William Blake - Satan Smiting Job with Sore Boils - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "Tate · Satan Smiting Job with Sore Boils (N03340)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-satan-smiting-job-with-sore-boils-n03340"
+       },
+       {
+        "label": "Art UK · Satan Smiting Job with Sore Boils",
+        "url": "https://artuk.org/discover/artworks/satan-smiting-job-with-sore-boils-117708"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "지옥문 위의 글귀 (단테 『신곡』 삽화)",
+       "en": "The Inscription over the Gate (Dante's Divine Comedy)"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1824–27",
+      "medium": {
+       "ko": "종이에 연필·잉크·수채, 52.7×37.4cm",
+       "en": "Graphite, ink and watercolour on paper, 52.7 × 37.4 cm"
+      },
+      "headline": {
+       "ko": "테이트, 런던 · 1824–27",
+       "en": "Tate, London · 1824–7"
+      },
+      "why": {
+       "ko": "푸른 옷의 베르길리우스가 단테를 이끌고 지옥문 앞에 선다. 문 위에는 '여기 들어오는 자, 모든 희망을 버려라'로 알려진 글귀가 적혀 있다. 블레이크는 말년의 몇 해 동안 단테 『신곡』 삽화를 그렸지만, 완성한 그림은 많지 않았고 동판으로 새긴 것은 일곱 점뿐이었다.",
+       "en": "Virgil, robed in blue, leads Dante to the gate of Hell, above which runs the inscription usually rendered as 'Abandon all hope, ye who enter here.' Blake spent his last years illustrating Dante's Divine Comedy, but he finished few of the designs and engraved only seven."
+      },
+      "pd": true,
+      "commons": "Illustrations to Dante's Divine Comedy object 4 Butlin 812-4 The Inscription over Hell-Gate.jpg",
+      "sources": [
+       {
+        "label": "Tate · The Inscription over the Gate (N03352)",
+        "url": "https://www.tate.org.uk/art/artworks/blake-the-inscription-over-the-gate-n03352"
+       },
+       {
+        "label": "Art Fund · The Inscription over the Gate",
+        "url": "https://www.artfund.org/our-purpose/art-funded-by-you/the-inscription-over-the-gate"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "태고의 날들 (『유럽, 하나의 예언』 권두화)",
+       "en": "The Ancient of Days (frontispiece to Europe a Prophecy)"
+      },
+      "artist": {
+       "ko": "윌리엄 블레이크",
+       "en": "William Blake"
+      },
+      "year": "1794 (this version 1827)",
+      "medium": {
+       "ko": "종이에 수채 채색 판화",
+       "en": "Relief etching finished in watercolour"
+      },
+      "headline": {
+       "ko": "휘트워스, 맨체스터 · 1794년 도안, 이 판본은 1827년",
+       "en": "The Whitworth, Manchester · designed 1794, this version 1827"
+      },
+      "why": {
+       "ko": "구름 사이 둥근 해 안에서 흰 수염의 노인이 몸을 숙여 컴퍼스로 어둠을 잰다. 블레이크 신화에서 이성과 법을 상징하는 유리즌이다. 1794년 『유럽, 하나의 예언』의 첫 장으로 찍은 도안인데, 휘트워스의 이 판본은 그가 마지막으로 손본 것으로 여겨진다. 당대 기록은 그가 세상을 떠나기 며칠 전 침대에 기대어 이 장을 칠했다고 전한다.",
+       "en": "In a disc of sun among clouds, a white-bearded figure leans down to measure the darkness with a pair of compasses: Urizen, Blake's figure of reason and law. The design first appeared as the frontispiece to Europe a Prophecy in 1794; the Whitworth's version is thought to be the last Blake worked on. A contemporary account says he coloured it propped up in bed only a few days before he died."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "The Whitworth · 'Europe' Plate i: Frontispiece, 'The Ancient of Days'",
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/TW-D-01892-00032"
+       },
+       {
+        "label": "Wikipedia · The Ancient of Days",
+        "url": "https://en.wikipedia.com/wiki/The_Ancient_of_Days"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품의 연도·재료·소장처는 소장처 자료와 백과사전·연구 자료 등 두 곳 이상을 대조했습니다(2026년 12월 25일 기준). 생몰일은 웨스트민스터 사원 기념 페이지, 1809년 개인전은 테이트 연구 논문을 따랐습니다. 테이트 소장 1795년 채색 판화 네 점의 크기는 테이트 소장품 페이지에 크기가 보이지 않아 연구 블로그(Eclectic Light)의 목록을 따랐습니다. 〈벼룩의 유령〉 크기는 자료마다 너비가 16.0cm와 16.2cm로 달라 16.2cm로 적었습니다. 〈지옥문 위의 글귀〉 재료는 테이트 표기(연필·잉크·수채)를 따랐습니다(아트펀드는 분필을 더함). 판화는 같은 판으로 여러 장이 있어 대표 소장처 한 곳을 적었습니다. 〈붉은 용〉과 〈태고의 날들〉, 〈호랑이〉는 커먼즈에서 해당 소장처 판본의 파일임을 확인하지 못해 글 카드로 보여 드립니다. 나머지 이미지는 모두 퍼블릭 도메인 작품의 위키미디어 커먼즈 파일입니다. 공식 한국어 제목이 없는 작품명은 QURATOR가 옮겼습니다.",
+   "en": "Every date, medium and location was checked against at least two sources, including the holding institution and encyclopedias or research publications (as of 25 December 2026). Blake's dates follow Westminster Abbey's commemoration page; the 1809 exhibition follows Tate Papers. The Tate's collection pages did not show dimensions for the four 1795 colour prints, so we follow the list in the Eclectic Light research blog. Sources give the width of The Ghost of a Flea as 16.0 or 16.2 cm; we use 16.2 cm. The medium of The Inscription over the Gate follows the Tate (graphite, ink and watercolour; the Art Fund adds chalk). Prints exist in several impressions; we name one representative collection. For The Great Red Dragon, The Ancient of Days and The Tyger we could not confirm a Commons file of the version named here, so they appear as text cards. All other images are Wikimedia Commons files of public-domain works. Where no official Korean title exists, the translation is QURATOR's."
+  }
+ },
+ {
   "id": "sunrise-in-paintings-10",
   "asof": "2026.12.23",
   "kicker": {
