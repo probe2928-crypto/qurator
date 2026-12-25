@@ -1,0 +1,7 @@
+Fonts in this folder are under the SIL Open Font License 1.1 (https://openfontlicense.org):
+- serif-kr-semibold-subset.otf / serif-kr-bold-subset.otf: Noto Serif CJK KR SemiBold/Bold (Adobe/Google), subset to the ad copy glyphs (src/fonts.py). Same design as the QURATOR site's Noto Serif KR.
+- plex-sans-kr-500-subset.woff2: IBM Plex Sans KR 500 from @fontsource/ibm-plex-sans-kr 5.3.1, merged + subset (src/fonts.py). Same font the app uses for the immerse-mode caption (.im-t).
+- ibm-plex-mono-latin-500-normal.woff2: @fontsource/ibm-plex-mono (IBM Plex, IBM Corp.)
+gsap.min.js: gsap@3.15.0 from npm (GreenSock standard license).
+Audio: music synthesised by src/sound.py (no outside music). Voice = QURATOR's own docent audio file audio/w-kandinsky7/ko-25.mp3 from this repository.
+Images: Kandinsky, Composition VII (1913), public domain — QURATOR ad-assets w-kandinsky7.jpg. ui-imm1.jpg / ui-view.jpg = ad-assets ui/ko-immerse-w-kandinsky7.jpg and ui/ko-view-w-kandinsky7.jpg (captures of the live site); imm-clean.jpg etc. derived by src/prep.py.

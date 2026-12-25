@@ -1,0 +1,246 @@
+<!doctype html>
+<!-- QURATOR 「가까이, 한 점」 9:16 · 연출아 2026-12-25 · v3 (렌더 심사 r1 반영: 세 그림 모두 '매크로 → 앱 화면'으로, 엔드 단축) -->
+<html lang="ko" data-resolution="1080x1920">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"SerifKR";src:url("assets/fonts/serif-kr-semibold-subset.otf") format("opentype");font-weight:600}
+@font-face{font-family:"PlexKR";src:url("assets/fonts/plex-sans-kr-500-subset.woff2") format("woff2");font-weight:500}
+@font-face{font-family:"PlexMono";src:url("assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--paper:#F3EFE6;--ink:#16140F;--cap:#F3EDE2}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:"SerifKR",serif;color:var(--ink)}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.mono{font-family:"PlexMono",monospace;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.ko{word-break:keep-all}
+
+/* ---------- phone world (camera = #cam) ---------- */
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#phoneFr{position:absolute;left:116px;top:218px;width:849px;height:1487px;border-radius:76px;background:linear-gradient(160deg,#2b2722,#0c0b09 35%,#0c0b09 70%,#26221d);box-shadow:0 0 0 1.5px #3a352e,inset 0 0 0 1.5px rgba(255,230,190,.18),0 50px 90px rgba(22,20,15,.30)}
+#scr{position:absolute;left:130px;top:232px;width:820.8px;height:1459.2px;border-radius:62px;overflow:hidden;background:#0d0c0a}
+.ui{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:scale(.76);visibility:hidden}
+.ui > img.pl{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.box{position:absolute;transform-origin:50% 50%;box-shadow:0 72px 180px -72px #000}
+.box img{position:absolute;left:0;top:0;transform-origin:0 0}
+.capG{position:absolute;left:0;top:1242px;width:1080px;height:678px;background:linear-gradient(rgba(13,12,10,0),rgba(13,12,10,.6) 22%,rgba(13,12,10,.84) 60%)}
+.imn{position:absolute;left:72px;top:1362px;font-family:"PlexKR",sans-serif;font-weight:500;font-size:33px;letter-spacing:.08em;color:rgba(243,237,226,.45)}
+.imtBox{position:absolute;left:72px;top:1399px;width:936px;height:153px;display:flex;align-items:center;justify-content:center}
+.imt{text-align:center;font-family:"PlexKR",sans-serif;font-weight:500;font-size:51px;line-height:1.5;color:var(--cap);text-shadow:0 3px 24px #000;word-break:keep-all;opacity:0}
+.barN{position:absolute;left:228px;top:1828px;font-family:"PlexKR",sans-serif;font-weight:500;font-size:33px;color:rgba(237,230,216,.5);white-space:nowrap}
+#ring{position:absolute;width:200px;height:200px;margin:-100px 0 0 -100px;opacity:0;overflow:visible}
+#ring circle{fill:none}
+
+/* ---------- museum label plate ---------- */
+.plate{position:absolute;left:64px;top:1262px;width:866px;height:248px;background:#FFFDF8;box-shadow:0 0 0 1px rgba(22,20,15,.08),0 18px 44px rgba(22,20,15,.16);opacity:0}
+.plate .l1{position:absolute;left:40px;top:30px;font-weight:600;font-size:64px;line-height:1.12;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
+.plate .l1 span{display:block}
+.plate .l2{position:absolute;left:42px;top:196px;font-size:26px;color:rgba(22,20,15,.62);white-space:nowrap}
+.plate .l2 b{font-weight:500;color:var(--ink)}
+.mk{position:absolute;opacity:0}
+.mk i{position:absolute;left:0;top:0;width:110px;height:3px;background:#FFFDF8;transform-origin:0 50%;box-shadow:0 0 6px rgba(0,0,0,.5)}
+.mk b{position:absolute;left:120px;top:-28px;font-family:"PlexMono",monospace;font-weight:500;font-size:44px;color:#FFFDF8;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+
+/* ---------- end ---------- */
+#lock{position:absolute;left:300px;top:206px;width:480px;height:159.3px;opacity:0}
+#endH{position:absolute;left:0;top:432px;width:1080px;text-align:center;font-weight:600;font-size:76px;line-height:1.2;letter-spacing:-.025em}
+#endH span{display:block;opacity:0}
+#cta{position:absolute;left:0;top:1318px;width:1080px;display:flex;justify-content:center;opacity:0}
+#cta span{display:inline-block;padding:28px 62px 30px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:600;font-size:46px;letter-spacing:-.01em}
+#eLab{position:absolute;left:0;top:1452px;width:1080px;text-align:center;font-family:"PlexKR",sans-serif;font-weight:500;font-size:30px;color:rgba(22,20,15,.62);opacity:0}
+#eLab .mono{font-size:25px;margin-right:12px;color:var(--ink)}
+#grain{pointer-events:none;opacity:.04;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.0" data-width="1080" data-height="1920">
+
+  <!-- One phone world: QURATOR immerse mode (real captures, src/capture.py; art box/caption/counter rebuilt with app CSS values).
+       Paintings: public domain originals from ad-assets (3840px): Vermeer c.1665, Hokusai c.1831, Seurat 1884–86. -->
+  <div id="sPhone" style="z-index:2" class="clip full" data-start="0" data-duration="15.0" data-track-index="0" data-motion-blur="off">
+    <div id="cam">
+      <div id="phoneFr"></div>
+      <div id="scr">
+        <div class="ui" id="uP">
+          <img class="pl" src="assets/img/plate-w-pearl.jpg" alt="">
+          <div class="box" id="bP" style="left:103.5px;top:171.3px;width:895.2px;height:1060.2px"><img src="assets/img/w-pearl.jpg" alt="" style="width:3840px;height:4548px;transform:scale(.233125)"></div>
+          <div class="capG"></div>
+          <img class="pl" src="assets/img/plate-w-pearl.jpg" alt="" style="clip-path:inset(1686px 0 0 0)">
+          <div class="imn">17 / 27</div>
+          <div class="imtBox"><p class="imt" id="cP">가장 유명한 진주를 가까이 들여다보십시오.</p></div>
+          <div class="barN">17 / 27</div>
+        </div>
+        <div class="ui" id="uW">
+          <img class="pl" src="assets/img/plate-w-greatwave.jpg" alt="">
+          <div class="box" style="left:36.7px;top:363.5px;width:1011.9px;height:680.1px"><img src="assets/img/w-greatwave.jpg" alt="" style="width:3840px;height:2581px;transform:scale(.263516)"></div>
+          <div class="capG"></div>
+          <img class="pl" src="assets/img/plate-w-greatwave.jpg" alt="" style="clip-path:inset(1686px 0 0 0)">
+          <div class="imn">16 / 26</div>
+          <div class="imtBox"><p class="imt" id="cW">이제 파도 사이 멀리 작은 후지산을 찾아보십시오.</p></div>
+          <div class="barN">16 / 26</div>
+        </div>
+        <div class="ui" id="uJ">
+          <img class="pl" src="assets/img/plate-w-grandejatte.jpg" alt="">
+          <div class="box" style="left:41.4px;top:372.6px;width:1000.2px;height:665.7px"><img src="assets/img/w-grandejatte.jpg" alt="" style="width:3840px;height:2556px;transform:scale(.260469)"></div>
+          <div class="capG"></div>
+          <img class="pl" src="assets/img/plate-w-grandejatte.jpg" alt="" style="clip-path:inset(1686px 0 0 0)">
+          <div class="imn">32 / 32</div>
+          <div class="imtBox"><p class="imt" id="cJ">가까이서는 점을, 멀리서는 사람을 보며</p></div>
+          <div class="barN">32 / 32</div>
+        </div>
+      </div>
+    </div>
+    <svg id="ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" stroke="rgba(0,0,0,.3)" stroke-width="7"/><circle cx="100" cy="100" r="92" stroke="rgba(255,253,248,.92)" stroke-width="4"/></svg>
+  </div>
+
+  <div id="labels" style="z-index:5" class="clip full" data-start="0" data-duration="9.6" data-track-index="1">
+    <div class="mk" id="mk1"><i></i><b>1</b></div>
+    <div class="mk" id="mk2"><i></i><b>2</b></div>
+    <div class="plate" id="plP"><div class="l1 ko"><span>이 진주는,</span><span>붓질 두 번입니다.</span></div><div class="l2 mono"><b>QURATOR</b> Docent · Vermeer · c.1665</div></div>
+    <div class="plate" id="plW"><div class="l1 ko"><span>가장 작은 것이</span><span id="w2">사실은 주인공.</span></div><div class="l2 mono"><b>QURATOR</b> Docent · Hokusai · c.1831</div></div>
+    <div class="plate" id="plJ"><div class="l1 ko"><span>가까이서는 점,</span><span id="j2">멀리서는 사람.</span></div><div class="l2 mono"><b>QURATOR</b> Docent · Seurat · 1884–86</div></div>
+  </div>
+
+  <div id="end" style="z-index:6" class="clip full" data-start="11.15" data-duration="3.85" data-track-index="2">
+    <div id="endT" class="full"><img id="lock" src="assets/img/logo-lockup.svg" alt="">
+    <div id="endH" class="ko"><span>명화 한 점,</span><span>가까이서 읽어 드립니다.</span></div>
+    <div id="cta"><span class="ko">오늘의 작품 무료로 보기 <b id="arr" style="display:inline-block;font-weight:600">→</b></span></div>
+    <div id="eLab"><span class="mono">QURATOR</span>매일 새 작품 · 도슨트 해설 158점</div></div>
+  </div>
+
+  <div id="grain" style="z-index:10" class="clip full" data-start="0" data-duration="15.0" data-track-index="10"></div>
+  <audio id="mix" src="assets/audio/closer-mix.wav" data-start="0" data-duration="15.0" data-track-index="11" data-volume="1"></audio>
+</div>
+
+<script>
+(function(){
+const tl=gsap.timeline({paused:true});
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const seg=(t,a,b)=>clamp((t-a)/(b-a),0,1);
+const io=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+const sio=u=>-(Math.cos(Math.PI*u)-1)/2;
+const lin=u=>u;
+const p4=u=>1-Math.pow(1-u,4);
+function bez(x1,y1,x2,y2){return u=>{let lo=0,hi=1,s=.5;for(let i=0;i<30;i++){s=(lo+hi)/2;const x=3*(1-s)*(1-s)*s*x1+3*(1-s)*s*s*x2+s*s*s;if(x<u)lo=s;else hi=s;}return 3*(1-s)*(1-s)*s*y1+3*(1-s)*s*s*y2+s*s*s;};}
+const appE=bez(.42,0,.22,1);   // app IM.pose() default ease
+
+/* camera keys {t,S,wx,wy,sx,sy,e}: world (wx,wy) drawn at screen (sx,sy), scale S. Two keys with the same t = hard cut. */
+function camAt(K,t){
+  for(let i=0;i<K.length-1;i++){const a=K[i],b=K[i+1]; if(t>=a.t&&t<b.t){const u=(a.e||lin)(seg(t,a.t,b.t));
+    const S=Math.exp(Math.log(a.S)+(Math.log(b.S)-Math.log(a.S))*u);
+    const v=(Math.abs(Math.log(b.S/a.S))>1e-6)?(1/S-1/a.S)/(1/b.S-1/a.S):u;
+    return {S, wx:a.wx+(b.wx-a.wx)*v, wy:a.wy+(b.wy-a.wy)*v, sx:a.sx+(b.sx-a.sx)*v, sy:a.sy+(b.sy-a.sy)*v};}}
+  return t<K[0].t?K[0]:K[K.length-1];
+}
+const K_=.76, SX=130, SY=232;
+const W={P:{x:103.5,y:171.3,w:895.2,h:1060.2,n:3840}, W:{x:36.7,y:363.5,w:1011.9,h:680.1,n:3840}, J:{x:41.4,y:372.6,w:1000.2,h:665.7,n:3840}};
+const capOf=(k,X,Y)=>{const b=W[k],s=b.w/b.n; return [b.x+X*s, b.y+Y*s];};
+const world=(cx,cy)=>[SX+cx*K_, SY+cy*K_];
+const Sfor=(k,dens)=>dens/(W[k].w/W[k].n*K_);          // camera scale for a given screen-px-per-painting-px
+const PEARL=[2385,2505], ST1=[2360,2443], ST2=[2412,2566], FUJI=[2458,1625];
+const pP=world(...capOf('P',...PEARL)), pW=world(...capOf('W',2458,1640)), pJ=world(...capOf('J',990,2190));
+const C={wx:540.4,wy:961.6,sx:540,sy:845};              // phone at rest: player bar ends above y 1505 (Reels-safe)
+const K=[
+  {t:0.00, S:Sfor('P',1.475), wx:pP[0], wy:pP[1], sx:540, sy:760, e:sio},
+  {t:0.95, S:Sfor('P',1.537), wx:pP[0], wy:pP[1], sx:540, sy:760, e:p4},
+  {t:2.00, S:1.00, ...C, e:sio},
+  {t:4.60, S:1.04, ...C, e:null},
+  {t:4.60, S:Sfor('W',1.80), wx:pW[0], wy:pW[1], sx:540, sy:700, e:sio},
+  {t:5.55, S:Sfor('W',1.87), wx:pW[0], wy:pW[1], sx:540, sy:700, e:p4},
+  {t:6.65, S:1.00, ...C, e:sio},
+  {t:8.60, S:1.04, ...C, e:null},
+  {t:8.60, S:Sfor('J',3.60), wx:pJ[0], wy:pJ[1], sx:540, sy:760, e:sio},
+  {t:9.55, S:Sfor('J',3.74), wx:pJ[0], wy:pJ[1], sx:540, sy:760, e:p4},
+  {t:10.55, S:1.00, ...C, e:sio},
+  {t:11.15, S:1.02, ...C, e:sio},
+  {t:11.55, S:0.43, wx:540.4, wy:961.6, sx:540, sy:968, e:sio},
+  {t:15.00, S:0.445, wx:540.4, wy:961.6, sx:540, sy:968}];
+const uiAt=t=>t<4.6?'P':t<8.6?'W':t<11.35?'J':'P';
+
+/* app IM.pose() (assets/app.js) per work, css px ×3. Tour stops from works.json: pearl {.6,.55,2.8}@17, wave {.64,.70,2.6}@16, jatte {.5,.5,1.1}@30–32; zz = 1+(z-1)*1.3 */
+const zz=v=>Math.min(3.2,1+(v-1)*1.3);
+function pose(k,x,y,z){
+  const b=W[k], dw=b.w/3, dh=b.h/3, cxv=b.x/3+dw/2, cyv=b.y/3+dh/2, vw=360, vh=640;
+  let tx=-z*(x-.5)*dw, ty=-z*(y-.5)*dh;
+  const lim=(t,half,c,v)=>{const a=v-c-half,bb=half-c;return Math.min(Math.max(t,Math.min(a,bb)),Math.max(a,bb));};
+  if(z>1.001){tx=lim(tx,z*dw/2,cxv,vw);ty=lim(ty,z*dh/2,cyv,vh);}else{tx=0;ty=0;}
+  return {tx:tx*3,ty:ty*3,z};
+}
+const mix=(a,b,u)=>({tx:a.tx+(b.tx-a.tx)*u, ty:a.ty+(b.ty-a.ty)*u, z:a.z+(b.z-a.z)*u});
+const Z0={tx:0,ty:0,z:1};
+const TP=[pose('P',.6,.55,zz(2.8)), pose('P',.6-.05/zz(2.8),.55+.025/zz(2.8),Math.min(3.2,zz(2.8)*1.12))];
+const TW=[pose('W',.64,.70,zz(2.6)), pose('W',.64-.05/zz(2.6),.70+.025/zz(2.6),Math.min(3.2,zz(2.6)*1.12))];
+const TJ=pose('J',.5,.5,zz(1.1));
+function tour(k,t){
+  if(k==='P'){ if(t<2.05) return Z0; if(t<4.45) return mix(Z0,TP[0],appE(seg(t,2.05,4.45))); return mix(TP[0],TP[1],seg(t,4.45,8.45)); }
+  if(k==='W'){ if(t<6.85) return Z0; if(t<8.15) return mix(Z0,TW[0],appE(seg(t,6.85,8.15))); return mix(TW[0],TW[1],seg(t,8.15,12.15)); }
+  if(t<10.55) return Z0; return mix(Z0,TJ,appE(seg(t,10.55,12.45)));
+}
+const tourCap=(k,X,Y,p)=>{const [cx,cy]=capOf(k,X,Y); const b=W[k], ox=b.x+b.w/2, oy=b.y+b.h/2; return [ox+(cx-ox)*p.z+p.tx, oy+(cy-oy)*p.z+p.ty];};
+
+const cam=document.getElementById("cam"), ring=document.getElementById("ring");
+const U={P:document.getElementById("uP"),W:document.getElementById("uW"),J:document.getElementById("uJ")};
+const BX={P:U.P.querySelector(".box"),W:U.W.querySelector(".box"),J:U.J.querySelector(".box")};
+const mk1=document.getElementById("mk1"), mk2=document.getElementById("mk2");
+function renderAt(t){
+  const c=camAt(K,t);
+  cam.style.transform="translate("+(c.sx-c.S*c.wx).toFixed(2)+"px,"+(c.sy-c.S*c.wy).toFixed(2)+"px) scale("+c.S.toFixed(5)+")";
+  const k=uiAt(t); for(const q in U) U[q].style.visibility=(q===k)?"visible":"hidden";
+  const p=tour(k,t); BX[k].style.transform="translate("+p.tx.toFixed(2)+"px,"+p.ty.toFixed(2)+"px) scale("+p.z.toFixed(4)+")";
+  const toScr=(X,Y)=>{const [qx,qy]=tourCap(k,X,Y,p); const [a,b]=world(qx,qy); return [c.sx+(a-c.wx)*c.S, c.sy+(b-c.wy)*c.S];};
+  // ring: pearl (4.25–4.6, end), Fuji (8.1–8.6)
+  let rp=null, rd=0, t0=0;
+  if(k==='P'&&t>=4.25&&t<4.6){rp=PEARL; rd=130*1.5; t0=4.25;}
+  else if(k==='P'&&t>=11.5){rp=PEARL; rd=130*1.5; t0=11.5;}
+  else if(k==='W'&&t>=8.05){rp=FUJI; rd=230*1.35; t0=8.05;}
+  if(rp){const r=toScr(...rp); const kk=.7+.3*(1-Math.pow(1-seg(t,t0,t0+.22),4));
+    ring.style.left=r[0].toFixed(1)+"px"; ring.style.top=r[1].toFixed(1)+"px"; ring.style.opacity=(Math.min(1,seg(t,t0,t0+.15))).toFixed(2);
+    ring.style.transform="scale("+((rd*(W[k].w/W[k].n)*p.z*K_*c.S)/184*kk).toFixed(3)+")";
+  } else ring.style.opacity="0";
+  if(k==='P'){const a1=toScr(...ST1), a2=toScr(...ST2);
+    mk1.style.left=(a1[0]+34).toFixed(1)+"px"; mk1.style.top=a1[1].toFixed(1)+"px";
+    mk2.style.left=(a2[0]+40).toFixed(1)+"px"; mk2.style.top=a2[1].toFixed(1)+"px";}
+}
+
+/* pearl */
+tl.set("#plP",{opacity:1},0);
+tl.fromTo("#mk1",{opacity:0},{opacity:1,duration:.12},0.25);
+tl.fromTo("#mk1 i",{scaleX:0},{scaleX:1,duration:.22,ease:"power3.out"},0.25);
+tl.fromTo("#mk2",{opacity:0},{opacity:1,duration:.12},0.55);
+tl.fromTo("#mk2 i",{scaleX:0},{scaleX:1,duration:.22,ease:"power3.out"},0.55);
+tl.to("#mk1,#mk2",{opacity:0,duration:.12,ease:"power2.in"},0.93);
+tl.to("#plP",{opacity:0,y:26,duration:.1,ease:"power3.in"},1.12);
+tl.fromTo("#cP",{opacity:0,y:12},{opacity:1,y:0,duration:.25,ease:"power2.out"},1.45);
+/* hokusai */
+tl.set("#plW",{opacity:1,y:0},4.6);
+tl.set("#w2",{opacity:0},0);
+tl.fromTo("#w2",{opacity:0,y:10},{opacity:1,y:0,duration:.2,ease:"power2.out"},4.85);
+tl.to("#plW",{opacity:0,y:26,duration:.06,ease:"power3.in"},5.4);
+tl.fromTo("#cW",{opacity:0,y:12},{opacity:1,y:0,duration:.2,ease:"power2.out"},5.9);
+/* seurat */
+tl.set("#plJ",{opacity:1,y:0},8.6);
+tl.set("#j2",{opacity:0},0);
+tl.fromTo("#j2",{opacity:0,y:10},{opacity:1,y:0,duration:.2,ease:"power2.out"},8.85);
+tl.to("#plJ",{opacity:0,y:26,duration:.06,ease:"power3.in"},9.4);
+tl.fromTo("#cJ",{opacity:0,y:12},{opacity:1,y:0,duration:.25,ease:"power2.out"},9.92);
+/* end: last app screen shrinks into place (11.15–11.55), the pearl returns on its screen with the ring (11.35), brand lands */
+tl.fromTo("#lock",{opacity:0,y:18},{opacity:1,y:0,duration:.35,ease:"expo.out"},11.42);
+tl.fromTo("#endH span",{opacity:0,y:12},{opacity:1,y:0,duration:.3,ease:"power3.out",stagger:.06},11.46);
+tl.fromTo("#cta",{opacity:0,y:16},{opacity:1,y:0,duration:.35,ease:"expo.out"},11.52);
+tl.fromTo("#eLab",{opacity:0},{opacity:1,duration:.25},11.58);
+tl.fromTo("#endT",{scale:1},{scale:1.02,duration:3.4,ease:"sine.inOut",transformOrigin:"540px 800px"},11.6);
+for(const at of [12.6,14.0]){tl.to("#cta span",{scale:.95,duration:.12,ease:"power2.out"},at);tl.to("#cta span",{scale:1,duration:.3,ease:"power2.out"},at+.12);tl.to("#arr",{x:12,duration:.22,ease:"power2.out"},at+.05);tl.to("#arr",{x:0,duration:.3,ease:"power2.inOut"},at+.27);}
+
+window.addEventListener("hf-seek",e=>renderAt(e.detail.time));
+window.__hf=window.__hf||{}; window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.fonts=Promise.all([document.fonts.load('600 30px SerifKR','진주'),document.fonts.load('500 20px PlexKR','도슨트'),document.fonts.load('500 20px PlexMono','A')]).then(()=>renderAt(0));
+renderAt(0);
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+tl.seek(0);
+})();
+</script>
+</body>
+</html>
