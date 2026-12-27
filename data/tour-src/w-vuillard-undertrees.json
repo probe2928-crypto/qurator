@@ -1,0 +1,96 @@
+{
+ "id": "w-vuillard-undertrees",
+ "segs": [
+  {
+   "ko": "키가 2미터를 넘는 길쭉한 화면에 나무와 잎, 사람들이 무늬처럼 겹쳐 있습니다. 에두아르 뷔야르의 나무 아래입니다.",
+   "en": "On a tall, narrow canvas more than two metres high, trees, leaves and people overlap like a pattern. This is Under the Trees, by Édouard Vuillard.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "1894년에 아교에 갠 물감으로 천에 그렸고, 오른쪽 아래에 이름과 94라는 숫자를 적었습니다. 1953년부터 미국 클리블랜드 미술관에 있습니다.",
+   "en": "He painted it in 1894 in distemper, pigment bound with glue, on fabric, and signed it at lower right with his name and the number 94. It has been in the Cleveland Museum of Art since 1953.",
+   "x": 0.7,
+   "y": 0.9,
+   "z": 1.6
+  },
+  {
+   "ko": "뷔야르는 1868년에 태어나 1940년에 세상을 떠났습니다. 일본 판화를 모으고 연극 무대와 의상도 꾸몄던, 나비파의 화가입니다.",
+   "en": "Vuillard was born in 1868 and died in 1940. A member of the Nabis, he collected Japanese prints and also designed sets, costumes and programmes for his friends in the theatre.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "1890년 파리 미술학교에서 일본 판화 수백 점을 모은 전시가 열렸고, 뷔야르는 그 뒤 판화를 모으기 시작해 300점가량을 갖게 된 것으로 보입니다. 평평한 색면과 높은 시점 같은 일본 판화의 언어가 그의 그림에 스며들었습니다.",
+   "en": "In 1890 a landmark exhibition of more than seven hundred Japanese woodblock prints opened at the École des Beaux-Arts in Paris, and Vuillard seems to have begun his own collection soon after, eventually owning some three hundred. The language of those prints, with their flat areas of colour and high viewpoints, seeped into his painting.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이 그림은 아홉 폭짜리 연작 공원의 한 폭입니다. 잡지 라 르뷔 블랑슈를 이끌던 알렉상드르 나탕송이 파리의 자기 집을 꾸미려고 주문했습니다.",
+   "en": "This canvas is one panel of The Public Gardens, a series of nine. Alexandre Natanson, director of the magazine La Revue blanche, commissioned it to decorate his home in Paris, a large piece of decoration for real rooms.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "연작은 불로뉴 숲 길에 있던 나탕송의 집에 걸렸다가, 1908년 가족이 샹젤리제 거리로 이사하자 새 집에 다시 걸렸습니다.",
+   "en": "The panels hung in Natanson's home on the Avenue du Bois, and when the family moved to the Avenue des Champs-Élysées in 1908, the whole cycle was taken down and installed again in the new apartment.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "연작은 파리에서 가장 너른 공원 두 곳, 튈르리 정원과 불로뉴 숲에서 노는 아이들을 그렸습니다. 이 폭의 주제는 숨바꼭질입니다.",
+   "en": "The series shows children playing in two of the most spacious parks in Paris, the Tuileries Gardens and the Bois de Boulogne. The subject of this panel is a game of hide-and-seek.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.15
+  },
+  {
+   "ko": "나무줄기를 찾아보십시오. 소녀 하나가 그 뒤에 몸을 숨기고 있습니다. 술래가 오기를 기다리는, 숨죽인 순간입니다.",
+   "en": "Look for the tree trunk. A girl is hiding behind it, holding her breath and waiting for whoever is seeking to come.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 1.8
+  },
+  {
+   "ko": "이제 오른쪽을 보십시오. 여인들이 초록 의자에 앉아 조용히 쉬고 있습니다. 왼쪽에서는 아이들이 뛰어다닙니다. 고요함과 움직임이 한 화면에 맞섭니다.",
+   "en": "Now look to the right, where women sit quietly resting on green chairs. On the left, children run about. Stillness and movement face each other across the picture.",
+   "x": 0.65,
+   "y": 0.6,
+   "z": 1.6
+  },
+  {
+   "ko": "뷔야르는 장면을 사실대로 옮기지 않았습니다. 잎과 땅, 옷을 색과 무늬의 띠로 차곡차곡 쌓아, 그림이 마치 태피스트리처럼 보이게 했습니다.",
+   "en": "Vuillard did not set out to record the scene realistically. He stacked leaves, ground and clothing in bands of colour and pattern, so that the painting looks like a woven tapestry.",
+   "x": 0.5,
+   "y": 0.3,
+   "z": 1.4
+  },
+  {
+   "ko": "미술관은 이 무늬진 풍경이 무대 배경을 떠올리게 한다고 말합니다. 연극 무대를 꾸미던 화가의 눈이 공원을 한 장의 장식으로 바꾼 것입니다.",
+   "en": "The museum notes that the patterned landscape recalls scenery for the stage. The eye of a painter who designed for the theatre turned a park into a single piece of decoration.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "연작은 1929년 나탕송의 컬렉션 경매에서 흩어졌습니다. 지금 다섯 폭은 오르세 미술관에, 짝을 이루는 한 폭은 브뤼셀에, 한 폭은 휴스턴에 있고, 아홉 번째 폭은 행방을 모릅니다.",
+   "en": "The series was broken up when Natanson's collection was sold at auction in 1929. Five panels are now in the Musée d'Orsay, this panel's pair is in Brussels, one is in Houston, and the whereabouts of the ninth are unknown.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 놀이와 휴식이 한 장의 무늬가 되었습니다. 오늘, 늘 지나치던 공원의 한 장면을 무늬처럼 바라보시기 바랍니다.",
+   "en": "Step back and look again: play and rest woven into one pattern. Today, try looking at a familiar scene in a park as if it were a pattern.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}

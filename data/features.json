@@ -1,5 +1,537 @@
 [
  {
+  "id": "goryeo-buddhist-twelve",
+  "asof": "2026.12.28",
+  "kicker": {
+   "ko": "한국 미술",
+   "en": "Korean Art"
+  },
+  "title": {
+   "ko": "고려 불화, 세계에 흩어진 금빛 12점",
+   "en": "Goryeo Buddhist Painting: Twelve Golden Scrolls Scattered Across the World"
+  },
+  "dek": {
+   "ko": "전 세계에 160점 남짓 남은 고려 불화는 대부분 바다 건너에 있습니다. 1월 3일 막을 내리는 클리블랜드 미술관의 고려 특별전을 계기로, 일본의 사찰과 미국의 미술관, 그리고 고국에 있는 열두 점을 따라갑니다.",
+   "en": "Only about 160 Goryeo Buddhist paintings survive, and most of them are overseas. As the Cleveland Museum of Art's Goryeo exhibition closes on 3 January, we follow twelve of them, from Japanese temples and American museums back home to Korea."
+  },
+  "intro": {
+   "ko": "고려 불화는 13~14세기 고려 왕실과 귀족의 후원으로 그린 불교 그림입니다. 비단의 앞뒤에 색을 올리고 금니로 옷의 무늬를 그렸으며, 몸을 감싼 투명한 베일을 수없이 가는 흰 선으로 그려 냈습니다. 지금 전 세계에 남은 것은 160점 남짓이고, 그 가운데 수월관음도만 46점이 알려져 있습니다. 대부분은 일본에, 일부는 미국과 유럽에 있습니다.\n이번 겨울 고려 불화가 가장 많이 모인 곳은 미국 클리블랜드입니다. 클리블랜드 미술관이 국립중앙박물관과 함께 연 《시왕: 중세 한국의 사후 세계》(2026년 10월 11일~2027년 1월 3일)에서 흩어졌던 시왕도 열 폭이 1960년대 이후 처음 한자리에 모였습니다. 이를 계기로 세 갈래로 걷습니다. 일본에 남은 걸작, 미국의 미술관으로 건너간 그림, 그리고 고국에 있는 고려 불화입니다.",
+   "en": "Goryeo Buddhist paintings were made in the thirteenth and fourteenth centuries under the patronage of Korea's Goryeo royal family and aristocracy. Painters applied colour to both sides of the silk, drew the patterns of the robes in gold, and rendered transparent veils in countless fine white lines. About 160 survive worldwide, among them 46 known paintings of the Water-Moon Avalokiteśvara alone. Most are in Japan; some are in the United States and Europe.\nThis winter the greatest gathering of them is in Cleveland, Ohio. In Ten Kings of Hell: The Afterlife in Medieval Korea (11 October 2026–3 January 2027), organised by the Cleveland Museum of Art with the National Museum of Korea, a dispersed set of ten scrolls of the Kings of Hell has been reunited for the first time since the 1960s. We take three paths: masterpieces that stayed in Japan, paintings that went to American museums, and the Goryeo paintings at home."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Goryeo-Avalokiteshvara-1310-kagami%20Jinjya%20Temple.jpg?width=1600",
+   "https://images.metmuseum.org/CRDImages/as/web-large/DP-15580-002.jpg",
+   "https://openaccess-cdn.clevelandart.org/2025.141/2025.141_web.jpg",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Amitabha%20Triad%20%28Leeum%2C%20Samsung%20Museum%20of%20Art%29.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "일본에 남은 걸작",
+     "en": "Masterpieces That Stayed in Japan"
+    },
+    "dek": {
+     "ko": "고려 불화의 절반이 훨씬 넘는 수가 일찍이 바다를 건너 일본의 사찰과 신사, 미술관에 전합니다. 이름과 연도가 남은 그림도 대부분 이곳에 있습니다.",
+     "en": "Well over half of all surviving Goryeo Buddhist paintings crossed the sea long ago and are kept in Japanese temples, shrines and museums, including nearly every work that still carries a name or a date."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "수월관음도 (1310)",
+       "en": "Water-Moon Avalokiteśvara (1310)"
+      },
+      "artist": {
+       "ko": "김우 등 궁정 화원 9인",
+       "en": "Kim U and eight court painters"
+      },
+      "year": "1310",
+      "medium": {
+       "ko": "비단에 채색, 419.5×254.2cm",
+       "en": "Colour on silk, 419.5 × 254.2 cm"
+      },
+      "headline": {
+       "ko": "가가미 신사, 일본 사가현 가라쓰 · 1310년",
+       "en": "Kagami Shrine, Karatsu, Saga, Japan · 1310"
+      },
+      "why": {
+       "ko": "1310년 충선왕과 숙비의 발원으로 궁정 화원 김우 등 아홉 명이 그린 수월관음도로, 높이가 4미터를 넘는 고려 불화 가운데 가장 큰 화폭이다. 그림의 화기는 사라졌지만, 1812년 일본 측량가 이노 다다타카가 측량일기에 옮겨 적은 글로 제작 경위가 전한다. 화면 아래 묵서에는 1391년 일본 승려가 이 신사에 그림을 봉납했다는 기록이 남아 있다.",
+       "en": "Painted in 1310 by the court painter Kim U and eight others for King Chungseon and his consort Lady Sukbi, this Water-Moon Avalokiteśvara is more than four metres tall, the largest Goryeo Buddhist painting known. Its own inscription is lost, but the Japanese surveyor Inō Tadataka copied it into his survey diary in 1812, and that is how its making is known. An ink note at the bottom records that a Japanese monk dedicated the painting to the shrine in 1391."
+      },
+      "record": {
+       "ko": "고려 불화 가운데 가장 큰 화폭",
+       "en": "The largest Goryeo Buddhist painting"
+      },
+      "pd": true,
+      "commons": "Goryeo-Avalokiteshvara-1310-kagami Jinjya Temple.jpg",
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 양류관음도(1310, 김우 등)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0035494"
+       },
+       {
+        "label": "Smarthistory · Water-Moon Avalokiteśvara (Goryeo Buddhist Painting)",
+        "url": "https://smarthistory.org/water-moon-avalokitesvara"
+       },
+       {
+        "label": "Wikipedia · List of Goryeo Buddhist paintings",
+        "url": "https://en.wikipedia.org/wiki/List_of_Goryeo_Buddhist_paintings"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (1323)",
+       "en": "Water-Moon Avalokiteśvara (1323)"
+      },
+      "artist": {
+       "ko": "서구방",
+       "en": "Seo Gu-bang"
+      },
+      "year": "1323",
+      "medium": {
+       "ko": "비단에 채색",
+       "en": "Colour on silk"
+      },
+      "headline": {
+       "ko": "센오쿠하쿠코칸(스미토모 컬렉션), 교토 · 1323년",
+       "en": "Sen-oku Hakuko Kan (Sumitomo Collection), Kyoto · 1323"
+      },
+      "why": {
+       "ko": "궁정 화가를 뜻하는 '내반종사' 서구방이라는 이름과 1323년이라는 제작 연도가 함께 적혀 있어, 고려 불화 연구의 기준작으로 꼽힌다. 일본 문화청은 관음의 몸을 금니로 칠한 드문 예이자, 옷과 바위까지 금니와 섬세한 문양으로 채운 고려 불화의 특징을 잘 보여 준다고 설명한다. 1984년 일본 중요문화재로 지정되었다.",
+       "en": "It carries both the painter's name, Seo Gu-bang, with the court title naeban jongsa, and the date 1323, which makes it a benchmark for the study of Goryeo Buddhist painting. Japan's Agency for Cultural Affairs notes that the bodhisattva's body is painted in gold, which is rare, and that gold and fine patterns fill the robes and even the rocks, showing Goryeo painting's love of ornament. It was designated an Important Cultural Property of Japan in 1984."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "文化遺産データベース(일본 문화청) · 絹本著色楊柳観音像〈徐九方筆〉",
+        "url": "https://online.bunka.go.jp/db/heritages/detail/161485"
+       },
+       {
+        "label": "한국민족문화대백과사전 · 양류관음도(서구방)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0035496"
+       },
+       {
+        "label": "サライ · 「高麗仏画 香りたつ装飾美」展(根津美術館, 2017)",
+        "url": "https://serai.jp/hobby/159151"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (물방울 관음)",
+       "en": "Water-Moon Avalokiteśvara (the 'Teardrop' Avalokiteśvara)"
+      },
+      "artist": {
+       "ko": "혜허",
+       "en": "Hyeheo"
+      },
+      "year": "13세기 후반 추정 · late 13th century (attributed)",
+      "medium": {
+       "ko": "비단에 채색, 144×62.6cm",
+       "en": "Colour on silk, 144 × 62.6 cm"
+      },
+      "headline": {
+       "ko": "센소지, 도쿄 · 고려 후기",
+       "en": "Sensō-ji, Tokyo · late Goryeo"
+      },
+      "why": {
+       "ko": "바위에 반가좌로 앉은 여느 수월관음과 달리, 물방울 모양의 커다란 광배 속에 서 있는 보기 드문 입상이다. 왼쪽 아래에 금니로 쓴 '해동치선납혜허필' 글씨가 있어 승려 혜허가 그렸음을 알 수 있다. 사찰이 좀처럼 공개하지 않던 그림으로, 2010년 국립중앙박물관 《고려불화대전》에서 한국 관람객에게 처음 선보였다.",
+       "en": "Unlike the usual Water-Moon Avalokiteśvara seated on a rock, the bodhisattva here stands inside a large teardrop-shaped mandorla, a rare composition. A gold inscription at lower left names the painter as the monk Hyeheo. The temple seldom shows the painting, and Korean audiences saw it in person for the first time at the National Museum of Korea's 2010 exhibition Masterpieces of Goryeo Buddhist Painting."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 양류관음도(혜허)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0035495"
+       },
+       {
+        "label": "Korea JoongAng Daily · Koreans to get rare look at lost treasure (2010)",
+        "url": "https://www.koreajoongangdaily.com/lifestyle/koreans-to-get-rare-look-at-lost-treasure/10985486"
+       },
+       {
+        "label": "Wikipedia · List of Goryeo Buddhist paintings",
+        "url": "https://en.wikipedia.org/wiki/List_of_Goryeo_Buddhist_paintings"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (다이토쿠지)",
+       "en": "Water-Moon Avalokiteśvara (Daitoku-ji)"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 전반 · first half of the 14th century",
+      "medium": {
+       "ko": "비단에 채색, 227.9×125.8cm",
+       "en": "Colour on silk, 227.9 × 125.8 cm"
+      },
+      "headline": {
+       "ko": "다이토쿠지, 교토 · 14세기 전반",
+       "en": "Daitoku-ji, Kyoto · first half of the 14th century"
+      },
+      "why": {
+       "ko": "화면 아래쪽에서 공양물을 든 인물들이 관음을 향해 나아가는 특이한 구성으로, 이들을 동해 용왕과 그 권속으로 보는 해석이 있다. 같은 도상의 그림이 메트로폴리탄 미술관에도 있지만, 다이토쿠지 본이 가장 크고 표현이 또렷해 이 도상을 이끈 그림으로 여겨진다. 베일의 질감과 금니 문양은 1310년, 1323년 작품과 통해 14세기 전반의 그림으로 본다.",
+       "en": "Figures bearing offerings advance towards the bodhisattva along the bottom of the painting, an unusual addition often read as the Dragon King of the Eastern Sea and his retinue. The same composition exists at the Metropolitan Museum, but the Daitoku-ji scroll is the largest and clearest and is thought to have led the type. Its veil and gold patterns match the dated works of 1310 and 1323, placing it in the first half of the fourteenth century."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 양류관음도(다이토쿠지)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0035498"
+       },
+       {
+        "label": "Smarthistory · Water-Moon Avalokiteśvara (Goryeo Buddhist Painting)",
+        "url": "https://smarthistory.org/water-moon-avalokitesvara"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "미국의 미술관으로",
+     "en": "Into American Museums"
+    },
+    "dek": {
+     "ko": "미국에 건너간 고려 불화는 대부분 처음에 중국이나 일본 그림으로 여겨졌습니다. 고려의 그림으로 다시 밝혀진 것은 20세기 후반의 일입니다.",
+     "en": "Most of the Goryeo paintings that reached the United States were first catalogued as Chinese or Japanese; their Korean identity was recognised only in the later twentieth century."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "수월관음도",
+       "en": "Water-Moon Avalokiteśvara"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 전반 · first half of the 14th century",
+      "medium": {
+       "ko": "비단에 먹과 채색, 114.5×55.6cm",
+       "en": "Hanging scroll; ink and colour on silk, 114.5 × 55.6 cm"
+      },
+      "headline": {
+       "ko": "메트로폴리탄 미술관, 뉴욕 · 14세기 전반",
+       "en": "The Metropolitan Museum of Art, New York · first half of the 14th century"
+      },
+      "why": {
+       "ko": "수정 염주를 든 관음이 바닷가 바위에 앉고, 오른쪽 아래에서 구도의 소년 선재동자가 합장하는 고려 수월관음의 전형이다. 머리에서 연못까지 흘러내리는 투명한 베일을 가는 흰 선의 무늬로 그려 낸 솜씨가 돋보이고, 위쪽 달 속에는 불사약을 찧는 토끼가 숨어 있다. 1914년 찰스 스튜어트 스미스의 유족이 기증했다.",
+       "en": "A model Goryeo Water-Moon Avalokiteśvara: the bodhisattva sits on a seaside rock holding a crystal rosary while the boy pilgrim Sudhana bows at lower right. The transparent veil, falling from crown to pond, is drawn in fine white patterned lines, and in the moon above a rabbit pounds the elixir of immortality. It was given to the museum in 1914 by the family of Charles Stewart Smith."
+      },
+      "pd": true,
+      "img": "https://images.metmuseum.org/CRDImages/as/web-large/DP-15580-002.jpg",
+      "imgCredit": {
+       "text": "The Metropolitan Museum of Art · Public Domain",
+       "url": "https://www.metmuseum.org/art/collection/search/36029"
+      },
+      "sources": [
+       {
+        "label": "The Met · Water-moon Avalokiteshvara (14.76.6)",
+        "url": "https://www.metmuseum.org/art/collection/search/36029"
+       },
+       {
+        "label": "Smarthistory · Water-Moon Avalokiteśvara (Goryeo Buddhist Painting)",
+        "url": "https://smarthistory.org/water-moon-avalokitesvara"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "아미타삼존도",
+       "en": "Amitabha Triad"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "13세기 무렵 · ca. 13th century",
+      "medium": {
+       "ko": "비단에 먹·채색·금, 114.9×59.1cm",
+       "en": "Hanging scroll; ink, colour and gold on silk, 114.9 × 59.1 cm"
+      },
+      "headline": {
+       "ko": "메트로폴리탄 미술관, 뉴욕 · 13세기 무렵",
+       "en": "The Metropolitan Museum of Art, New York · ca. 13th century"
+      },
+      "why": {
+       "ko": "서방 극락의 부처 아미타불을 두 보살이 모신 삼존도로, 고려 사회에서 크게 유행한 정토 신앙을 보여 주는 대표 주제다. 아미타불은 홀로, 두 보살과 함께, 또는 여덟 보살과 함께 그려졌는데 이 그림은 그 가운데 삼존 형식이다. 메트는 13세기 무렵 작품으로 보며 1930년 로저스 기금으로 사들였다.",
+       "en": "Amitabha, Buddha of the Western Paradise, is attended by two bodhisattvas, a favourite subject of the Pure Land faith that swept Goryeo society. Amitabha was painted alone, in a triad or with eight bodhisattvas; this is the triad form. The Met dates it to around the thirteenth century and bought it through the Rogers Fund in 1930."
+      },
+      "pd": true,
+      "img": "https://images.metmuseum.org/CRDImages/as/web-large/DP-15580-031.jpg",
+      "imgCredit": {
+       "text": "The Metropolitan Museum of Art · Public Domain",
+       "url": "https://www.metmuseum.org/art/collection/search/39882"
+      },
+      "sources": [
+       {
+        "label": "The Met · Amitabha triad (30.76.298)",
+        "url": "https://www.metmuseum.org/art/collection/search/39882"
+       },
+       {
+        "label": "Smarthistory · Water-Moon Avalokiteśvara (Goryeo Buddhist Painting)",
+        "url": "https://smarthistory.org/water-moon-avalokitesvara"
+       },
+       {
+        "label": "Wikipedia · List of Goryeo Buddhist paintings",
+        "url": "https://en.wikipedia.org/wiki/List_of_Goryeo_Buddhist_paintings"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (프리어)",
+       "en": "Water-Moon Avalokiteśvara (Freer)"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 중엽 · mid-14th century",
+      "medium": {
+       "ko": "비단에 먹·채색·금, 98.3×47.7cm",
+       "en": "Ink, colour and gold on silk, 98.3 × 47.7 cm"
+      },
+      "headline": {
+       "ko": "프리어 미술관(스미스소니언 국립아시아미술관), 워싱턴 D.C. · 14세기 중엽",
+       "en": "Freer Gallery of Art (Smithsonian National Museum of Asian Art), Washington, D.C. · mid-14th century"
+      },
+      "why": {
+       "ko": "찰스 랭 프리어가 1904년 파리의 질로 컬렉션 경매에서 중국 그림으로 알고 사들인 작품이다. 1965년 당시 큐레이터 제임스 케이힐이 고려 그림으로 다시 밝혔고, 미국에서 고려 불화로 확인된 첫 두 점 가운데 하나가 되었다. 버들가지를 꽂은 작은 병과 금빛으로 강조한 풍경이 고려 불화의 전성기 솜씨를 보여 준다.",
+       "en": "Charles Lang Freer bought it as a Chinese painting at the 1904 Paris sale of the Gillot collection. In 1965 the curator James Cahill reattributed it to Korea, making it one of the first two Goryeo Buddhist paintings identified in the United States. The small vase with its willow branch and the gold-touched landscape show Goryeo painting at its height."
+      },
+      "pd": true,
+      "commons": "Water-Moon Avalokitesvara (Freer Gallery of Art).jpg",
+      "sources": [
+       {
+        "label": "National Museum of Asian Art · Water-Moon Avalokiteshvara (F1904.13)",
+        "url": "https://asia.si.edu/object/F1904.13"
+       },
+       {
+        "label": "J. Keith Wilson · Goryeo Buddhist Paintings and their Transmission to the United States",
+        "url": "https://publications.asia.si.edu/goryeo/en/essay-wilson-goryeo-buddhist-paintings.php"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "지장보살 입상",
+       "en": "Standing Kṣitigarbha"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "1300–1350",
+      "medium": {
+       "ko": "비단에 먹·채색·금, 102.6×43.2cm",
+       "en": "Hanging scroll; ink, colour and gold on silk, 102.6 × 43.2 cm"
+      },
+      "headline": {
+       "ko": "클리블랜드 미술관 · 14세기 전반",
+       "en": "Cleveland Museum of Art · first half of the 14th century"
+      },
+      "why": {
+       "ko": "지팡이와 여의주를 든 젊은 승려의 모습으로, 지옥에 내려가 고통받는 이들을 건진다는 지장보살을 그렸다. 세계에 10점 남짓 남은 14세기 고려 지장보살도 가운데 하나로, 적외선 촬영에서 오른쪽 아래 '청룡공용(靑龍公用)'이라는 먹 글씨가 드러났다. 2025년 6월 미술관이 사들였고, 2026년 가을 《시왕》 특별전에서 처음 대중에게 공개되었다.",
+       "en": "Kṣitigarbha, the bodhisattva who descends into hell to rescue suffering souls, appears as a youthful monk holding a staff and a wish-fulfilling jewel. It is one of only about ten fourteenth-century Goryeo paintings of him known, and infrared photography revealed a small ink inscription at lower right: 'for the use of Lord Blue Dragon.' The museum acquired it in June 2025 and showed it publicly for the first time in its autumn 2026 Ten Kings of Hell exhibition."
+      },
+      "pd": true,
+      "img": "https://openaccess-cdn.clevelandart.org/2025.141/2025.141_print.jpg",
+      "imgCredit": {
+       "text": "Cleveland Museum of Art · CC0",
+       "url": "https://www.clevelandart.org/art/2025.141"
+      },
+      "sources": [
+       {
+        "label": "Cleveland Museum of Art · Standing Ksitigarbha (2025.141)",
+        "url": "https://www.clevelandart.org/art/2025.141"
+       },
+       {
+        "label": "Cleveland Museum of Art · Welcoming a World Treasure (2025)",
+        "url": "https://www.clevelandart.org/articles/welcoming-world-treasure"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "시왕도 가운데 제4 오관대왕",
+       "en": "The Fourth King of Hell"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 후반 · late 14th century",
+      "medium": {
+       "ko": "비단에 먹·채색·금니, 그림 63×45.3cm",
+       "en": "Hanging scroll; ink, colour and gold ink on silk, image 63 × 45.3 cm"
+      },
+      "headline": {
+       "ko": "클리블랜드 미술관 · 14세기 후반",
+       "en": "Cleveland Museum of Art · late 14th century"
+      },
+      "why": {
+       "ko": "저승에서 죽은 이를 심판하는 열 왕 가운데 넷째 왕이 가운데 앉아 판결을 지켜보고, 아래에서는 죄인들이 끓는 솥 속에서 벌을 받는다. 지금은 여섯 미술관에 흩어진 시왕도 열 폭이 클리블랜드 미술관 특별전 《시왕: 중세 한국의 사후 세계》(2026.10.11–2027.1.3)에서 1960년대 이후 처음 한자리에 모였다. 50년 넘게 행방을 몰랐던 제3왕 그림은 일본 군마현립근대미술관에서 다시 찾았다.",
+       "en": "The fourth of the ten kings who judge the dead sits at the centre overseeing his sentence, while below sinners suffer in a boiling cauldron. The ten scrolls of the set, now in six museums, were reunited for the first time since the 1960s in the Cleveland Museum of Art's exhibition Ten Kings of Hell: The Afterlife in Medieval Korea (11 Oct 2026–3 Jan 2027). The Third King, missing for more than fifty years, was found again at the Museum of Modern Art, Gunma, in Japan."
+      },
+      "record": {
+       "ko": "흩어진 열 폭, 60여 년 만의 재회 (~2027.1.3)",
+       "en": "Ten scattered scrolls reunited after 60 years (to 3 Jan 2027)"
+      },
+      "pd": true,
+      "img": "https://openaccess-cdn.clevelandart.org/2019.224/2019.224_print.jpg",
+      "imgCredit": {
+       "text": "Cleveland Museum of Art · CC0",
+       "url": "https://www.clevelandart.org/art/2019.224"
+      },
+      "sources": [
+       {
+        "label": "Cleveland Museum of Art · The Fourth King of Hell (2019.224)",
+        "url": "https://www.clevelandart.org/art/2019.224"
+       },
+       {
+        "label": "Cleveland Museum of Art · Ten Kings of Hell: The Afterlife in Medieval Korea",
+        "url": "https://www.clevelandart.org/exhibitions/ten-kings-hell-afterlife-medieval-korea"
+       },
+       {
+        "label": "Medievalists.net · Medieval Korean Visions of Hell Reunited (2026)",
+        "url": "https://www.medievalists.net/2026/10/medieval-korean-visions-of-hell-reunited-in-museum-exhibition/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "고국의 고려 불화",
+     "en": "Goryeo Paintings at Home"
+    },
+    "dek": {
+     "ko": "국내에 있는 고려 불화는 손에 꼽을 만큼입니다. 그래서 한 점 한 점이 국보와 보물로 지정되어 있고, 새로 돌아오는 그림은 뉴스가 됩니다.",
+     "en": "Only a handful of Goryeo Buddhist paintings are in Korea, so each one is a designated National Treasure or Treasure, and every homecoming makes the news."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "아미타삼존도",
+       "en": "Amitabha Triad"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 · 14th century",
+      "medium": {
+       "ko": "비단에 채색, 110×51cm",
+       "en": "Colour on silk, 110 × 51 cm"
+      },
+      "headline": {
+       "ko": "리움미술관, 서울 · 14세기 · 국보",
+       "en": "Leeum Museum of Art, Seoul · 14th century · National Treasure"
+      },
+      "why": {
+       "ko": "아미타불이 관음보살과 지장보살을 거느리고, 왼쪽 아래 작게 그려진 왕생자를 맞이하러 오는 내영도다. 보통 곁에 서는 대세지보살 대신 지장보살이 그려졌고, 고려 내영도 가운데 왕생자가 표현된 유일한 그림이다. 관음보살이 허리를 굽혀 연화대를 내미는 장면은 『관무량수경』의 맞이 장면을 충실히 옮겼다는 평을 듣는다. 1984년 국보로 지정되었다.",
+       "en": "Amitabha comes with the bodhisattvas Avalokiteśvara and Kṣitigarbha to welcome a newly reborn soul, painted small at lower left. Kṣitigarbha takes the place usually held by Mahāsthāmaprāpta, and it is the only Goryeo welcoming scene that shows the soul being received. Avalokiteśvara bends forward to offer a lotus seat, a faithful rendering of the welcoming scene in the Contemplation Sutra. It was designated a National Treasure in 1984."
+      },
+      "record": {
+       "ko": "고려 내영도 가운데 왕생자를 그린 유일한 예",
+       "en": "The only Goryeo welcoming scene showing the reborn soul"
+      },
+      "pd": true,
+      "commons": "Amitabha Triad (Leeum, Samsung Museum of Art).jpg",
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 아미타삼존도(리움미술관)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0034301"
+       },
+       {
+        "label": "Wikipedia · List of Goryeo Buddhist paintings",
+        "url": "https://en.wikipedia.org/wiki/List_of_Goryeo_Buddhist_paintings"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (아모레퍼시픽미술관)",
+       "en": "Water-Moon Avalokiteśvara (Amorepacific Museum of Art)"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "고려 후기 · late Goryeo",
+      "medium": {
+       "ko": "비단에 채색",
+       "en": "Colour on silk"
+      },
+      "headline": {
+       "ko": "아모레퍼시픽미술관, 서울 · 고려 후기 · 보물(2005)",
+       "en": "Amorepacific Museum of Art, Seoul · late Goryeo · Treasure (2005)"
+      },
+      "why": {
+       "ko": "한 쌍의 푸른 대나무와 버들가지를 꽂은 정병, 달처럼 둥근 신광까지 고려 수월관음도의 전형을 고루 갖췄다. 관음의 손과 발바닥에 금니로 그린 바퀴 무늬는 현존 수월관음도 가운데 10점 정도에만 보이고, 붉은 치마의 연꽃 무늬를 둥글게 그린 것도 드물다. 2005년 보물로 지정되었다.",
+       "en": "The paired green bamboo, the vase with its willow branch and the full-moon halo make it a textbook Goryeo Water-Moon Avalokiteśvara. The gold wheel marks on the bodhisattva's palms and soles appear in only about ten surviving examples, and the round lotus motifs on the red skirt are also rare. It was designated a Treasure in 2005."
+      },
+      "pd": true,
+      "commons": "수월관음도.jpg",
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 수월관음도(아모레퍼시픽미술관)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0069525"
+       },
+       {
+        "label": "아모레퍼시픽 · 《APMA, CHAPTER TWO》 보도자료(2020)",
+        "url": "https://www.apgroup.com/int/ko/news/2020-07-23.html"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "수월관음도 (국립중앙박물관)",
+       "en": "Water-Moon Avalokiteśvara (National Museum of Korea)"
+      },
+      "artist": {
+       "ko": "작자 미상(고려)",
+       "en": "Unidentified Goryeo painter"
+      },
+      "year": "14세기 중엽 · mid-14th century",
+      "medium": {
+       "ko": "비단에 채색",
+       "en": "Colour on silk"
+      },
+      "headline": {
+       "ko": "국립중앙박물관, 서울 · 14세기 중엽 · 2016년 기증",
+       "en": "National Museum of Korea, Seoul · mid-14th century · donated 2016"
+      },
+      "why": {
+       "ko": "2016년 윤동한 한국콜마 회장이 일본에서 사들여 기증하면서, 국립중앙박물관이 처음으로 소장하게 된 고려 수월관음도다. 그때까지 국내 박물관의 고려 수월관음도는 리움과 호림 등에 있는 다섯 점뿐이었다. 화면은 어둡지만, 박물관은 과학 조사로 원래의 그림 요소가 남아 있고 두 차례 수리 때도 덧칠은 없었다고 밝혔다.",
+       "en": "Bought in Japan and donated in 2016 by Yoon Dong-han, chairman of Kolmar Korea, it became the first Goryeo Water-Moon Avalokiteśvara in the National Museum of Korea. Until then only five such paintings were in Korean museums, among them the Leeum and the Horim. The surface is dark, but the museum reported that scientific study found the original painting intact, with no repainting in two past restorations."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "Korea JoongAng Daily · Goryeo masterpiece is donated to museum (2016)",
+        "url": "https://www.koreajoongangdaily.com/lifestyle/goryeo-masterpiece-is-donated-to-museum/10801547"
+       },
+       {
+        "label": "세계일보 · 고려불화 수월관음도 기증 (2016)",
+        "url": "https://www.segye.com/newsView/20161023001437"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품은 13~14세기 고려의 그림으로 퍼블릭 도메인입니다. 소장처·연도·크기는 한국민족문화대백과사전과 소장처 자료, 일본 문화청 데이터베이스, 스마트히스토리, 언론 보도 가운데 두 곳 이상을 대조했습니다(2026년 12월 28일 기준). 고려 불화의 현존 수는 자료에 따라 약 160점, 165점 남짓으로 조금 다릅니다. 서구방 그림과 아모레퍼시픽미술관 그림은 자료마다 크기가 조금 달라 적지 않았고, 국립중앙박물관 그림의 크기는 한 곳에서만 확인되어 뺐습니다. 혜허의 그림은 화풍으로 추정한 연대입니다. 가가미 신사 그림은 현재 사가현립박물관에 맡겨 보관한다는 자료도 있습니다. 메트로폴리탄 미술관·클리블랜드 미술관 이미지는 각 미술관의 퍼블릭 도메인 공개 이미지이고, 나머지는 커먼즈 파일 이름을 커먼즈 검색으로 확인한 것만 썼습니다. 센오쿠하쿠코칸·센소지·다이토쿠지·국립중앙박물관 그림은 해당 파일을 확인하지 못해 글 카드로 보여 드립니다. 클리블랜드 특별전은 2027년 1월 3일에 끝납니다.",
+   "en": "All works are thirteenth- and fourteenth-century Goryeo paintings in the public domain. Locations, dates and sizes were checked against at least two of the Encyclopedia of Korean Culture, the holding institutions, Japan's Agency for Cultural Affairs database, Smarthistory and press reports (as of 28 December 2026). Counts of surviving Goryeo Buddhist paintings vary slightly between about 160 and 165. Sizes are omitted for the Seo Gu-bang and Amorepacific paintings, where sources differ slightly, and for the National Museum of Korea painting, where only one source gives them. The date of Hyeheo's painting is a stylistic estimate. Some sources state that the Kagami Shrine painting is now kept on deposit at the Saga Prefectural Museum. Images from The Met and the Cleveland Museum of Art are the museums' own public-domain images; the others are Commons files whose names were confirmed through Commons search. The Sen-oku, Sensō-ji, Daitoku-ji and National Museum of Korea paintings appear as text cards because no matching file could be confirmed. The Cleveland exhibition closes on 3 January 2027."
+  }
+ },
+ {
   "id": "blake-200-eleven",
   "asof": "2026.12.25",
   "kicker": {

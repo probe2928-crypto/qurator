@@ -1,0 +1,96 @@
+{
+ "id": "w-monet-redkerchief",
+ "segs": [
+  {
+   "ko": "하얀 눈밭에 붉은 점 하나가 지나갑니다. 망토를 두른 여인이 유리문 밖을 걸어가다, 잠깐 이쪽을 돌아봅니다.",
+   "en": "A single red shape moves across the white snow. A woman wrapped in a cape is walking past the glass doors of a house, and for a moment she turns her head and glances in at us.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  },
+  {
+   "ko": "클로드 모네의 붉은 망토입니다. 캔버스에 유채로 그렸고, 높이는 1미터에 조금 못 미칩니다. 1958년부터 미국 클리블랜드 미술관에 있습니다.",
+   "en": "This is The Red Kerchief, by Claude Monet. It is oil on canvas, just under a metre high, and it has been in the Cleveland Museum of Art since 1958.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "모네는 1840년에 태어나 노르망디의 항구 르아브르에서 자랐습니다. 그곳에서 만난 화가 부댕이 그에게 처음으로 밖에 나가 그리라고 권했습니다.",
+   "en": "Monet was born in 1840 and spent his youth in the Normandy port of Le Havre. There he met the painter Eugène Boudin, who was the first to encourage him to take his easel outdoors and paint directly from nature.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.05
+  },
+  {
+   "ko": "미술관에 따르면 여인은 모네의 첫 아내 카미유입니다. 장소는 파리 근교 아르장퇴유의 집으로, 눈 오는 날 프랑스식 유리문 앞을 지나는 순간입니다.",
+   "en": "According to the museum, the woman is Monet's first wife, Camille. The place is their house at Argenteuil, near Paris, and we see her on a snowy day as she passes the French doors.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "카미유는 1865년 무렵 모네를 만나 그의 모델이 되었습니다. 두 사람은 1870년에 결혼했고, 1871년부터 일곱 해 동안 아르장퇴유에 살았습니다. 그녀는 모네의 그림 쉰 점가량에 등장합니다.",
+   "en": "Camille met Monet around 1865 and became his model. They married in 1870 and from 1871 lived for seven years at Argenteuil. She appears in some fifty of his paintings.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "이제 유리문 안쪽 틀을 보십시오. 우리는 따뜻한 방 안에 서 있고, 그녀는 차가운 바깥에 있습니다. 창틀이 두 세계를 가릅니다.",
+   "en": "Now look at the frame of the glass doors. We stand inside a warm room, and she is outside in the cold, already moving past. The window frame divides the two worlds, and her glance is the only thing that crosses it.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "얼굴로 다가가 보십시오. 얼굴은 재빠르게 찍은 몇 번의 물감 점으로만 그렸습니다. 그런데도 돌아보는 눈길만은 또렷이 느껴집니다.",
+   "en": "Move in close to her face. It is made of nothing more than a few quick daubs of paint, and yet her glance back towards us is unmistakable.",
+   "x": 0.5,
+   "y": 0.45,
+   "z": 2.0
+  },
+  {
+   "ko": "미술관은 이 얼굴을 대담한 인상주의 기법의 예로 꼽습니다. 눈과 나무도 마찬가지로, 흰색과 초록을 섞지 않고 굵게 끊어 칠했습니다.",
+   "en": "The museum calls this face a radically bold example of the Impressionist technique. The snow and trees are treated the same way, in broad, broken strokes of pure white and green, never smoothly blended.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.5
+  },
+  {
+   "ko": "그 흰 세상 한가운데 붉은 망토가 불꽃처럼 빛납니다. 카미유가 나오는 모네의 눈 풍경은 이 그림 하나뿐인 것으로 알려져 있습니다.",
+   "en": "In the middle of that white world the red cape glows like a flame. As far as is known, this is the only snow scene by Monet in which Camille appears.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.6
+  },
+  {
+   "ko": "모네는 이 그림을 팔지 않았습니다. 미술관은 그가 평생 곁에 둘 만큼 특별히 아꼈다고 전합니다. 카미유는 1879년, 서른두 살에 세상을 떠났습니다.",
+   "en": "Monet never sold this picture. The museum says it was so special to him that he kept it with him for his entire life. Camille died in 1879, at the age of thirty-two.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.2
+  },
+  {
+   "ko": "그녀는 베퇴유에서 병으로 숨졌고, 모네는 임종을 맞은 아내의 얼굴도 그림으로 남겼습니다. 이 눈 오는 날의 그림은 그보다 몇 해 앞선, 함께한 시절의 한 장면입니다.",
+   "en": "She died of illness at Vétheuil, and Monet painted her face once more as she lay on her deathbed. This snowy scene comes from several years earlier, from the time they shared at Argenteuil with their young son Jean.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "1926년 모네가 세상을 떠난 뒤 그림은 아들 미셸에게 갔고, 디자이너 에드워드 몰리뉴와 클리블랜드의 수집가 레너드 해나를 거쳐 미술관에 기증되었습니다.",
+   "en": "After Monet died in 1926, the painting went to their son Michel, then passed to the designer Edward Molyneux and the Cleveland collector Leonard Hanna, who left it to the museum.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.1
+  },
+  {
+   "ko": "한 걸음 물러나 다시 보십시오. 눈 오는 날, 문밖을 스쳐 간 한순간입니다. 오늘, 곁에 있는 사람이 돌아보는 눈길을 한 번 오래 기억해 보시기 바랍니다.",
+   "en": "Step back and look again: one passing moment outside a door on a snowy day. Today, try to remember for a long while the glance of someone close to you.",
+   "x": 0.5,
+   "y": 0.5,
+   "z": 1.0
+  }
+ ]
+}
