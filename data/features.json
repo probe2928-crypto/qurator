@@ -1,5 +1,553 @@
 [
  {
+  "id": "korea-exhibitions-2027-january",
+  "asof": "2026.12.30",
+  "kicker": {
+   "ko": "국내 전시",
+   "en": "Exhibitions in Korea"
+  },
+  "title": {
+   "ko": "새해 첫 달, 지금 꼭 봐야 할 국내 전시 12",
+   "en": "Twelve Exhibitions to See in Korea This January"
+  },
+  "dek": {
+   "ko": "1월 22일 한가람미술관이 우피치의 보티첼리로 다시 문을 엽니다. 서울의 서양 명화전부터 청주·진주의 국보와 보물, 부산·광양·대구의 근대미술까지, 새해 첫 달에 볼 전시 열둘을 골랐습니다.",
+   "en": "On 22 January the Hangaram Art Museum reopens with Botticelli from the Uffizi. From Western masterpieces in Seoul to national treasures in Cheongju and Jinju and modern art in Busan, Gwangyang and Daegu, here are twelve exhibitions for the first month of the year."
+  },
+  "intro": {
+   "ko": "겨울방학과 설 연휴가 겹치는 1월은 미술관이 가장 붐비는 달입니다. 올해는 2025년 가을부터 문을 닫았던 예술의전당 한가람미술관이 1월 22일 재개관하며 피렌체 우피치와 로테르담 보이만스의 소장품을 잇달아 들여옵니다. 국립중앙박물관에서는 조선 문인화가 이인상과 돈황 사경이, 지역 국립박물관에서는 국보 〈송시열 초상〉과 보물 〈소상팔경도〉가 관람객을 기다립니다.\n세 갈래로 나눴습니다. 박물관에서 만나는 옛 그림과 글씨, 새해에 도착하는 서양 명화, 그리고 근대와 지금의 한국 미술입니다. 12월 9일 특집에서 소개한 전시는 뺐고, 기간과 장소는 미술관 공식 안내와 언론 보도를 대조해 적었습니다. 돈황 사경 전시는 1월 24일, 부산시립미술관 재개관전은 2월 14일에 끝나니 먼저 챙기세요.",
+   "en": "January, when the winter school holidays meet the Lunar New Year, is the busiest month in Korean museums. This year the Hangaram Art Museum at the Seoul Arts Center, closed since autumn 2025, reopens on 22 January with collections from the Uffizi in Florence and the Boijmans in Rotterdam. At the National Museum of Korea, the literati painter Yi In-sang and the Dunhuang sutras are on view, while regional national museums show the National Treasure portrait of Song Si-yeol and the Treasure Eight Views of the Xiao and Xiang Rivers.\nWe follow three paths: old painting and calligraphy in the museums, Western masterpieces arriving for the new year, and modern and contemporary Korean art. Exhibitions from our 9 December feature are left out, and dates and venues were checked against official museum pages and press reports. The Dunhuang display closes on 24 January and the Busan reopening show on 14 February, so see those first."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20Pallade%20e%20il%20centauro%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Korea-National.Treasure-239-Song.Siyeol-Joseon-NMK.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Modigliani.Maternité.JPG?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Poppy%20Field%20-%20Google%20Art%20Project%20(430231).jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "박물관에서 만나는 옛 그림과 글씨",
+     "en": "Old Painting and Calligraphy in the Museums"
+    },
+    "dek": {
+     "ko": "국립중앙박물관 상설관의 두 전시는 무료입니다. 청주와 진주에서는 국보와 보물이 오랜만에 진품으로 걸립니다.",
+     "en": "The two displays in the National Museum of Korea's permanent galleries are free; in Cheongju and Jinju, a National Treasure and a Treasure are shown in the original."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "나무와 바위 (수석도)",
+       "en": "Trees and Rock"
+      },
+      "artist": {
+       "ko": "이인상",
+       "en": "Yi In-sang"
+      },
+      "year": "1738",
+      "medium": {
+       "ko": "종이에 먹",
+       "en": "Ink on paper"
+      },
+      "headline": {
+       "ko": "아는 사람만 아는 문인화가, 이인상 · 국립중앙박물관 서화1실 · 2026.11.27–2027.03.14 (무료)",
+       "en": "Yi In-sang, the Literati Painter Known to Those Who Know · National Museum of Korea, Painting and Calligraphy Gallery 1 · 27 Nov 2026–14 Mar 2027 (free)"
+      },
+      "why": {
+       "ko": "정선·김홍도·김정희에 이어 서화실이 꺼낸 네 번째 조선 서화가로, 보물 《원령첩》과 〈설송도〉·〈검선도〉 등 21건 22점이 나옵니다. 1월에는 그가 스물아홉에 그린 〈나무와 바위〉가 '이 계절의 명작'으로 걸리고(1월 27일까지), 1월 28일부터는 금강산 폭포의 뼈대만 그린 〈구룡연〉으로 바뀝니다. 담박하고 서툰 듯한 붓질로 사물의 본질을 그리려 한 문인화의 이상을 가장 가까이에서 볼 수 있는 자리입니다.",
+       "en": "The fourth in the gallery's series on great Joseon painters, after Jeong Seon, Kim Hong-do and Kim Jeong-hui, it shows 21 entries (22 objects), including the Treasure album Wollyeongcheop, Pine in Snow and The Sword Immortal. Through 27 January the featured masterpiece is Trees and Rock, painted when he was 29; from 28 January it is replaced by Guryongyeon, a waterfall in the Diamond Mountains reduced to its bare bones. It is the closest view of the literati ideal of painting the essence of things with a plain, deliberately unpolished brush."
+      },
+      "record": {
+       "ko": "국립중앙박물관 이인상 전시, 약 16년 만",
+       "en": "The museum's first Yi In-sang show in about 16 years"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "국립중앙박물관 · 아는 사람만 아는 문인화가, 이인상",
+        "url": "https://www.museum.go.kr/MUSEUM/contents/M0202010000.do?menuId=current&exhiSpThemId=3888807&schM=view&listType=list"
+       },
+       {
+        "label": "연합뉴스 · 국립중앙박물관 이인상 주제전",
+        "url": "https://yna.co.kr/view/AKR20261127081300005"
+       },
+       {
+        "label": "뉴시스 · 이인상 서화실 전시",
+        "url": "https://mobile.newsis.com/view/NISX20261127_0003885975"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "『대지도론』 권12 (돈황 사경)",
+       "en": "Dazhidu lun, Scroll 12 (Dunhuang sutra manuscript)"
+      },
+      "artist": {
+       "ko": "작가 미상 (수나라 사경승)",
+       "en": "Unknown scribe, Sui dynasty"
+      },
+      "year": "c. 593",
+      "medium": {
+       "ko": "사경 두루마리",
+       "en": "Handwritten sutra scroll"
+      },
+      "headline": {
+       "ko": "천년의 봉인을 열다 – 돈황 불교 사경 소장품 특별공개 · 국립중앙박물관 세계문화관 중앙아시아실 · 2026.10.23–2027.01.24 (무료)",
+       "en": "Opening a Thousand-Year Seal: Dunhuang Buddhist Sutras · National Museum of Korea, Central Asian Gallery · 23 Oct 2026–24 Jan 2027 (free)"
+      },
+      "why": {
+       "ko": "국립중앙박물관 소장 4권과 서울대 규장각 소장 1권, 국내에 있는 돈황 사경 다섯 권을 처음으로 한자리에 공개하는 전시입니다. 모두 20세기 초 돈황 막고굴의 장경동에서 나온 필사본 계열로, 그 가운데 『대지도론』 권12는 593년 무렵 수나라 때 베껴 쓴 것입니다. 1월 24일에 끝나니 새해 첫 달 안에 서둘러야 합니다.",
+       "en": "For the first time, all five Dunhuang sutra manuscripts held in Korea, four from the National Museum and one from the Kyujanggak archive of Seoul National University, are shown together. They belong to the hoard of manuscripts found in the sealed library cave at Mogao in the early twentieth century, and scroll 12 of the Dazhidu lun was copied around 593, in the Sui dynasty. It closes on 24 January, so this is one to catch early."
+      },
+      "record": {
+       "ko": "국내 소장 돈황 사경 첫 공개",
+       "en": "First public showing of the Dunhuang sutras in Korea"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "동아일보 · 국립중앙박물관 돈황 사경 공개",
+        "url": "https://donga.com/news/Culture/article/all/20261027/134915257/1"
+       },
+       {
+        "label": "불교신문 · 천년의 봉인을 열다",
+        "url": "http://ibulgyo.com/news/articleView.html?idxno=443600"
+       },
+       {
+        "label": "코리안센터뉴스 · 중앙아시아실 천년의 봉인을 열다",
+        "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1428775"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "송시열 초상",
+       "en": "Portrait of Song Si-yeol"
+      },
+      "artist": {
+       "ko": "작가 미상",
+       "en": "Unknown painter"
+      },
+      "year": "조선 18세기 · 18th century",
+      "medium": {
+       "ko": "비단에 채색, 89.7×67.3cm, 국보",
+       "en": "Colour on silk, 89.7 × 67.3 cm, National Treasure"
+      },
+      "headline": {
+       "ko": "우암 송시열의 마지막 당부, 直(곧음) · 국립청주박물관 청명관 · 2026.12.23–2027.03.14",
+       "en": "Song Si-yeol's Last Request: Uprightness · Cheongju National Museum · 23 Dec 2026–14 Mar 2027"
+      },
+      "why": {
+       "ko": "박물관 개관 40주년과 송시열 탄생 420주년에 맞춘 테마전으로, 국립중앙박물관의 국보 〈송시열 초상〉이 청주에 옵니다. 검은 복건과 흰 유복의 흑백 대비, 갈색 선으로만 그린 주름이 엄정한 인상을 만드는 초상으로, 위쪽에는 1778년 정조가 지은 찬문이 적혀 있습니다. 초상화 밑그림 2점과 『송자대전』, 처음 공개하는 「금오계첩」(1699)도 함께 나옵니다.",
+       "en": "Marking the museum's 40th anniversary and the 420th birthday of the Confucian statesman Song Si-yeol, this display brings the National Treasure portrait from the National Museum of Korea to Cheongju. Black headcloth against white scholar's robe, wrinkles drawn only in brown line: the portrait is severe and exact, and above it is a eulogy composed by King Jeongjo in 1778. Two preparatory drawings, Song's collected works and the Geumo gyecheop album of 1699, shown for the first time, accompany it."
+      },
+      "pd": true,
+      "commons": "Korea-National.Treasure-239-Song.Siyeol-Joseon-NMK.jpg",
+      "sources": [
+       {
+        "label": "한국민족문화대백과사전 · 송시열 초상",
+        "url": "https://encykorea.aks.ac.kr/Article/E0030899"
+       },
+       {
+        "label": "한겨레 · 국립청주박물관 우암 송시열의 마지막 당부",
+        "url": "https://www.hani.co.kr/arti/society/ngo/1292836.html"
+       },
+       {
+        "label": "뉴스미터 · 국립청주박물관 송시열 테마전",
+        "url": "https://newsmeter.co.kr/article/1005529"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "소상팔경도 (8폭)",
+       "en": "Eight Views of the Xiao and Xiang Rivers"
+      },
+      "artist": {
+       "ko": "작가 미상",
+       "en": "Unknown painter"
+      },
+      "year": "조선 전기 · Early Joseon",
+      "medium": {
+       "ko": "종이에 먹, 8폭, 보물",
+       "en": "Ink on paper, eight panels, Treasure"
+      },
+      "headline": {
+       "ko": "두암 김용두 기증 30년 기념 특별전, 나의 인생 박물관 · 국립진주박물관 기획전시실·두암실 · 2026.09.22–2027.02.28",
+       "en": "My Life Museum: 30 Years of the Kim Yong-du Gift · Jinju National Museum · 22 Sep 2026–28 Feb 2027"
+      },
+      "why": {
+       "ko": "재일교포 실업가 김용두(1922–2003)가 1997년부터 고향 가까운 진주에 기증한 164건 197점 가운데 146건 173점이 나오는, 역대 최대 규모의 기증품 전시입니다. 중심은 조선 전기 산수화의 걸작으로 꼽히는 보물 〈소상팔경도〉로, 진주에서 15년 만에 진품이 공개됩니다. 한 사람이 타향에서 모은 문화유산이 기증을 통해 모두의 것이 되는 과정을 따라갑니다.",
+       "en": "Of the 197 objects that the Korean-Japanese businessman Kim Yong-du (1922–2003) gave to the museum near his hometown from 1997, 173 are on view, the largest showing of the gift ever. At its centre is the Treasure Eight Views of the Xiao and Xiang Rivers, counted among the masterpieces of early Joseon landscape painting and shown in Jinju for the first time in 15 years. The exhibition traces how one man's collection, gathered far from home, became everyone's heritage."
+      },
+      "record": {
+       "ko": "진품 공개, 진주에서 15년 만",
+       "en": "Original shown in Jinju for the first time in 15 years"
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "국립진주박물관 · 나의 인생 박물관",
+        "url": "https://jinju.museum.go.kr/kor/html/sub02/0202.html?mng_no=152&mode=V"
+       },
+       {
+        "label": "연합뉴스 · 진주박물관 두암 김용두 기증 특별전 개막",
+        "url": "https://www.yna.co.kr/view/AKR20260921160500052"
+       },
+       {
+        "label": "경남도민신문 · 나의 인생 박물관",
+        "url": "http://gndomin.com/news/articleView.html?idxno=497733"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "새해에 도착하는 서양 명화",
+     "en": "Western Masterpieces Arriving for the New Year"
+    },
+    "dek": {
+     "ko": "다시 문을 여는 한가람미술관의 두 재개관전과, 대구·여의도에서 이어지는 근대 거장들의 전시입니다.",
+     "en": "The two reopening shows at the Hangaram Art Museum, and modern masters in Daegu and Yeouido."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "팔라스와 켄타우로스",
+       "en": "Pallas and the Centaur"
+      },
+      "artist": {
+       "ko": "산드로 보티첼리",
+       "en": "Sandro Botticelli"
+      },
+      "year": "c. 1480–85",
+      "medium": {
+       "ko": "캔버스에 템페라",
+       "en": "Tempera on canvas"
+      },
+      "headline": {
+       "ko": "우피치미술관 특별전: 보티첼리, 르네상스의 서막을 열다 · 예술의전당 한가람미술관 1·2전시실 · 2027.01.22–2027.05.30 (월요일 휴관)",
+       "en": "Uffizi Special Exhibition: Botticelli and the Dawn of the Renaissance · Hangaram Art Museum, Seoul Arts Center · 22 Jan–30 May 2027 (closed Mondays)"
+      },
+      "why": {
+       "ko": "리모델링을 마치고 다시 문을 여는 한가람미술관의 재개관전으로, 우피치 소장품 51점이 서울에 옵니다. 그 가운데 보티첼리가 10점으로, 지혜의 여신이 반인반마의 켄타우로스를 붙잡은 〈팔라스와 켄타우로스〉와 〈동방박사의 경배〉가 함께 옵니다. 메디치 가문의 피렌체에서 르네상스가 어떻게 열렸는지를 원화로 볼 드문 기회입니다.",
+       "en": "The reopening show of the renovated Hangaram Art Museum brings 51 works from the Uffizi to Seoul, ten of them by Botticelli, among them Pallas and the Centaur, in which the goddess of wisdom grips a half-man, half-horse, and The Adoration of the Magi. It is a rare chance to see in the original how the Renaissance opened in the Florence of the Medici."
+      },
+      "record": {
+       "ko": "국내 보티첼리 전시 역대 최대(10점)",
+       "en": "The largest Botticelli showing ever in Korea (ten works)"
+      },
+      "pd": true,
+      "commons": "Sandro Botticelli - Pallade e il centauro - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "예술의전당 · 우피치미술관 특별전",
+        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82980"
+       },
+       {
+        "label": "한국경제 · 우피치 명작 51점 서울에",
+        "url": "https://www.hankyung.com/article/2026111854991"
+       },
+       {
+        "label": "더프리뷰 · 한가람미술관 2027년 1월 재개관",
+        "url": "http://thepreview.co.kr/news/articleView.html?idxno=13360"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "양귀비 들판",
+       "en": "Poppy Field"
+      },
+      "artist": {
+       "ko": "클로드 모네",
+       "en": "Claude Monet"
+      },
+      "year": "1881",
+      "medium": {
+       "ko": "캔버스에 유채",
+       "en": "Oil on canvas"
+      },
+      "headline": {
+       "ko": "새로운 지평: 모네에서 몬드리안까지 · 예술의전당 한가람미술관 3·4전시실 · 2027.01.28–2027.05.30 (월요일 휴관)",
+       "en": "New Horizons: From Monet to Mondrian · Hangaram Art Museum, Seoul Arts Center · 28 Jan–30 May 2027 (closed Mondays)"
+      },
+      "why": {
+       "ko": "네덜란드 로테르담의 보이만스 판뵈닝언 미술관 소장품으로 사실주의에서 추상까지 서양 근대미술 100년을 짚는 전시입니다. 모네의 〈양귀비 들판〉과 함께 드가 〈열네 살의 어린 무용수〉, 반 고흐 〈아르망 룰랭의 초상〉, 몬드리안 〈구성 No. II〉가 나옵니다. 소장품을 모두 열어 보이는 보이만스의 수장고 '디포'를 소개하는 섹션도 따로 마련됩니다.",
+       "en": "Drawn from the Museum Boijmans Van Beuningen in Rotterdam, this exhibition traces a century of modern Western art from Realism to abstraction. Alongside Monet's Poppy Field come Degas's Little Dancer Aged Fourteen, Van Gogh's Portrait of Armand Roulin and Mondrian's Composition No. II. A separate section introduces the Depot, Boijmans's open storage building where the whole collection can be seen."
+      },
+      "pd": true,
+      "commons": "Claude Monet - Poppy Field - Google Art Project (430231).jpg",
+      "sources": [
+       {
+        "label": "예술의전당 · 새로운 지평: 모네에서 몬드리안까지",
+        "url": "https://www.sac.or.kr/site/main/show/show_view?SN=82979"
+       },
+       {
+        "label": "뉴시스 · 한가람미술관 재개관 특별전",
+        "url": "https://mobile.newsis.com/view/NISX20261202_0003891954"
+       },
+       {
+        "label": "Museum Boijmans Van Beuningen · Poppy Field",
+        "url": "https://www.boijmans.nl/en/collection/artworks/3908"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "모성",
+       "en": "Maternité"
+      },
+      "artist": {
+       "ko": "아메데오 모딜리아니",
+       "en": "Amedeo Modigliani"
+      },
+      "year": "1919",
+      "medium": {
+       "ko": "캔버스에 유채, 130×81cm",
+       "en": "Oil on canvas, 130 × 81 cm"
+      },
+      "headline": {
+       "ko": "피카소에서 키키 스미스까지 – 모더니티의 초상 · 대구미술관 1전시실 · 2026.11.17–2027.03.14",
+       "en": "From Picasso to Kiki Smith: Portraits of Modernity · Daegu Art Museum, Gallery 1 · 17 Nov 2026–14 Mar 2027"
+      },
+      "why": {
+       "ko": "한불수교 140주년을 맞아 대구미술관과 프랑스 릴의 LaM이 서로의 소장품으로 꾸린 교류전으로, 초상이라는 주제 아래 약 100점을 일곱 갈래로 묶었습니다. 모딜리아니가 세상을 떠나기 한 해 전에 그린 〈모성〉은 퐁피두센터 소장으로 LaM에 장기 대여된 작품이며, 피카소·브라크·레제·미로와 LaM의 아르 브뤼 컬렉션, 키키 스미스·이불까지 이어집니다.",
+       "en": "Marking 140 years of Korea–France relations, Daegu Art Museum and LaM in Lille built this exchange from their two collections: about 100 works on the theme of the portrait, grouped in seven sections. Modigliani's Maternité, painted the year before he died, belongs to the Centre Pompidou and is on long-term loan to LaM; around it are Picasso, Braque, Léger and Miró, LaM's celebrated Art Brut collection, and contemporary artists from Kiki Smith to Lee Bul."
+      },
+      "pd": true,
+      "commons": "Modigliani.Maternité.JPG",
+      "sources": [
+       {
+        "label": "Centre Pompidou · Maternité (AM 1994-425)",
+        "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cMdzX99"
+       },
+       {
+        "label": "문화체육관광부 문화예술공연 · 모더니티의 초상",
+        "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=77785"
+       },
+       {
+        "label": "데일리아트 · 대구미술관 모더니티의 초상",
+        "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6707"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "모란디 회고전 원작 80여 점",
+       "en": "Some 80 original works by Morandi"
+      },
+      "artist": {
+       "ko": "조르조 모란디",
+       "en": "Giorgio Morandi"
+      },
+      "year": "1910s–1960s",
+      "medium": {
+       "ko": "유화·에칭·드로잉·수채",
+       "en": "Oil paintings, etchings, drawings, watercolours"
+      },
+      "headline": {
+       "ko": "조르조 모란디 · 더현대 서울 6층 ALT.1 · 2026.11.21–2027.03.01",
+       "en": "Giorgio Morandi · ALT.1, The Hyundai Seoul · 21 Nov 2026–1 Mar 2027"
+      },
+      "why": {
+       "ko": "평생 볼로냐의 작업실에서 병과 그릇만 되풀이해 그린 이탈리아 화가 모란디의 전시로, 볼로냐 모란디 미술관과 함께 꾸렸습니다. 유화 49점과 에칭·드로잉·수채 등 80여 점이 나오며, 우피치가 소장한 1924년 〈자화상〉이 국내에 처음 공개됩니다. 2014년 국립현대미술관 덕수궁관 이후 12년 만에 열리는 국내 최대 규모의 모란디 전시입니다.",
+       "en": "Morandi spent his life painting the same bottles and jars in his studio in Bologna. Organised with the Museo Morandi in Bologna, this show brings more than 80 works, including 49 oil paintings, and the Uffizi's Self-Portrait of 1924 is shown in Korea for the first time. It is the largest Morandi exhibition ever held in Korea, twelve years after the one at MMCA Deoksugung in 2014."
+      },
+      "record": {
+       "ko": "국내 모란디 전시 역대 최대",
+       "en": "The largest Morandi exhibition in Korea"
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "뉴스1 · 조르조 모란디 전",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6347133"
+       },
+       {
+        "label": "문화매거진 · 조르조 모란디",
+        "url": "https://munwhamagazine.co.kr/news/articleView.html?idxno=6368"
+       },
+       {
+        "label": "VISIT SEOUL · GIORGIO MORANDI",
+        "url": "https://korean.visitseoul.net/exhibition/GIORGIO-MORANDI/KOP307eid"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "근대와 지금, 한국의 미술관",
+     "en": "Modern and Contemporary, in Korea's Museums"
+    },
+    "dek": {
+     "ko": "피란수도 부산의 미술에서 생성형 인공지능까지, 한국 미술관들이 저마다의 질문을 던집니다.",
+     "en": "From the art of wartime Busan to generative AI, Korean museums each pose their own questions."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "해당화",
+       "en": "Sweetbriar (Haedanghwa)"
+      },
+      "artist": {
+       "ko": "이인성",
+       "en": "Lee In-sung"
+      },
+      "year": "1944",
+      "medium": {
+       "ko": "캔버스에 유채, 228.5×146cm, 개인 소장",
+       "en": "Oil on canvas, 228.5 × 146 cm, private collection"
+      },
+      "headline": {
+       "ko": "그러나 우리는 아직도 이 바다 높은 물결 위에 있다: 1945-1953 · 부산시립미술관 본관 2층 · 2026.09.17–2027.02.14 (무료)",
+       "en": "Still We Are Borne on These Waves: 1945–1953 · Busan Museum of Art · 17 Sep 2026–14 Feb 2027 (free)"
+      },
+      "why": {
+       "ko": "2년 가까운 리노베이션을 마친 부산시립미술관의 재개관 특별전으로, 광복부터 정전까지 피란수도 부산을 거쳐 간 미술을 작품 250여 점과 자료 450여 점으로 되짚습니다. 이중섭·박수근·김종식·양달석 등 50여 명이 참여하고, 광복 한 해 전 이인성이 그린 대작 〈해당화〉가 시대의 문턱을 엽니다.",
+       "en": "The reopening exhibition of the Busan Museum of Art, after a renovation of nearly two years, revisits the art of 1945 to 1953, when Busan was the wartime refugee capital, through some 250 works and 450 documents. Around fifty artists take part, among them Lee Jung-seob, Park Soo-keun, Kim Jong-sik and Yang Dal-seok, and Lee In-sung's large Sweetbriar, painted the year before liberation, opens the door to the period."
+      },
+      "pd": true,
+      "sources": [
+       {
+        "label": "문화체육관광부 문화예술공연 · 그러나 우리는 아직도 이 바다 높은 물결 위에 있다",
+        "url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=75449"
+       },
+       {
+        "label": "부산시립미술관 · 전시 안내",
+        "url": "https://art.busan.go.kr/tblTsite07Display/viewFutureClient.nm?id=20260913112010274"
+       },
+       {
+        "label": "헤럴드경제 · 부산시립미술관 2년 만에 재개관",
+        "url": "https://www.heraldk.com/article/2026091701045470880"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "가족도",
+       "en": "Family Portrait"
+      },
+      "artist": {
+       "ko": "배운성",
+       "en": "Bae Un-soung"
+      },
+      "year": "1930–35",
+      "medium": {
+       "ko": "회화, 국가등록문화유산",
+       "en": "Painting, Registered National Heritage"
+      },
+      "headline": {
+       "ko": "배운성: 이방인의 초상 · 전남미술관(광양) 6–9전시실 · 2026.11.10–2027.02.28",
+       "en": "Bae Un-soung: Portrait of a Stranger · Jeonnam Museum of Art, Gwangyang · 10 Nov 2026–28 Feb 2027"
+      },
+      "why": {
+       "ko": "한국인 최초로 유럽에 미술 유학을 간 배운성의 1930년대 회화와 목판화, 기록 자료를 모은 회고전입니다. 한 집안의 여러 세대를 한 화면에 세운 〈가족도〉는 국가등록문화유산으로, 그림 속 인물들이 누구인지를 두고 오래 논의가 이어져 온 근대미술의 수수께끼 같은 작품입니다. 회화와 목판화 47점이 그가 유럽에서 이방인으로 보낸 시간을 되짚습니다.",
+       "en": "A retrospective of Bae Un-soung, the first Korean to go to Europe to study painting, with his paintings and woodcuts of the 1930s and archival material. His Family Portrait, which gathers several generations of one household in a single picture, is a Registered National Heritage item, and who exactly its sitters are has long been debated, making it one of the riddles of modern Korean art. Some 47 paintings and woodcuts retrace the years he spent as a stranger in Europe."
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "전남미술관 · 배운성: 이방인의 초상",
+        "url": "https://jma.jeonnam-gwangju.go.kr/www/dspy/view/247"
+       },
+       {
+        "label": "뉴스1 · 배운성 회고전",
+        "url": "https://news1.kr/life-culture/performance-exhibition/6348290"
+       },
+       {
+        "label": "뉴시스 · 배운성: 이방인의 초상",
+        "url": "https://newsis.com/view/NISX20261110_0003861539"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "TV를 위한 선",
+       "en": "Zen for TV"
+      },
+      "artist": {
+       "ko": "백남준",
+       "en": "Nam June Paik"
+      },
+      "year": "1963 (1995)",
+      "medium": {
+       "ko": "미디어 설치",
+       "en": "Media installation"
+      },
+      "headline": {
+       "ko": "기술의 노스탤지어 · 국립현대미술관 청주 5층 기획전시실 · 2026.11.06–2027.03.14",
+       "en": "Nostalgia for Technology · MMCA Cheongju · 6 Nov 2026–14 Mar 2027"
+      },
+      "why": {
+       "ko": "국립현대미술관의 뉴미디어 소장품으로 1963년부터 2025년까지 60여 년을 잇는 전시로, 작가 23명의 작품 26점이 나옵니다. 선 하나만 남은 화면, 백남준의 〈TV를 위한 선〉에서 출발해 브라운관 비디오아트를 지나 생성형 인공지능 작업까지 이어집니다. 사라져 가는 기계가 미술 안에서 어떻게 기억되는지 묻습니다.",
+       "en": "Drawn from MMCA's new-media collection, this exhibition spans six decades from 1963 to 2025 with 26 works by 23 artists. It starts from Nam June Paik's Zen for TV, a screen reduced to a single line, and runs through cathode-ray video art to work made with generative AI, asking how vanishing machines are remembered in art."
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "국립현대미술관 · 기술의 노스탤지어",
+        "url": "https://www.mmca.go.kr/exhibitions/exhibitionsDetail.do?exhId=202610220002100"
+       },
+       {
+        "label": "파이낸셜뉴스 · MMCA 청주 뉴미디어 소장품전",
+        "url": "https://www.fnnews.com/news/202611060506194634"
+       },
+       {
+        "label": "클래시안 · 기술의 노스탤지어",
+        "url": "https://classian.co.kr/View.aspx?No=4299579"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "거석 연작",
+       "en": "Megalith series"
+      },
+      "artist": {
+       "ko": "신미경",
+       "en": "Shin Meekyoung"
+      },
+      "year": "2010s–2020s",
+      "medium": {
+       "ko": "조각 연작",
+       "en": "Sculpture series"
+      },
+      "headline": {
+       "ko": "신미경: Becoming Stone – From the Remains · AOD 뮤지엄(서울 마포) · 2026.10.16–2027.02.28 (무료)",
+       "en": "Shin Meekyoung: Becoming Stone – From the Remains · AOD Museum, Seoul · 16 Oct 2026–28 Feb 2027 (free)"
+      },
+      "why": {
+       "ko": "비누로 고대 조각과 도자기를 똑같이 빚어 시간과 번역의 문제를 다뤄 온 신미경이 10년 가까이 이어 온 '거석' 연작을 국내에서 처음 대규모로 보여 주는 개인전으로, 200여 점이 나옵니다. 돌의 모습을 한 거대한 덩어리들이 유물과 복제, 남은 것과 사라질 것의 경계를 묻습니다. 관람은 무료이고 1월 23일에 작가와의 대화가 열립니다.",
+       "en": "Shin Meekyoung, known for recreating classical sculpture and porcelain in soap to explore time and translation, shows her Megalith series of nearly a decade at scale in Korea for the first time, with some 200 pieces. Great stone-like masses question the line between relic and replica, between what remains and what will vanish. Admission is free, and an artist talk takes place on 23 January."
+      },
+      "pd": false,
+      "sources": [
+       {
+        "label": "매일경제 · 신미경 개인전",
+        "url": "https://mk.co.kr/news/culture/12183135"
+       },
+       {
+        "label": "파이낸셜뉴스 · AOD 뮤지엄 신미경",
+        "url": "https://fnnews.com/news/202612290450568476"
+       },
+       {
+        "label": "시선뉴스 · 신미경 아티스트 토크",
+        "url": "http://sisunnews.co.kr/news/articleView.html?idxno=252433"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "전시 기간·장소는 2026년 12월 30일 기준이며 미술관 공식 안내와 언론 보도를 대조했습니다. 관람 전 미술관 누리집에서 휴관일과 작품 교체 일정을 확인하세요(이인상 전 〈나무와 바위〉는 1월 27일까지). 이미지는 작가 사후 70년이 지난 작품만 위키미디어 커먼즈에서 불러오며, 저작권이 남은 작품은 글 카드로 소개합니다. 모란디 전 종료일은 3월 1일로 적었습니다(일부 초기 보도는 1월 17일).",
+   "en": "Dates and venues are as of 30 December 2026, checked against official museum pages and press reports. Check museum websites for closing days and rotations before visiting (Yi In-sang's Trees and Rock is on view until 27 January). Images are loaded from Wikimedia Commons only for works whose artists died more than 70 years ago; works still in copyright appear as text cards. The Morandi show is listed as closing on 1 March (some early reports said 17 January)."
+  }
+ },
+ {
   "id": "goryeo-buddhist-twelve",
   "asof": "2026.12.28",
   "kicker": {
