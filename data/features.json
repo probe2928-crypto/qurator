@@ -1,5 +1,509 @@
 [
  {
+  "id": "khm-vienna-twelve",
+  "asof": "2027.01.01",
+  "kicker": {
+   "ko": "미술관 가이드",
+   "en": "Museum Guide"
+  },
+  "title": {
+   "ko": "빈 미술사 박물관에서 꼭 봐야 할 12점",
+   "en": "Twelve Works Not to Miss at the Kunsthistorisches Museum, Vienna"
+  },
+  "dek": {
+   "ko": "합스부르크 가문이 수백 년 동안 모은 그림과 보물이 빈 미술사 박물관에 모여 있습니다. 브뤼헐의 겨울과 벨라스케스의 공주, 페르메이르의 화실, 첼리니의 황금 소금 그릇까지, 빈에서 놓치지 말아야 할 열두 점을 골랐습니다.",
+   "en": "Paintings and treasures gathered by the Habsburgs over centuries fill the Kunsthistorisches Museum in Vienna. From Bruegel's winter and Velázquez's infanta to Vermeer's studio and Cellini's golden salt cellar, twelve works not to miss in Vienna."
+  },
+  "intro": {
+   "ko": "빈 미술사 박물관(KHM)의 소장품은 대부분 합스부르크 황제와 대공들의 수집품에서 왔습니다. 루돌프 2세와 레오폴트 빌헬름 대공 같은 수집가의 이름이 작품 내력마다 등장하고, 세계 최대 규모의 브뤼헐 회화 컬렉션이 한 전시실에 모여 있다는 점이 이곳만의 자랑입니다. 마침 겨울에 빈을 찾는다면, 오랫동안 수장고에 있던 소장품 〈노인의 초상〉을 박물관이 베르니니의 작품으로 새로 밝혀내 그 그림을 중심으로 꾸린 기획전 〈베르니니 – 화가이자 조각가〉(2026년 12월 2일–2027년 4월 4일)도 함께 볼 수 있습니다. 다만 이 전시는 본관이 아니라 로브코비츠 궁전(극장 박물관)에서 열립니다.\n세 갈래로 걷습니다. 브뤼헐의 방에서 네 점, 라파엘로·조르조네·카라바조·벨라스케스로 이어지는 이탈리아와 스페인의 거장들, 그리고 뒤러와 아르침볼도, 페르메이르를 거쳐 쿤스트카머의 〈살리에라〉까지입니다. 모든 작품은 퍼블릭 도메인이며, 제목·연도·재료는 박물관 공식 작품 페이지를 기준으로 다른 자료와 대조했습니다. 대여나 전시실 교체로 자리를 비우는 작품이 있을 수 있으니 방문 전 공식 사이트에서 확인하시기 바랍니다.",
+   "en": "Most of the Kunsthistorisches Museum's holdings come from the collections of Habsburg emperors and archdukes. Collectors such as Rudolf II and Archduke Leopold Wilhelm appear again and again in the provenance, and the museum's pride is a single room holding the world's largest group of paintings by Bruegel. If you are in Vienna this winter, you can also see Bernini – Painter and Sculptor (2 December 2026 – 4 April 2027), built around a Portrait of an Old Man from the museum's storerooms that it has newly attributed to Bernini. Note that it is shown not in the main building but at Palais Lobkowitz (Theatermuseum).\nWe walk three paths: four works in the Bruegel room; the Italian and Spanish masters, from Raphael and Giorgione to Caravaggio and Velázquez; and Dürer, Arcimboldo and Vermeer, ending with Cellini's Saliera in the Kunstkammer. Every work is in the public domain, and titles, dates and materials follow the museum's own collection pages, checked against other sources. Some works may be away on loan or moved between galleries, so check the museum's website before you go."
+  },
+  "cover": [
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Hunters%20in%20the%20Snow%20%28Winter%29%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Vienna%29%20-%20Google%20Art%20Project%20-%20edited.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Jan%20Vermeer%20-%20The%20Art%20of%20Painting%20-%20Google%20Art%20Project.jpg?width=1600",
+   "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rodriguez%20de%20Silva%20y%20Vel%C3%A1zquez%20-%20Infanta%20Margarita%20Teresa%20in%20a%20Blue%20Dress%20-%20Google%20Art%20Project.jpg?width=1600"
+  ],
+  "sections": [
+   {
+    "title": {
+     "ko": "브뤼헐의 방",
+     "en": "The Bruegel Room"
+    },
+    "dek": {
+     "ko": "회화관 X전시실. 탑과 겨울, 잔치와 놀이로 본 16세기 플랑드르.",
+     "en": "Picture Gallery, Room X: sixteenth-century Flanders in a tower, a winter, a feast and a square full of games."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "바벨탑",
+       "en": "The Tower of Babel"
+      },
+      "artist": {
+       "ko": "대(大) 피터르 브뤼헐",
+       "en": "Pieter Bruegel the Elder"
+      },
+      "year": "1563",
+      "medium": {
+       "ko": "참나무 패널에 유채, 114.4×155.5cm",
+       "en": "Oil on oak panel, 114.4 × 155.5 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1563",
+       "en": "Kunsthistorisches Museum, Vienna · 1563"
+      },
+      "why": {
+       "ko": "창세기의 탑을 그리면서 브뤼헐은 신의 벌보다 공사 현장 자체에 눈을 둔다. 둥근 아치가 겹겹이 오르는 탑은 로마의 콜로세움을 떠올리게 하고, 그 발치의 항구 도시는 탑에 비해 장난감처럼 작다. 석공과 기중기, 비계까지 백과사전처럼 꼼꼼한 세부 덕분에 이 그림은 가장 많이 모사되고 변주된 바벨탑 그림이 되었다.",
+       "en": "Painting the tower from Genesis, Bruegel looks less at divine punishment than at the building site itself. The tiers of arches recall the Colosseum in Rome, and the harbour town at its foot looks tiny beside it. With masons, cranes and scaffolding rendered in encyclopaedic detail, it became the most copied and varied image of the tower."
+      },
+      "pd": true,
+      "commons": "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg",
+      "sources": [
+       {
+        "label": "KHM · The Tower of Babel",
+        "url": "https://www.khm.at/en/artworks/the-tower-of-babel-323"
+       },
+       {
+        "label": "Wikipedia · The Tower of Babel (Bruegel)",
+        "url": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "눈 속의 사냥꾼 (겨울)",
+       "en": "Hunters in the Snow (Winter)"
+      },
+      "artist": {
+       "ko": "대(大) 피터르 브뤼헐",
+       "en": "Pieter Bruegel the Elder"
+      },
+      "year": "1565",
+      "medium": {
+       "ko": "참나무 패널에 유채, 116.5×162cm",
+       "en": "Oil on oak panel, 116.5 × 162 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1565",
+       "en": "Kunsthistorisches Museum, Vienna · 1565"
+      },
+      "why": {
+       "ko": "지친 개들을 앞세운 사냥꾼들이 언덕을 내려오지만, 창끝에 걸린 것은 여우 한 마리뿐이다. 아래쪽 얼어붙은 연못에서는 사람들이 스케이트를 탄다. 계절과 달의 노동을 그린 연작 가운데 한 점으로, 박물관은 이 그림을 유럽 회화에서 처음이자 가장 대표적인 겨울 풍경화로 소개한다.",
+       "en": "The hunters trudge downhill with an exhausted pack of dogs, and a single fox is all that hangs from their spears. Below, skaters glide across frozen ponds. One of a series on the seasons and the labours of the months, it is presented by the museum as the first and most prominent winter landscape in European painting."
+      },
+      "pd": true,
+      "commons": "Pieter Bruegel the Elder - Hunters in the Snow (Winter) - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · Hunters in the Snow (Winter)",
+        "url": "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
+       },
+       {
+        "label": "Wikipedia · The Hunters in the Snow",
+        "url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "농민의 결혼식",
+       "en": "Peasant Wedding"
+      },
+      "artist": {
+       "ko": "대(大) 피터르 브뤼헐",
+       "en": "Pieter Bruegel the Elder"
+      },
+      "year": "1568",
+      "medium": {
+       "ko": "참나무 패널에 유채, 113×164cm",
+       "en": "Oil on oak panel, 113 × 164 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1568",
+       "en": "Kunsthistorisches Museum, Vienna · 1568"
+      },
+      "why": {
+       "ko": "헛간 잔치의 한순간을 포착한 듯 보이지만 실은 공들여 짠 구성이다. 신부는 초록 천 앞에 종이 왕관을 머리 위에 두고 앉아 있고, 문짝을 떼어 만든 쟁반에 죽 그릇이 실려 들어온다. 알레고리를 덜어 내고 플랑드르 농민의 혼례 풍습을 사실대로 기록한 풍속화로 꼽힌다.",
+       "en": "It looks like a snapshot of a barn feast, but the scene is carefully composed. The bride sits before a green cloth beneath a paper crown, and bowls of porridge arrive on a door taken off its hinges. Setting allegory aside, it is regarded as a faithful record of a Flemish peasant wedding."
+      },
+      "pd": true,
+      "commons": "Pieter Bruegel the Elder - Peasant Wedding - Google Art Project 2.jpg",
+      "sources": [
+       {
+        "label": "KHM · Peasant Wedding",
+        "url": "https://www.khm.at/en/artworks/peasant-wedding-330"
+       },
+       {
+        "label": "Wikipedia · The Peasant Wedding",
+        "url": "https://en.wikipedia.org/wiki/The_Peasant_Wedding"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "아이들의 놀이",
+       "en": "Children's Games"
+      },
+      "artist": {
+       "ko": "대(大) 피터르 브뤼헐",
+       "en": "Pieter Bruegel the Elder"
+      },
+      "year": "1560",
+      "medium": {
+       "ko": "참나무 패널에 유채, 116.4×160.3cm",
+       "en": "Oil on oak panel, 116.4 × 160.3 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1560",
+       "en": "Kunsthistorisches Museum, Vienna · 1560"
+      },
+      "why": {
+       "ko": "높은 곳에서 내려다본 광장에서 230명이 넘는 아이들이 83가지 놀이를 한다. 작은 장면들이 화면 구석구석에 흩어져 있어 하나씩 찾아보는 것만으로도 시간이 간다. 박물관은 이 그림을 앞선 예도 비슷한 예도 없는, 교훈을 앞세우지 않은 '그림으로 된 백과사전'이라 설명한다.",
+       "en": "Seen from above, a town square holds more than 230 children playing 83 different games. Tiny scenes fill every corner, rewarding slow looking. The museum describes it as a composition without precedent or parallel, a painted encyclopaedia with no moralising undertone."
+      },
+      "pd": true,
+      "commons": "Pieter Bruegel the Elder - Children’s Games - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · Children's Games",
+        "url": "https://www.khm.at/en/artworks/children-s-games-321"
+       },
+       {
+        "label": "Wikipedia · Children's Games (Bruegel)",
+        "url": "https://en.wikipedia.org/wiki/Children%27s_Games_(Bruegel)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "이탈리아와 스페인의 거장들",
+     "en": "Masters of Italy and Spain"
+    },
+    "dek": {
+     "ko": "피렌체의 성모에서 마드리드 궁정의 공주까지, 르네상스와 바로크의 네 얼굴.",
+     "en": "From a Florentine Madonna to a princess of the Madrid court: four faces of the Renaissance and Baroque."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "초원의 성모",
+       "en": "The Madonna of the Meadow"
+      },
+      "artist": {
+       "ko": "라파엘로 산치오",
+       "en": "Raphael"
+      },
+      "year": "1505 또는 1506",
+      "medium": {
+       "ko": "포플러 패널에 유채, 113×88.5cm",
+       "en": "Oil on poplar panel, 113 × 88.5 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1505 또는 1506",
+       "en": "Kunsthistorisches Museum, Vienna · 1505 또는 1506"
+      },
+      "why": {
+       "ko": "성모와 아기 예수, 세례 요한이 피라미드 모양으로 짜여 부드러운 초원 풍경 속에 놓인다. 가까운 풀밭은 인간의 세계를, 멀리 지평선으로 녹아드는 풍경은 영원한 것을 가리킨다. 피렌체의 후원자 타데오 타데이를 위해 그린 그림으로, 르네상스의 새로운 종교적 감성을 보여 주는 대표작이다.",
+       "en": "The Virgin, the Christ Child and the young John the Baptist form a pyramid set in a gentle meadow. The nearby grass speaks of the human world, while the landscape fading into the horizon suggests the eternal. Painted for the Florentine patron Taddeo Taddei, it became an emblem of the new spiritual outlook of the Renaissance."
+      },
+      "pd": true,
+      "commons": "Raphael - Madonna in the Meadow - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · The Madonna of the Meadow",
+        "url": "https://www.khm.at/en/artworks/the-madonna-of-the-meadow-1502"
+       },
+       {
+        "label": "Wikipedia · Madonna del Prato (Raphael)",
+        "url": "https://en.wikipedia.org/wiki/Madonna_del_Prato_(Raphael)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "세 철학자",
+       "en": "The Three Philosophers"
+      },
+      "artist": {
+       "ko": "조르조네",
+       "en": "Giorgione"
+      },
+      "year": "1508/09년경",
+      "medium": {
+       "ko": "캔버스에 유채, 125.5×146.2cm",
+       "en": "Oil on canvas, 125.5 × 146.2 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1508/09년경",
+       "en": "Kunsthistorisches Museum, Vienna · 1508/09년경"
+      },
+      "why": {
+       "ko": "젊은이, 중년, 노인 세 사람이 해 질 녘 빛 속에서 어두운 동굴을 바라본다. 1525년의 기록이 이들을 '철학자'라 불렀을 뿐 주제는 지금도 확정되지 않았고, 박물관은 앉은 젊은이를 피타고라스, 두 사람을 그의 스승으로 보는 해석을 소개한다. 인물이 화면의 절반도 차지하지 않는데도 동굴의 덩어리와 균형을 이루는 구성, 풍경을 감싸는 베네치아의 빛이 이 수수께끼 같은 그림의 힘이다.",
+       "en": "Three men, young, middle-aged and old, look towards a dark cave in the low light of evening. A note of 1525 called them philosophers, but the subject is still unsettled; the museum presents a reading of the seated youth as Pythagoras with his two teachers. The figures fill less than half the canvas yet balance the mass of the cave, all wrapped in Venetian light."
+      },
+      "pd": true,
+      "commons": "Giorgione - Three Philosophers - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · The Three Philosophers",
+        "url": "https://www.khm.at/en/artworks/the-three-philosophers-823-1"
+       },
+       {
+        "label": "Smarthistory · Giorgione, Three Philosophers",
+        "url": "https://smarthistory.org/giorgione-three-philosophers/"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "로사리오의 성모",
+       "en": "Madonna of the Rosary"
+      },
+      "artist": {
+       "ko": "카라바조",
+       "en": "Caravaggio"
+      },
+      "year": "1603년경",
+      "medium": {
+       "ko": "캔버스에 유채, 364.5×249.5cm",
+       "en": "Oil on canvas, 364.5 × 249.5 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1603년경",
+       "en": "Kunsthistorisches Museum, Vienna · 1603년경"
+      },
+      "why": {
+       "ko": "성모가 성 도미니코에게 묵주를 사람들에게 나눠 주라고 이르고, 무릎 꿇은 신자들이 그에게 손을 뻗는다. 왼쪽 끝 검은 옷의 기증자는 도미니코의 망토 아래에서 그림 밖의 관람자를 바라본다. 카라바조의 작품 가운데 전형적인 바로크 제단화라고 부를 만한 거의 유일한 그림이다.",
+       "en": "The Virgin tells St Dominic to hand out rosaries, and kneeling believers reach towards him. At the far left, a donor in black shelters under Dominic's cloak and looks out at the viewer. It is the only painting by Caravaggio that could be called a standard Baroque altarpiece."
+      },
+      "record": {
+       "ko": "루벤스와 얀 브뤼헐 등 화가들이 돈을 모아 사들여 안트베르펜 도미니코회 성당에 기증했고, 1781년 요제프 2세에게 넘어가 1786년 빈으로 왔습니다.",
+       "en": "A group of artists including Rubens and Jan Brueghel bought it for the Dominican church in Antwerp; it passed to Joseph II in 1781 and came to Vienna in 1786."
+      },
+      "pd": true,
+      "commons": "Michelangelo Merisi, called Caravaggio - Madonna of the Rosary - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · Madonna of the Rosary",
+        "url": "https://www.khm.at/en/artworks/madonna-of-the-rosary-425"
+       },
+       {
+        "label": "Wikipedia · Madonna of the Rosary (Caravaggio)",
+        "url": "https://en.wikipedia.org/wiki/Madonna_of_the_Rosary_(Caravaggio)"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "파란 드레스를 입은 마르가리타 테레사 공주",
+       "en": "Infanta Margarita Teresa in a Blue Dress"
+      },
+      "artist": {
+       "ko": "디에고 벨라스케스",
+       "en": "Diego Velázquez"
+      },
+      "year": "1659",
+      "medium": {
+       "ko": "캔버스에 유채, 125.5×106cm",
+       "en": "Oil on canvas, 125.5 × 106 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1659",
+       "en": "Kunsthistorisches Museum, Vienna · 1659"
+      },
+      "why": {
+       "ko": "〈시녀들〉의 주인공이던 공주가 여덟 살이 되어 짙푸른 드레스를 입고 섰다. 가까이서 보면 흩뿌린 듯한 색점이지만 한 걸음 물러서면 드레스의 광택과 공간감이 살아나, 벨라스케스 만년의 화법이 정점에 이르렀음을 보여 준다. 그가 세상을 떠나기 한 해 전에 그린, 마지막으로 완성한 작품들 가운데 하나다.",
+       "en": "The infanta of Las Meninas, now eight, stands in a deep blue gown. Up close the paint is loose, shimmering touches of colour; step back and the gown and the space come together, showing Velázquez's late style at its height. Painted a year before his death, it is among the last works he completed."
+      },
+      "record": {
+       "ko": "펠리페 4세가 1659년 빈 궁정에 선물로 보냈고, 공주는 1666년 황제 레오폴트 1세와 결혼했습니다.",
+       "en": "Philip IV sent it to the Viennese court as a gift in 1659; the infanta married Emperor Leopold I in 1666."
+      },
+      "pd": true,
+      "commons": "Diego Rodriguez de Silva y Velázquez - Infanta Margarita Teresa in a Blue Dress - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · Infanta Margarita in a Blue Dress",
+        "url": "https://www.khm.at/en/artworks/infanta-margarita-in-a-blue-dress-2027"
+       },
+       {
+        "label": "Wikipedia · Infanta Margarita Teresa in a Blue Dress",
+        "url": "https://en.wikipedia.org/wiki/Infanta_Margarita_Teresa_in_a_Blue_Dress"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "ko": "궁정과 북유럽, 그리고 쿤스트카머",
+     "en": "The Court, the North and the Kunstkammer"
+    },
+    "dek": {
+     "ko": "뉘른베르크의 제단화, 황제를 위한 과일 얼굴, 델프트의 화실, 왕의 황금 식탁 장식.",
+     "en": "A Nuremberg altarpiece, a fruit-built head for the emperor, a Delft studio and a king's golden table piece."
+    },
+    "items": [
+     {
+      "title": {
+       "ko": "삼위일체 경배 (란다우어 제단화)",
+       "en": "The Adoration of the Trinity (Landauer Altarpiece)"
+      },
+      "artist": {
+       "ko": "알브레히트 뒤러",
+       "en": "Albrecht Dürer"
+      },
+      "year": "1511",
+      "medium": {
+       "ko": "피나무 패널에 유채, 135×123.4cm",
+       "en": "Oil on limewood panel, 135 × 123.4 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1511",
+       "en": "Kunsthistorisches Museum, Vienna · 1511"
+      },
+      "why": {
+       "ko": "뉘른베르크 상인 마테우스 란다우어가 가난한 노장인들을 위해 세운 '열두 형제의 집' 예배당에 놓으려고 주문한 제단화다. 하늘에서는 천사와 성인들이, 그 아래에서는 교황과 황제가 이끄는 지상의 신자들이 삼위일체를 경배한다. 화면 오른쪽 아래 땅 위에는 뒤러 자신이 서명과 연도를 새긴 판을 들고 홀로 서 있다.",
+       "en": "The Nuremberg merchant Matthäus Landauer commissioned it for the chapel of the Twelve Brothers' House, a home he founded for poor, aged craftsmen. Angels and saints in heaven, and below them believers led by pope and emperor, adore the Trinity. On the ground at lower right Dürer stands alone, holding a tablet with his signature and the date."
+      },
+      "pd": true,
+      "commons": "Albrecht Dürer - Adoration of the Trinity (Landauer Altar) - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · All Saints' Picture (Landauer Altar)",
+        "url": "https://www.khm.at/en/artworks/all-saints-picture-landauer-altar-615"
+       },
+       {
+        "label": "Wikipedia · Adoration of the Trinity",
+        "url": "https://en.wikipedia.org/wiki/Adoration_of_the_Trinity"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "여름",
+       "en": "Summer"
+      },
+      "artist": {
+       "ko": "주세페 아르침볼도",
+       "en": "Giuseppe Arcimboldo"
+      },
+      "year": "1563",
+      "medium": {
+       "ko": "피나무 패널에 유채, 67×50.8cm",
+       "en": "Oil on limewood panel, 67 × 50.8 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1563",
+       "en": "Kunsthistorisches Museum, Vienna · 1563"
+      },
+      "why": {
+       "ko": "1562년부터 빈과 프라하의 궁정 화가였던 아르침볼도가 이듬해 그린 사계 연작 가운데 한 점이다. 얼굴은 과일과 식물로만 이루어져 실제 피부는 한 군데도 보이지 않고, 서명과 연도는 밀짚 옷깃 속에 짜 넣었다. 계절과 원소의 조화를 통해 자연과 세계를 다스리는 황제를 기리는 궁정의 기획이었다.",
+       "en": "Court painter in Vienna and Prague from 1562, Arcimboldo painted this the following year as part of a series of the seasons. The head is built entirely of fruit and plants, with no natural skin anywhere, and his signature and the date are woven into the straw collar. The series praised the emperor as ruler over nature and the world through the harmony of seasons and elements."
+      },
+      "pd": true,
+      "commons": "Giuseppe Arcimboldo - Summer - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · Summer",
+        "url": "https://www.khm.at/en/artworks/summer-71"
+       },
+       {
+        "label": "Google Arts & Culture · Summer",
+        "url": "https://artsandculture.google.com/asset/summer/EAHRfTFyVNYeEA"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "회화의 기술",
+       "en": "The Art of Painting"
+      },
+      "artist": {
+       "ko": "요하네스 페르메이르",
+       "en": "Johannes Vermeer"
+      },
+      "year": "1666/68년경",
+      "medium": {
+       "ko": "캔버스에 유채, 120×100cm",
+       "en": "Oil on canvas, 120 × 100 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1666/68년경",
+       "en": "Kunsthistorisches Museum, Vienna · 1666/68년경"
+      },
+      "why": {
+       "ko": "등을 돌린 화가가 역사의 뮤즈 클리오로 분장한 모델을 그린다. 벽에 걸린 지도는 남북으로 갈라지기 전 네덜란드 17개 주를 보여 주어, 회화로 이름을 떨친 땅을 기린다. 화실 장면을 회화 자체에 대한 알레고리로 끌어올린 작품으로, 페르메이르는 생전에 이 그림을 팔지 않았다.",
+       "en": "A painter, seen from behind, paints a model posing as Clio, the Muse of history. The map on the wall shows the seventeen provinces of the Netherlands before their division, honouring a land famed for its painting. It lifts a studio scene into an allegory of painting itself, and Vermeer never sold it in his lifetime."
+      },
+      "record": {
+       "ko": "체르닌 백작가의 소장품이던 이 그림은 1940년 히틀러에게 넘어갔다가 전후 뮌헨 집적소를 거쳐 1946년 박물관에 인계되었습니다.",
+       "en": "Long in the Czernin collection, it passed to Hitler in 1940 and, after the Munich Collecting Point, was handed to the museum in 1946."
+      },
+      "pd": true,
+      "commons": "Jan Vermeer - The Art of Painting - Google Art Project.jpg",
+      "sources": [
+       {
+        "label": "KHM · The Art of Painting",
+        "url": "https://www.khm.at/en/artworks/the-art-of-painting-2574"
+       },
+       {
+        "label": "Wikipedia · The Art of Painting",
+        "url": "https://en.wikipedia.org/wiki/The_Art_of_Painting"
+       }
+      ]
+     },
+     {
+      "title": {
+       "ko": "소금 그릇 (살리에라)",
+       "en": "Saliera (Salt Cellar)"
+      },
+      "artist": {
+       "ko": "벤베누토 첼리니",
+       "en": "Benvenuto Cellini"
+      },
+      "year": "1540–1543",
+      "medium": {
+       "ko": "금, 법랑, 흑단, 상아, 28.5×21.5×26.3cm",
+       "en": "Gold, enamel, ebony and ivory, 28.5 × 21.5 × 26.3 cm"
+      },
+      "headline": {
+       "ko": "빈 미술사 박물관 · 1540–1543",
+       "en": "Kunsthistorisches Museum, Vienna · 1540–1543"
+      },
+      "why": {
+       "ko": "프랑스 왕 프랑수아 1세를 위해 만든 소금·후추 그릇이자, 첼리니의 금 세공품 가운데 유일하게 남은 작품이다. 바다의 신 넵투누스와 대지의 여신 텔루스가 마주 앉고, 받침에는 하루의 때와 네 방향의 바람이 둘러 있어 그릇 전체가 하나의 우주를 이룬다. 왕의 문장과 상징인 도롱뇽이 그 우주를 다스리는 주인을 알린다.",
+       "en": "Made for King Francis I of France as a salt and pepper cellar, it is Cellini's only surviving work in gold. Neptune, god of the sea, faces Tellus, goddess of the earth, while the times of day and the four winds circle the base, turning the vessel into a small cosmos. The king's arms and his salamander emblem name the ruler of that cosmos."
+      },
+      "record": {
+       "ko": "2003년 5월 11일, 공사 비계가 설치된 박물관에서 도난당했다가 2006년 1월 21일 빈 북쪽 츠베틀 인근 숲에 묻힌 상자 속에서 되찾았습니다.",
+       "en": "Stolen on 11 May 2003 while the museum was under scaffolding, it was recovered on 21 January 2006, buried in a box in a forest near Zwettl, north of Vienna."
+      },
+      "pd": true,
+      "commons": "Cellini, Benvenuto - Saliera.jpg",
+      "sources": [
+       {
+        "label": "KHM · Saliera",
+        "url": "https://www.khm.at/en/artworks/saliera-87080"
+       },
+       {
+        "label": "Wikipedia · Cellini Salt Cellar",
+        "url": "https://en.wikipedia.org/wiki/Cellini_Salt_Cellar"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "note": {
+   "ko": "모든 작품은 작가 사후 70년이 지난 퍼블릭 도메인입니다. 이미지는 위키미디어 커먼즈 파일 이름을 이미지 정보 API로 존재를 확인한 것만 썼고, 〈살리에라〉 사진은 촬영자가 CC0으로 공개한 파일입니다. 제목·연도·재료·크기는 빈 미술사 박물관 공식 작품 페이지를 따랐고, 위키백과·스마트히스토리·구글 아트 앤 컬처와 대조했습니다. 자료가 엇갈린 경우는 박물관 표기를 택했습니다. 〈농민의 결혼식〉은 박물관 1568년, 위키백과 1567년이고, 카라바조 〈로사리오의 성모〉는 박물관 1603년경, 위키백과 1607년입니다. 뒤러 제단화의 패널은 박물관이 피나무, 위키백과가 포플러로 적었으며, 〈살리에라〉는 박물관 1540–1543년, 위키백과 1543년입니다. 조르조네 〈세 철학자〉의 주제는 학계에서 확정되지 않았습니다. 베르니니 전시의 제목과 기간은 박물관 공식 페이지와 《아트 뉴스페이퍼》, 빈 관광청 일정으로 확인했습니다. 전시실 번호는 박물관 작품 페이지 기준입니다. 2027년 1월 1일 기준.",
+   "en": "All works are by artists who died more than seventy years ago. Images use only Wikimedia Commons files whose existence was confirmed through the image-info API; the Saliera photograph was released under CC0 by its photographer. Titles, dates, materials and sizes follow the Kunsthistorisches Museum's collection pages, checked against Wikipedia, Smarthistory and Google Arts & Culture; where sources disagree we follow the museum. The museum dates Peasant Wedding to 1568, Wikipedia to 1567; Caravaggio's Madonna of the Rosary is around 1603 at the museum and 1607 on Wikipedia. The museum gives limewood for Dürer's panel where Wikipedia says poplar, and dates the Saliera 1540–1543 against Wikipedia's 1543. The subject of Giorgione's Three Philosophers remains unresolved. The title and dates of the Bernini exhibition were confirmed on the museum's website, in The Art Newspaper and in Vienna Tourist Board listings. Room numbers follow the museum's collection pages. As of 1 January 2027."
+  }
+ },
+ {
   "id": "korea-exhibitions-2027-january",
   "asof": "2026.12.30",
   "kicker": {
